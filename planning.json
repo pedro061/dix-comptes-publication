@@ -8,8 +8,11 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": true,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "ÉCHEC",
+  "resultat": {
+   "ERREUR": "[ig-api-upload, 19265681 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":false,\\\"error\\\":{\\\"message\\\":\\\"The ig container is not in the status to upload a video\\\"}}\"}}"
+  },
+  "publie_le": "2026-12-14T23:41:44+00:00"
  },
  {
   "tag": "test-ia-decodee-20261215-0039",
@@ -20,8 +23,11 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": true,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "ÉCHEC",
+  "resultat": {
+   "ERREUR": "[ig-api-upload, 25830877 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":false,\\\"error\\\":{\\\"message\\\":\\\"The ig container is not in the status to upload a video\\\"}}\"}}"
+  },
+  "publie_le": "2026-12-14T23:42:53+00:00"
  },
  {
   "tag": "test-psycho-facts-20261215-0039",
@@ -32,8 +38,52 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": true,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "TEST OK",
+  "resultat": {
+   "fichier": "reel.mp4 25090499 octets",
+   "instagram": {
+    "id": "17841419196203295",
+    "followers_count": 0,
+    "username": "psychofacts_fr"
+   },
+   "page": {
+    "name": "Psycho Facts",
+    "instagram_business_account": {
+     "username": "psychofacts_fr",
+     "id": "17841419196203295"
+    },
+    "id": "1482088594992110"
+   },
+   "couverture_url": "ok",
+   "reel_instagram_conteneur": "18137147770639874",
+   "story_instagram_conteneur": "18137147800639874",
+   "reel_facebook_brouillon": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122098310121585281",
+    "video_id": "1705503191155063"
+   },
+   "reel_facebook_brouillon_supprime": true,
+   "story_facebook_upload": {
+    "video_status": "upload_complete",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 25090499
+    },
+    "processing_phase": {
+     "status": "not_started"
+    },
+    "publishing_phase": {
+     "status": "not_started"
+    },
+    "copyright_check_status": {
+     "status": "in_progress"
+    }
+   },
+   "NOTE": "Conteneurs Instagram créés mais NON publiés (ils expirent en 24 h). Story Facebook importée mais NON publiée."
+  },
+  "publie_le": "2026-12-14T23:44:38+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "test-histoire-folle-20261215-0039",
@@ -44,7 +94,10 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": true,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "ÉCHEC",
+  "resultat": {
+   "ERREUR": "[ig-api-upload, 54587299 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  "publie_le": "2026-12-14T23:46:53+00:00"
  }
 ]
