@@ -1,0 +1,38 @@
+name: Publier les reels des 10 comptes
+
+# Passages (heure d'hiver de Paris) : 12:17, 17:17, 18:17, 19:17, 20:17 (une heure plus tôt en été).
+# Minute 17 : GitHub saute souvent les crons à l'heure pile. Peu de passages pour économiser
+# les minutes Actions des dépôts privés. Pas de surveillance par e-mail (règle de l'utilisateur).
+on:
+  schedule:
+    - cron: "17 11,16,17,18,19 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publication
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publier ce qui est dû
+        env:
+          META_PAGES: ${{ secrets.META_PAGES }}
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: python3 publier_du.py
+      - name: Enregistrer le planning
+        run: |
+          git config user.name "dix-comptes-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet planning.json; then
+            git add planning.json
+            git commit -m "Publication : mise à jour du planning"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          fi
