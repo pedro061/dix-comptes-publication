@@ -106,18 +106,21 @@ def page_token():
     return TOKEN
 
 
-def rupload(url, path, token):
+def rupload(url, path, token, essais=3):
     raw = open(path, "rb").read()
     req = urllib.request.Request(url, data=raw, method="POST", headers={
         "Authorization": "OAuth " + token, "offset": "0", "file_size": str(len(raw)),
         "Content-Type": "application/octet-stream"})
     etape = url.split("rupload.facebook.com/")[-1].split("/")[0]
-    for essai in range(3):
+    erreurs = []
+    for essai in range(essais):
         try:
             return _open(req, timeout=900)
         except SystemExit as e:
-            if essai == 2:
-                raise SystemExit(f"[{etape}, {len(raw)} octets] {e}")
+            erreurs.append(str(e))
+            if essai == essais - 1:
+                # la première erreur est la vraie cause ; les suivantes disent souvent « déjà reçu »
+                raise SystemExit(f"[{etape}, {len(raw)} octets] " + " || ".join(erreurs))
             time.sleep(10)
 
 
@@ -165,7 +168,8 @@ def _ig_wait(container, tries=120):
     raise SystemExit("Délai dépassé pendant le traitement Instagram")
 
 
-def ig_container(media_type, path, caption=None, cover=None):
+def ig_container(media_type, path, caption=None, cover=None, essais=3):
+    """Un conteneur Instagram ne reçoit qu'un envoi : en cas d'échec, on en recrée un neuf."""
     data = {"media_type": media_type, "upload_type": "resumable"}
     if caption:
         data["caption"] = caption
@@ -173,10 +177,18 @@ def ig_container(media_type, path, caption=None, cover=None):
         data["share_to_feed"] = "true"
         if cover:
             data["cover_url"] = cover_url(cover)
-    cid = call("POST", f"{BASE}/{IG}/media", data)["id"]
-    rupload(f"https://rupload.facebook.com/ig-api-upload/{V}/{cid}", path, TOKEN)
-    _ig_wait(cid)
-    return cid
+    erreurs = []
+    for essai in range(essais):
+        try:
+            cid = call("POST", f"{BASE}/{IG}/media", data)["id"]
+            rupload(f"https://rupload.facebook.com/ig-api-upload/{V}/{cid}", path, TOKEN, essais=1)
+            _ig_wait(cid)
+            return cid
+        except SystemExit as e:
+            erreurs.append(str(e))
+            log(f"essai {essai + 1} {media_type} {NOM} : {e}")
+            time.sleep(15)
+    raise SystemExit(" || ".join(erreurs))
 
 
 def ig_publish(cid):

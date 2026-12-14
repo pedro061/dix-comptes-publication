@@ -2,32 +2,26 @@
  {
   "tag": "test-argent-malin-20261215-0039",
   "compte": "argent-malin",
-  "heure": "2026-12-15T00:39:00+01:00",
+  "heure": "2026-12-15T00:48:00+01:00",
   "nom": "test chaine",
   "legende": "TEST - non publié",
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": true,
-  "statut": "ÉCHEC",
-  "resultat": {
-   "ERREUR": "[ig-api-upload, 19265681 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":false,\\\"error\\\":{\\\"message\\\":\\\"The ig container is not in the status to upload a video\\\"}}\"}}"
-  },
-  "publie_le": "2026-12-14T23:41:44+00:00"
+  "statut": "EN ATTENTE",
+  "resultat": {}
  },
  {
   "tag": "test-ia-decodee-20261215-0039",
   "compte": "ia-decodee",
-  "heure": "2026-12-15T00:39:00+01:00",
+  "heure": "2026-12-15T00:48:00+01:00",
   "nom": "test chaine",
   "legende": "TEST - non publié",
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": true,
-  "statut": "ÉCHEC",
-  "resultat": {
-   "ERREUR": "[ig-api-upload, 25830877 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":false,\\\"error\\\":{\\\"message\\\":\\\"The ig container is not in the status to upload a video\\\"}}\"}}"
-  },
-  "publie_le": "2026-12-14T23:42:53+00:00"
+  "statut": "EN ATTENTE",
+  "resultat": {}
  },
  {
   "tag": "test-psycho-facts-20261215-0039",
@@ -88,16 +82,13 @@
  {
   "tag": "test-histoire-folle-20261215-0039",
   "compte": "histoire-folle",
-  "heure": "2026-12-15T00:39:00+01:00",
+  "heure": "2026-12-15T00:48:00+01:00",
   "nom": "test chaine",
   "legende": "TEST - non publié",
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": true,
-  "statut": "ÉCHEC",
-  "resultat": {
-   "ERREUR": "[ig-api-upload, 54587299 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-  },
-  "publie_le": "2026-12-14T23:46:53+00:00"
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
