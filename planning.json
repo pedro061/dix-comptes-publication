@@ -8,8 +8,11 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": true,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "ÉCHEC",
+  "resultat": {
+   "ERREUR": "[ig-api-upload, 19265681 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 19265681 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 19265681 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  "publie_le": "2026-12-14T23:50:42+00:00"
  },
  {
   "tag": "test-ia-decodee-20261215-0039",
@@ -20,8 +23,52 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": true,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "TEST OK",
+  "resultat": {
+   "fichier": "reel.mp4 25830877 octets",
+   "instagram": {
+    "id": "17841480390405099",
+    "followers_count": 0,
+    "username": "iadecodee_fr"
+   },
+   "page": {
+    "name": "IA Décodée",
+    "instagram_business_account": {
+     "username": "iadecodee_fr",
+     "id": "17841480390405099"
+    },
+    "id": "1547900525065289"
+   },
+   "couverture_url": "ok",
+   "reel_instagram_conteneur": "17872147632679681",
+   "story_instagram_conteneur": "17872147644679681",
+   "reel_facebook_brouillon": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122102179641580359",
+    "video_id": "1168577949397535"
+   },
+   "reel_facebook_brouillon_supprime": true,
+   "story_facebook_upload": {
+    "video_status": "upload_complete",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 25830877
+    },
+    "processing_phase": {
+     "status": "not_started"
+    },
+    "publishing_phase": {
+     "status": "not_started"
+    },
+    "copyright_check_status": {
+     "status": "in_progress"
+    }
+   },
+   "NOTE": "Conteneurs Instagram créés mais NON publiés (ils expirent en 24 h). Story Facebook importée mais NON publiée."
+  },
+  "publie_le": "2026-12-14T23:51:52+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "test-psycho-facts-20261215-0039",
@@ -88,7 +135,51 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": true,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "TEST OK",
+  "resultat": {
+   "fichier": "reel.mp4 54587299 octets",
+   "instagram": {
+    "id": "17841450620965421",
+    "followers_count": 0,
+    "username": "histoirefolle_fr"
+   },
+   "page": {
+    "name": "Histoire Folle",
+    "instagram_business_account": {
+     "username": "histoirefolle_fr",
+     "id": "17841450620965421"
+    },
+    "id": "1501184726410414"
+   },
+   "couverture_url": "ok",
+   "reel_instagram_conteneur": "18040591073687366",
+   "story_instagram_conteneur": "18040591097687366",
+   "reel_facebook_brouillon": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122105972349575474",
+    "video_id": "4785072071817557"
+   },
+   "reel_facebook_brouillon_supprime": "ERREUR API: {\"error\":{\"message\":\"Unsupported delete request. Object with ID '4785072071817557' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/developers.facebook.com\\/docs\\/graph-api\",\"type\":\"GraphMethodException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"A55MH_a6DEhGXAs2aXc4kg1\"}}",
+   "story_facebook_upload": {
+    "video_status": "upload_complete",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 54587299
+    },
+    "processing_phase": {
+     "status": "not_started"
+    },
+    "publishing_phase": {
+     "status": "not_started"
+    },
+    "copyright_check_status": {
+     "status": "in_progress"
+    }
+   },
+   "NOTE": "Conteneurs Instagram créés mais NON publiés (ils expirent en 24 h). Story Facebook importée mais NON publiée."
+  },
+  "publie_le": "2026-12-14T23:53:09+00:00",
+  "videos_supprimees": true
  }
 ]
