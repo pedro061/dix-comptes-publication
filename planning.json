@@ -193,5 +193,17 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "ia-decodee-20261215-1900",
+  "compte": "ia-decodee",
+  "heure": "2026-12-15T19:00:00+01:00",
+  "nom": "pilote Gemini Notebook",
+  "legende": "Google a une IA gratuite qui transforme tes cours en émission de radio 🎙️\nEt les deux animateurs n'existent pas.\n\nElle s'appelle Gemini Notebook (avant : NotebookLM). Tu lui donnes un PDF, un site ou une vidéo YouTube, et elle en fait un podcast, une vidéo, des fiches de révision ou une carte mentale. Sa règle : elle ne répond qu'à partir des documents que tu lui donnes.\n\n💬 Tu lui donnerais quoi à écouter en premier ?\n📌 Enregistre-la pour ton prochain cours.\n➕ Suis @iadecodee_fr pour les outils IA qui changent vraiment la vie.\n\n🔗 notebook.google (forfait gratuit disponible)\n🤖 Images créées avec l'IA.\n🎵 Musique : « Newer Wave » – Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#ia #intelligenceartificielle #outilsia #notebooklm #etudiant\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
