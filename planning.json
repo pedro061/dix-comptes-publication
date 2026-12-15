@@ -206,8 +206,11 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": true,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "ÉCHEC",
+  "resultat": {
+   "ERREUR": "[ig-api-upload, 16814124 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 16814124 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 16814124 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  "publie_le": "2026-12-15T15:31:05+00:00"
  },
  {
   "tag": "psycho-facts-20261215-1800",
