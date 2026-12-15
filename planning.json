@@ -183,6 +183,18 @@
   "videos_supprimees": true
  },
  {
+  "tag": "test-cosmos-explique-20261215-1620",
+  "compte": "cosmos-explique",
+  "heure": "2026-12-15T16:20:00+01:00",
+  "nom": "test branchement",
+  "legende": "Sur Mars, le coucher de soleil est… bleu 🔵\nPhotographié par le rover Curiosity en 2015, au fond du cratère Gale.\n\nSur Terre, l'air disperse le bleu et le soir il ne reste que l'orange et le rouge. Sur Mars, la fine poussière laisse passer le bleu, qui reste autour du soleil. Et vu de là-bas, le soleil paraît un tiers plus petit.\n\n💬 Tu irais voir ce coucher de soleil, même sans pouvoir revenir ?\n📌 Enregistre-la pour la ressortir au prochain coucher de soleil.\n➕ Suis @cosmosexplique_fr pour l'espace expliqué simplement.\n\n📚 Source : NASA JPL (PIA19400).\n🤖 Images créées avec l'IA.\n🎵 Musique : « Long Note Two » – Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#espace #mars #nasa #astronomie #science\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": true,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "psycho-facts-20261215-1800",
   "compte": "psycho-facts",
   "heure": "2026-12-15T18:00:00+01:00",
