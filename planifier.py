@@ -23,7 +23,7 @@ import datetime, json, os, subprocess, sys
 OUTILS = os.path.dirname(os.path.abspath(__file__))
 DEPOT = OUTILS  # ce fichier est dans le dépôt lui-même
 REPO = "pedro061/dix-comptes-publication"
-COMPTES = ("argent-malin", "ia-decodee", "psycho-facts", "histoire-folle")
+COMPTES = ("argent-malin", "ia-decodee", "psycho-facts", "histoire-folle", "cosmos-explique")
 # heure locale du PC = heure de Paris (été/hiver gérés par Windows)
 for _s in (sys.stdout, sys.stderr):
     try:

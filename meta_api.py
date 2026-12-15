@@ -29,6 +29,7 @@ COMPTES = {
     "ia-decodee": "1547900525065289",
     "psycho-facts": "1482088594992110",
     "histoire-folle": "1501184726410414",
+    "cosmos-explique": "1515363204990024",
 }
 
 
