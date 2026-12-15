@@ -509,5 +509,17 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "psycho-facts-20261217-1800",
+  "compte": "psycho-facts",
+  "heure": "2026-12-17T18:00:00+01:00",
+  "nom": "effet de simple exposition",
+  "legende": "Un étudiant vient en cours caché dans un sac noir. Au début, la classe le déteste. À la fin, c'est un ami 🖤\nIl n'a rien fait. Il était juste là, encore et encore : c'est l'effet de simple exposition.\n\nLe psychologue Robert Zajonc l'a mesuré en 1968 avec de faux mots turcs : plus un mot avait été montré, plus les gens lui trouvaient un sens positif. Et l'effet est encore plus fort quand on ne se souvient pas de l'avoir vu.\n\n💬 C'est quoi la chanson que tu détestais et que tu chantes maintenant ?\n📌 Enregistre-la pour comprendre pourquoi une pub tourne en boucle.\n➕ Suis @psychofacts_fr pour comprendre ce que ton cerveau te fait faire.\n\n📚 Sources : Zajonc, « Attitudinal Effects of Mere Exposure » (1968) ; expérience de Charles Goetzinger, Oregon State University (1968).\n🤖 Images créées avec l'IA.\n\n#psychologie #psycho #cerveau #biais #effetdesimpleexposition\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
