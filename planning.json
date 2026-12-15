@@ -325,6 +325,18 @@
   "videos_supprimees": true
  },
  {
+  "tag": "test-argent-malin-20261215-1624",
+  "compte": "argent-malin",
+  "heure": "2026-12-15T16:24:00+01:00",
+  "nom": "test sans musique",
+  "legende": "Un calcul de 10 secondes que presque personne n'utilise : la règle de 72 💸\n72 divisé par ton taux annuel = le nombre d'années pour que ton argent double.\n\nÀ 3 % par an : 24 ans. À 6 % : 12 ans. Et elle marche dans l'autre sens : avec 2 % d'inflation, les prix doublent en 36 ans. Un livret à 1 % ? 72 ans.\n\n💬 Ton épargne, elle double en combien d'années ?\n📌 Enregistre-la pour faire le calcul ce soir.\n➕ Suis @argentmalin_fr pour gérer ton argent malin.\n\n⚠️ Exemples de calcul, rendements non garantis, ce n'est pas un conseil financier.\n🤖 Images créées avec l'IA.\n\n#argent #epargne #financespersonnelles #investir #astuce\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": true,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "psycho-facts-20261215-1800",
   "compte": "psycho-facts",
   "heure": "2026-12-15T18:00:00+01:00",
