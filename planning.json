@@ -619,5 +619,17 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "cosmos-explique-20261218-1730",
+  "compte": "cosmos-explique",
+  "heure": "2026-12-18T17:30:00+01:00",
+  "nom": "Olympus Mons",
+  "legende": "Sur Mars, il y a une montagne 2,5 fois plus haute que l'Everest 🌋\nElle s'appelle Olympus Mons, et c'est un volcan : 21 km de haut, environ 600 km de large, presque la distance Paris-Marseille.\n\nSes pentes sont très douces (5 % en moyenne), mais une falaise de plusieurs kilomètres l'entoure. Pourquoi si grand ? Sur Mars, la croûte reste fixe au-dessus de la même source de lave, et le volcan grandit, encore et encore.\n\n💬 Tu voudrais voir le lever du soleil depuis son sommet ?\n📌 Enregistre-la pour la ressortir à ta prochaine randonnée.\n➕ Suis @cosmosexplique_fr pour l'espace expliqué simplement.\n\n📚 Sources : « Olympus Mons » (Wikipedia en et fr), mesures MOLA.\n🤖 Images créées avec l'IA.\n\n#espace #mars #astronomie #science #volcan\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
