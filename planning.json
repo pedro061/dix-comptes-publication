@@ -229,5 +229,17 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "ia-decodee-20261216-1900",
+  "compte": "ia-decodee",
+  "heure": "2026-12-16T19:00:00+01:00",
+  "nom": "Merlin Bird ID",
+  "legende": "Une appli gratuite reconnaît un oiseau rien qu'à son chant 🐦\nMême quand ils chantent à plusieurs. Même sans réseau.\n\nElle s'appelle Merlin Bird ID et vient du Cornell Lab of Ornithology. Tu lances l'écoute, le nom de l'oiseau s'affiche pendant qu'il chante. Elle marche aussi sur photo, et hors ligne une fois les oiseaux de ta région téléchargés. Plus de 2 000 espèces reconnues au chant, Europe comprise.\n\n💬 C'est quel oiseau qui te réveille le matin ?\n📌 Enregistre-la pour ta prochaine balade.\n➕ Suis @iadecodee_fr pour les outils IA qui changent vraiment la vie.\n\n🔗 merlinbirds.org (gratuit, iPhone et Android)\n🤖 Images créées avec l'IA.\n🎵 Musique : « Newer Wave » – Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#ia #intelligenceartificielle #oiseaux #nature #applis\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
