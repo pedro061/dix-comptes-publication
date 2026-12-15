@@ -643,5 +643,17 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "ia-decodee-20261218-1900",
+  "compte": "ia-decodee",
+  "heure": "2026-12-18T19:00:00+01:00",
+  "nom": "AlphaGo contre Lee Sedol",
+  "legende": "2016 : le champion de go Lee Sedol affronte une IA pour un million de dollars ♟️\nAvant le match, des chercheurs disaient qu'une machine ne battrait jamais les meilleurs au go. AlphaGo, de Google DeepMind, joue au 2e match un coup que les experts jugent « créatif et unique » : le coup 37. Score final : 4 à 1 pour la machine.\n\nMais Lee gagne la 4e partie avec son propre coup de génie, le coup 78. Et trois ans plus tard, il prend sa retraite : pour lui, l'IA est devenue « une entité qu'on ne peut pas battre ».\n\n💬 Tu crois qu'un humain battra encore une IA un jour ?\n📌 Enregistre-la pour ton prochain débat sur l'IA.\n➕ Suis @iadecodee_fr pour comprendre l'IA en 1 minute.\n\n📚 Sources : « AlphaGo versus Lee Sedol », « Lee Sedol » et « AlphaGo » (Wikipedia).\n🤖 Images créées avec l'IA.\n\n#ia #intelligenceartificielle #alphago #go #deepmind\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
