@@ -583,5 +583,17 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "ia-decodee-20261217-1900",
+  "compte": "ia-decodee",
+  "heure": "2026-12-17T19:00:00+01:00",
+  "nom": "AlphaFold",
+  "legende": "Avant, trouver la forme d'UNE protéine pouvait prendre des années. En 60 ans : environ 170 000 décodées 🧬\nPuis AlphaFold est arrivée, et ses créateurs ont prédit presque toutes les protéines connues : 200 millions.\n\nPourquoi c'est énorme ? La forme d'une protéine dit ce qu'elle fait dans ton corps : c'est la clé pour comprendre les maladies et concevoir des médicaments. Et c'est en accès libre : plus de 2 millions de personnes dans 190 pays l'ont déjà utilisée. Prix Nobel de chimie 2024 pour Demis Hassabis et John Jumper.\n\n💬 Tu penses que l'IA trouvera le prochain grand médicament ?\n📌 Enregistre-la pour la ressortir quand on te dira que l'IA ne sert à rien.\n➕ Suis @iadecodee_fr pour comprendre l'IA en 1 minute.\n\n📚 Sources : communiqué du prix Nobel de chimie 2024 (nobelprize.org) ; « AlphaFold », Wikipedia.\n🤖 Images créées avec l'IA.\n\n#ia #intelligenceartificielle #science #alphafold #nobel\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
