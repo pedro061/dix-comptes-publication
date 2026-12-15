@@ -631,5 +631,17 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "psycho-facts-20261218-1800",
+  "compte": "psycho-facts",
+  "heure": "2026-12-18T18:00:00+01:00",
+  "nom": "effet Benjamin Franklin",
+  "legende": "Benjamin Franklin avait un ennemi. Au lieu de le flatter… il lui a demandé un service 📚\nLui prêter un livre rare. Franklin le rend une semaine plus tard avec un mot de remerciement, et l'homme lui adresse la parole pour la première fois. Ils restent amis jusqu'à sa mort.\n\nC'est l'effet Benjamin Franklin : quand tu rends service à quelqu'un, ton cerveau conclut que tu l'apprécies. En 1969, Jecker et Landy l'ont testé : les gagnants à qui le chercheur avait demandé de lui rendre l'argent, en personne, l'aimaient plus que tous les autres.\n\n💬 À qui tu pourrais demander un petit service cette semaine ?\n📌 Enregistre-la pour ta prochaine réunion tendue.\n➕ Suis @psychofacts_fr pour comprendre ce que ton cerveau te fait faire.\n\n📚 Sources : autobiographie de Benjamin Franklin ; Jecker & Landy, Human Relations (1969).\n🤖 Images créées avec l'IA.\n\n#psychologie #psycho #cerveau #biais #relations\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
