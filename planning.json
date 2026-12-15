@@ -333,8 +333,52 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": true,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "TEST OK",
+  "resultat": {
+   "fichier": "reel.mp4 15729692 octets",
+   "instagram": {
+    "id": "17841480844037111",
+    "followers_count": 0,
+    "username": "argentmalin_fr"
+   },
+   "page": {
+    "name": "Argent Malin",
+    "instagram_business_account": {
+     "username": "argentmalin_fr",
+     "id": "17841480844037111"
+    },
+    "id": "1434091179796435"
+   },
+   "couverture_url": "ok",
+   "reel_instagram_conteneur": "17870316735694802",
+   "story_instagram_conteneur": "17870316750694802",
+   "reel_facebook_brouillon": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122097471999587595",
+    "video_id": "1901654590849364"
+   },
+   "reel_facebook_brouillon_supprime": true,
+   "story_facebook_upload": {
+    "video_status": "upload_complete",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 15729692
+    },
+    "processing_phase": {
+     "status": "not_started"
+    },
+    "publishing_phase": {
+     "status": "not_started"
+    },
+    "copyright_check_status": {
+     "status": "in_progress"
+    }
+   },
+   "NOTE": "Conteneurs Instagram créés mais NON publiés (ils expirent en 24 h). Story Facebook importée mais NON publiée."
+  },
+  "publie_le": "2026-12-15T15:40:50+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "psycho-facts-20261215-1800",
