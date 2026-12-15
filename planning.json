@@ -607,5 +607,17 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "argent-malin-20261218-1715",
+  "compte": "argent-malin",
+  "heure": "2026-12-18T17:15:00+01:00",
+  "nom": "3 euros par jour",
+  "legende": "3 € par jour. Le prix d'un café à emporter. Ça paraît rien ☕\n3 € par jour = 1 095 € par an = près de 33 000 € en 30 ans.\n\nMais si tu plaçais ces 3 € chaque jour à 5 % par an (hypothèse), tu aurais environ 72 000 € au bout de 30 ans : plus du double de ce que tu as versé, grâce aux intérêts composés. Et ce n'est pas qu'une question de café : abonnements oubliés, frais bancaires, livraisons.\n\n💬 C'est quoi la petite dépense que tu fais tous les jours sans y penser ?\n📌 Enregistre-la pour ton prochain bilan du mois.\n➕ Suis @argentmalin_fr pour comprendre ton argent en 1 minute.\n\n📚 Calculs d'intérêts composés (hypothèses : 5 %/an, sans frais ni impôts). Pas un conseil financier.\n🤖 Images créées avec l'IA.\n\n#argent #finance #epargne #budget #interetscomposes\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
