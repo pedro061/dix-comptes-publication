@@ -655,5 +655,17 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "histoire-folle-20261218-2000",
+  "compte": "histoire-folle",
+  "heure": "2026-12-18T20:00:00+01:00",
+  "nom": "inondation de melasse Boston 1919",
+  "legende": "Boston, 15 janvier 1919 : une vague déferle dans les rues. Une vague de mélasse 🍯\nUne cuve géante de 15 mètres de haut éclate : près de 9 millions de litres de sirop se déversent d'un coup. La vague avance à 56 km/h et projette des plaques d'acier contre le métro aérien.\n\nLe plus fou : avec le froid, la mélasse s'épaissit. Les victimes restent prises dedans. Bilan : 21 morts et 150 blessés. Des dizaines d'années plus tard, le quartier sentait encore la mélasse les jours de chaleur.\n\n💬 Tu savais qu'une vague de sirop pouvait tuer ?\n📌 Enregistre-la pour ta prochaine anecdote improbable.\n➕ Suis @histoirefolle_fr pour les histoires vraies les plus folles.\n\n📚 Sources : « Great Molasses Flood » (Wikipedia) ; ville de Boston (boston.gov).\n🤖 Images créées avec l'IA.\n\n#histoire #histoirevraie #boston #anecdote #saviezvous\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
