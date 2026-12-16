@@ -789,5 +789,17 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "psycho-facts-20261219-1804",
+  "compte": "psycho-facts",
+  "heure": "2026-12-19T18:04:00+01:00",
+  "nom": "psycho-facts 2026-12-19 Peter",
+  "legende": "Un serveur se souvient de toutes les commandes, jusqu'au moment où le client paie 🧠\nC'est ce que remarque Kurt Lewin dans les années 1920. Son élève Bluma Zeigarnik le teste (1927) : une vingtaine de petites tâches, la moitié interrompues ; les tâches inachevées sont citées environ 2 fois plus souvent. Sauf qu'en 2025, une méta-analyse ne retrouve pas cet avantage de mémoire. Ce qui tient vraiment : l'envie de reprendre ce qu'on a commencé (effet Ovsiankina).\n\n💬 Quelle tâche inachevée te trotte dans la tête ce soir ?\n📌 Enregistre-la pour le jour où tu repousses tout.\n➕ Suis @psychofacts_fr pour comprendre ton cerveau en 1 minute.\n\n📚 Sources : voir sources (Wikipédia et études citées).\n🤖 Images créées avec l'IA.\n\n#psychologie #cerveau #productivite #zeigarnik #lesaviezvous\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
