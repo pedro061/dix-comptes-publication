@@ -667,5 +667,17 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "cosmos-explique-20261219-1730",
+  "compte": "cosmos-explique",
+  "heure": "2026-12-19T17:30:00+01:00",
+  "nom": "cosmos-explique 2026-12-19",
+  "legende": "Sur Vénus, un jour dure plus longtemps qu'une année 🪐\nVénus fait le tour du Soleil en 225 jours, mais met 243 jours à tourner une fois sur elle-même, à l'envers : le Soleil s'y lève à l'ouest. Sous ses nuages d'acide sulfurique, il fait plus de 460 °C (plus chaud que sur Mercure) et la pression est celle de près d'un kilomètre d'océan. En 1982, la sonde Venera 13, prévue pour 32 minutes, a tenu au moins 127 minutes.\n\n💬 Tu savais qu'un jour y durait plus qu'un an ?\n📌 Enregistre-la pour la prochaine fois que tu verras l'étoile du berger.\n➕ Suis @cosmosexplique_fr pour l'espace expliqué simplement.\n\n📚 Sources : voir sources (Wikipédia et études citées).\n🤖 Images créées avec l'IA.\n\n#espace #venus #astronomie #science #planete\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
