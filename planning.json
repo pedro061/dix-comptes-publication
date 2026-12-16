@@ -765,5 +765,17 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "argent-malin-20261219-1720",
+  "compte": "argent-malin",
+  "heure": "2026-12-19T17:20:00+01:00",
+  "nom": "argent-malin 2026-12-19 Peter",
+  "legende": "Une grille d'EuroMillions coûte 2,50 €. Tes chances de gagner le gros lot ? 1 sur près de 140 millions 🎟️\nMême en jouant à chaque tirage (2 par semaine), il faudrait en moyenne plus d'un million d'années. Et seule la moitié environ des mises revient aux joueurs : en moyenne, 1 € joué en rapporte 50 centimes. Une grille 2 fois par semaine pendant 30 ans = 7 800 €. Placés à 3 % par an (hypothèse, pas une promesse) : environ 12 000 €.\n\n💬 Tu joues encore ?\n📌 Enregistre-la pour le prochain gros jackpot.\n➕ Suis @argentmalin_fr pour mieux gérer ton argent.\n\n📚 Sources : voir sources (Wikipédia et études citées).\n🤖 Images créées avec l'IA.\n\n#argent #loto #finances #epargne #budget\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
