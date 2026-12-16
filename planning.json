@@ -691,5 +691,17 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "ia-decodee-20261219-1900",
+  "compte": "ia-decodee",
+  "heure": "2026-12-19T19:00:00+01:00",
+  "nom": "ia-decodee 2026-12-19",
+  "legende": "En 1770, une machine bat aux échecs presque tous ceux qui l'affrontent ♟️\nLe Turc mécanique de Wolfgang von Kempelen, construit pour impressionner Marie-Thérèse, tourne 84 ans en Europe puis en Amérique (il aurait affronté Napoléon et Benjamin Franklin). Mais les rouages étaient un leurre : un joueur d'échecs caché dans le meuble suivait la partie grâce à des aimants et guidait le bras avec des leviers. Le Turc brûle à Philadelphie en 1854 ; le secret est révélé en 1857. En 2005, Amazon donne son nom à Mechanical Turk, où des humains font les tâches que les machines ne savent pas faire.\n\n💬 Tu aurais deviné le secret ?\n📌 Enregistre-la pour la prochaine démo d'IA « magique ».\n➕ Suis @iadecodee_fr pour comprendre l'IA sans jargon.\n\n📚 Sources : voir sources (Wikipédia et études citées).\n🤖 Images créées avec l'IA.\n\n#ia #intelligenceartificielle #echecs #histoire #tech\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
