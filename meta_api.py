@@ -31,6 +31,7 @@ COMPTES = {
     "histoire-folle": "1501184726410414",
     "cosmos-explique": "1515363204990024",
     "mental-de-fer": "1550396354814058",
+    "vie-de-milliardaire": "1519520977913695",
 }
 
 
