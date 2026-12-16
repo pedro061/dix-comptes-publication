@@ -32,6 +32,9 @@ COMPTES = {
     "cosmos-explique": "1515363204990024",
     "mental-de-fer": "1550396354814058",
     "vie-de-milliardaire": "1519520977913695",
+    "dossiers-inexpliques": "1552786007913825",
+    "ton-corps-explique": "1543316498860954",
+    "empires": "1585196688000481",
 }
 
 
