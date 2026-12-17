@@ -252,6 +252,54 @@ def fb_story(path):
                 {"upload_phase": "finish", "video_id": vid}, page_token())
 
 
+# ---------- déjà en ligne ? (avant une reprise, pour ne jamais publier en double) ----------
+
+def _date(s):
+    if s is None:
+        return None
+    s = str(s)
+    if s.isdigit():
+        return datetime.datetime.fromtimestamp(int(s), datetime.timezone.utc)
+    for f in ("%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%dT%H:%M:%S.%f%z"):
+        try:
+            return datetime.datetime.strptime(s, f)
+        except ValueError:
+            pass
+    return None
+
+
+def deja_publie(nom, caption, depuis):
+    """Cherche si la sortie <nom> est déjà en ligne depuis <depuis> (datetime avec fuseau).
+    Renvoie une description de ce qui a été trouvé, ou None. En cas de doute (API muette) : None.
+    17/12/2026 : sert aux reprises automatiques de publier_du.py."""
+    debut = (caption or "").strip()[:60]
+    try:
+        if nom == "reel_instagram":
+            for m in call("GET", f"{BASE}/{IG}/media", {"fields": "id,caption,timestamp", "limit": "15"}).get("data", []):
+                t = _date(m.get("timestamp"))
+                if t and t >= depuis and (m.get("caption") or "").strip()[:60] == debut:
+                    return {"id": m["id"], "deja_en_ligne": True}
+        elif nom == "reel_facebook":
+            for m in call("GET", f"{BASE}/{PAGE}/video_reels", {"fields": "id,description,created_time", "limit": "15"},
+                          page_token()).get("data", []):
+                t = _date(m.get("created_time"))
+                if t and t >= depuis and (m.get("description") or "").strip()[:60] == debut:
+                    return {"video_id": m["id"], "deja_en_ligne": True}
+        elif nom == "story_instagram":
+            for m in call("GET", f"{BASE}/{IG}/stories", {"fields": "id,timestamp"}).get("data", []):
+                t = _date(m.get("timestamp"))
+                if t and t >= depuis:
+                    return {"id": m["id"], "deja_en_ligne": True}
+        elif nom == "story_facebook":
+            for m in call("GET", f"{BASE}/{PAGE}/stories", {}, page_token()).get("data", []):
+                t = _date(m.get("creation_time") or m.get("created_time"))
+                if t and t >= depuis:
+                    return {"post_id": m.get("post_id") or m.get("id"), "deja_en_ligne": True}
+    except SystemExit as e:
+        log(f"deja_publie {nom} : vérification impossible ({e})")
+    return None
+
+
 # ---------- les 4 ----------
 
 def tout(path, legende_file, cover=None, seulement=None):
