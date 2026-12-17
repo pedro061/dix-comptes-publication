@@ -187,6 +187,9 @@ def ig_container(media_type, path, caption=None, cover=None, essais=3):
     for essai in range(essais):
         try:
             cid = call("POST", f"{BASE}/{IG}/media", data)["id"]
+            # 17/12/2026 : envoyer tout de suite après la création du conteneur donnait souvent
+            # « ProcessingFailedError / Request processing failed » (1 sur 3 OK) ; avec 20 s d'attente : 4 sur 4 OK.
+            time.sleep(20)
             rupload(f"https://rupload.facebook.com/ig-api-upload/{V}/{cid}", path, TOKEN, essais=1)
             _ig_wait(cid)
             return cid
