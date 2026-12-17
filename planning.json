@@ -655,7 +655,7 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "ÉCHEC",
+  "statut": "ÉCHEC (Instagram renvoyé)",
   "resultat": {
    "reel_instagram": {
     "ERREUR": "[ig-api-upload, 25830877 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 25830877 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 25830877 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
@@ -676,7 +676,7 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "ÉCHEC",
+  "statut": "ÉCHEC (Instagram renvoyé)",
   "resultat": {
    "reel_instagram": {
     "ERREUR": "[ig-api-upload, 54587299 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 54587299 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 54587299 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
@@ -697,7 +697,7 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "ÉCHEC",
+  "statut": "ÉCHEC (Instagram renvoyé)",
   "resultat": {
    "reel_instagram": {
     "ERREUR": "[ig-api-upload, 16742177 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 16742177 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 16742177 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
@@ -760,7 +760,7 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "ÉCHEC",
+  "statut": "ÉCHEC (Instagram renvoyé)",
   "resultat": {
    "reel_instagram": {
     "ERREUR": "[ig-api-upload, 36357961 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 36357961 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 36357961 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
@@ -791,7 +791,7 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "ÉCHEC",
+  "statut": "ÉCHEC (Instagram renvoyé)",
   "resultat": {
    "reel_instagram": {
     "ERREUR": "[ig-api-upload, 33321301 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 33321301 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 33321301 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
@@ -1096,5 +1096,85 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "ia-decodee-20261215-1900",
+  "compte": "ia-decodee",
+  "heure": "2026-12-19T17:50:00+01:00",
+  "nom": "pilote Gemini Notebook (renvoi Instagram seul, 17/12) (renvoi Instagram seul, accord de l'utilisateur 17/12 soir)",
+  "legende": "Google a une IA gratuite qui transforme tes cours en émission de radio 🎙️\nEt les deux animateurs n'existent pas.\n\nElle s'appelle Gemini Notebook (avant : NotebookLM). Tu lui donnes un PDF, un site ou une vidéo YouTube, et elle en fait un podcast, une vidéo, des fiches de révision ou une carte mentale. Sa règle : elle ne répond qu'à partir des documents que tu lui donnes.\n\n💬 Tu lui donnerais quoi à écouter en premier ?\n📌 Enregistre-la pour ton prochain cours.\n➕ Suis @iadecodee_fr pour les outils IA qui changent vraiment la vie.\n\n🔗 notebook.google (forfait gratuit disponible)\n🤖 Images créées avec l'IA.\n🎵 Musique : « Newer Wave » – Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#ia #intelligenceartificielle #outilsia #notebooklm #etudiant\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "seulement": [
+   "reel_instagram"
+  ],
+  "renvoi": true,
+  "resultat": {}
+ },
+ {
+  "tag": "histoire-folle-20261215-2000",
+  "compte": "histoire-folle",
+  "heure": "2026-12-18T17:50:00+01:00",
+  "nom": "pilote epidemie dansante 1518 (renvoi Instagram seul, 17/12) (renvoi Instagram seul, accord de l'utilisateur 17/12 soir)",
+  "legende": "Strasbourg, juillet 1518. Une femme se met à danser dans la rue. Sans musique. Et elle ne s'arrête plus 💃\nEn un mois, une chronique parle de 400 danseurs.\n\nLa ville a même payé des musiciens pour « soigner » la danse… par la danse. Évidemment, c'était pire. Les historiens l'appellent l'épidémie dansante de 1518.\n\n💬 Tu crois que ça pourrait arriver aujourd'hui ?\n📌 Enregistre-la pour la raconter à ton prochain dîner.\n➕ Suis @histoirefolle_fr pour l'histoire qu'on ne t'a pas racontée à l'école.\n\n📚 Sources : chronique de la famille Imlin, The Public Domain Review.\n🤖 Images créées avec l'IA.\n🎵 Musique : « Myst on the Moor » – Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#histoire #histoirevraie #strasbourg #anecdote #faitsvrais\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "seulement": [
+   "reel_instagram"
+  ],
+  "renvoi": true,
+  "resultat": {}
+ },
+ {
+  "tag": "argent-malin-20261217-1715",
+  "compte": "argent-malin",
+  "heure": "2026-12-17T20:15:00+01:00",
+  "nom": "2 pour cent de frais sur 30 ans (renvoi Instagram seul, accord de l'utilisateur 17/12 soir)",
+  "legende": "2 % de frais par an. Ça a l'air de rien… 💸\n10 000 € placés 30 ans à 6 % par an (hypothèse) : sans frais, environ 57 400 €. Avec 2 % de frais chaque année, environ 32 400 €. 25 000 € de différence : plus du double de ta mise.\n\nEt tu ne les vois jamais passer : pas de facture, ils sont retirés directement de ton placement. Même 1 % de frais coûte environ 14 000 € sur la même période. Le chiffre est écrit dans ton contrat.\n\n💬 Tu connais les frais exacts de ton assurance-vie ?\n📌 Enregistre-la avant d'ouvrir ton prochain placement.\n➕ Suis @argentmalin_fr pour comprendre ton argent en 1 minute.\n\n📚 Sources : AMF, « Comprendre les frais des placements financiers » ; calculs d'intérêts composés (hypothèses, pas un conseil financier).\n🤖 Images créées avec l'IA.\n\n#argent #finance #epargne #assurancevie #investir\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {},
+  "seulement": [
+   "reel_instagram"
+  ],
+  "renvoi": true
+ },
+ {
+  "tag": "psycho-facts-20261217-1800",
+  "compte": "psycho-facts",
+  "heure": "2026-12-17T20:25:00+01:00",
+  "nom": "effet de simple exposition (renvoi Instagram seul, accord de l'utilisateur 17/12 soir)",
+  "legende": "Un étudiant vient en cours caché dans un sac noir. Au début, la classe le déteste. À la fin, c'est un ami 🖤\nIl n'a rien fait. Il était juste là, encore et encore : c'est l'effet de simple exposition.\n\nLe psychologue Robert Zajonc l'a mesuré en 1968 avec de faux mots turcs : plus un mot avait été montré, plus les gens lui trouvaient un sens positif. Et l'effet est encore plus fort quand on ne se souvient pas de l'avoir vu.\n\n💬 C'est quoi la chanson que tu détestais et que tu chantes maintenant ?\n📌 Enregistre-la pour comprendre pourquoi une pub tourne en boucle.\n➕ Suis @psychofacts_fr pour comprendre ce que ton cerveau te fait faire.\n\n📚 Sources : Zajonc, « Attitudinal Effects of Mere Exposure » (1968) ; expérience de Charles Goetzinger, Oregon State University (1968).\n🤖 Images créées avec l'IA.\n\n#psychologie #psycho #cerveau #biais #effetdesimpleexposition\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {},
+  "seulement": [
+   "reel_instagram"
+  ],
+  "renvoi": true
+ },
+ {
+  "tag": "ia-decodee-20261217-1900",
+  "compte": "ia-decodee",
+  "heure": "2026-12-17T20:35:00+01:00",
+  "nom": "AlphaFold (renvoi Instagram seul, accord de l'utilisateur 17/12 soir)",
+  "legende": "Avant, trouver la forme d'UNE protéine pouvait prendre des années. En 60 ans : environ 170 000 décodées 🧬\nPuis AlphaFold est arrivée, et ses créateurs ont prédit presque toutes les protéines connues : 200 millions.\n\nPourquoi c'est énorme ? La forme d'une protéine dit ce qu'elle fait dans ton corps : c'est la clé pour comprendre les maladies et concevoir des médicaments. Et c'est en accès libre : plus de 2 millions de personnes dans 190 pays l'ont déjà utilisée. Prix Nobel de chimie 2024 pour Demis Hassabis et John Jumper.\n\n💬 Tu penses que l'IA trouvera le prochain grand médicament ?\n📌 Enregistre-la pour la ressortir quand on te dira que l'IA ne sert à rien.\n➕ Suis @iadecodee_fr pour comprendre l'IA en 1 minute.\n\n📚 Sources : communiqué du prix Nobel de chimie 2024 (nobelprize.org) ; « AlphaFold », Wikipedia.\n🤖 Images créées avec l'IA.\n\n#ia #intelligenceartificielle #science #alphafold #nobel\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {},
+  "seulement": [
+   "reel_instagram"
+  ],
+  "renvoi": true
  }
 ]
