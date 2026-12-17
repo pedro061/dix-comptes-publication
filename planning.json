@@ -655,12 +655,17 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {},
+  "statut": "ÉCHEC",
+  "resultat": {
+   "reel_instagram": {
+    "ERREUR": "[ig-api-upload, 25830877 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 25830877 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 25830877 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   }
+  },
   "seulement": [
    "reel_instagram"
   ],
-  "renvoi": true
+  "renvoi": true,
+  "publie_le": "2026-12-17T16:04:51+00:00"
  },
  {
   "tag": "histoire-folle-20261215-2000",
@@ -671,12 +676,17 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {},
+  "statut": "ÉCHEC",
+  "resultat": {
+   "reel_instagram": {
+    "ERREUR": "[ig-api-upload, 54587299 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 54587299 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 54587299 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   }
+  },
   "seulement": [
    "reel_instagram"
   ],
-  "renvoi": true
+  "renvoi": true,
+  "publie_le": "2026-12-17T16:08:26+00:00"
  },
  {
   "tag": "argent-malin-20261217-1715",
