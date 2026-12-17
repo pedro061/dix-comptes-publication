@@ -13,7 +13,7 @@ Ce que fait la programmation :
      pedro061/dix-comptes-publication ;
   2. ajoute le créneau (heure de Paris, légende) à planning.json et pousse sur GitHub.
 Déclenchement : cron-job.org (tâche 9082126 « Dix comptes publication ») lance publier.yml toutes
-les 5 min de 17:00 à 20:55, heure de Paris : un créneau dans cette plage part dans les 5 min.
+les 5 min de 17:00 à 22:55, heure de Paris (élargi le 17/12/2026) : un créneau dans cette plage part dans les 5 min.
 En secours, l'horloge GitHub passe à 12:17, 17:17, 18:17, 19:17 et 20:17 (heure d'hiver).
 Au créneau, GitHub publie les 4 (reel + story Instagram, reel + story Facebook) puis supprime la Release.
 --test : vérifie la chaîne sans rien publier (heure conseillée : maintenant).
