@@ -254,13 +254,16 @@ def fb_story(path):
 
 # ---------- les 4 ----------
 
-def tout(path, legende_file, cover=None):
+def tout(path, legende_file, cover=None, seulement=None):
+    """seulement : liste de noms (ex. [\"reel_instagram\"]) pour ne refaire que ceux-là (renvoi après un échec, 17/12/2026)."""
     caption = open(legende_file, encoding="utf-8-sig").read()
     res = {}
     for nom, fn in (("reel_instagram", lambda: reel(path, caption, cover)),
                     ("reel_facebook", lambda: fb_reel(path, caption, cover)),
                     ("story_instagram", lambda: story(path)),
                     ("story_facebook", lambda: fb_story(path))):
+        if seulement and nom not in seulement:
+            continue
         try:
             res[nom] = fn()
             log(f"OK {NOM} {nom}: {json.dumps(res[nom])}")

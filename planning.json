@@ -435,7 +435,7 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "ÉCHEC",
+  "statut": "ÉCHEC (Instagram renvoyé)",
   "resultat": {
    "reel_instagram": {
     "ERREUR": "[ig-api-upload, 25830877 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 25830877 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 25830877 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
@@ -466,7 +466,7 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "ÉCHEC",
+  "statut": "ÉCHEC (Instagram renvoyé)",
   "resultat": {
    "reel_instagram": {
     "ERREUR": "[ig-api-upload, 54587299 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 54587299 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 54587299 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
@@ -561,7 +561,7 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "ÉCHEC",
+  "statut": "ÉCHEC (Instagram renvoyé)",
   "resultat": {
    "reel_instagram": {
     "ERREUR": "[ig-api-upload, 22158904 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 22158904 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 22158904 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
@@ -592,7 +592,7 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "ÉCHEC",
+  "statut": "ÉCHEC (Instagram renvoyé)",
   "resultat": {
    "reel_instagram": {
     "ERREUR": "[ig-api-upload, 29628391 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 29628391 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 29628391 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
@@ -645,6 +645,38 @@
   },
   "publie_le": "2026-12-16T19:04:38+00:00",
   "videos_supprimees": true
+ },
+ {
+  "tag": "ia-decodee-20261215-1900",
+  "compte": "ia-decodee",
+  "heure": "2026-12-17T12:24:00+01:00",
+  "nom": "pilote Gemini Notebook (renvoi Instagram seul, 17/12)",
+  "legende": "Google a une IA gratuite qui transforme tes cours en émission de radio 🎙️\nEt les deux animateurs n'existent pas.\n\nElle s'appelle Gemini Notebook (avant : NotebookLM). Tu lui donnes un PDF, un site ou une vidéo YouTube, et elle en fait un podcast, une vidéo, des fiches de révision ou une carte mentale. Sa règle : elle ne répond qu'à partir des documents que tu lui donnes.\n\n💬 Tu lui donnerais quoi à écouter en premier ?\n📌 Enregistre-la pour ton prochain cours.\n➕ Suis @iadecodee_fr pour les outils IA qui changent vraiment la vie.\n\n🔗 notebook.google (forfait gratuit disponible)\n🤖 Images créées avec l'IA.\n🎵 Musique : « Newer Wave » – Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#ia #intelligenceartificielle #outilsia #notebooklm #etudiant\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {},
+  "seulement": [
+   "reel_instagram"
+  ],
+  "renvoi": true
+ },
+ {
+  "tag": "histoire-folle-20261215-2000",
+  "compte": "histoire-folle",
+  "heure": "2026-12-17T13:07:00+01:00",
+  "nom": "pilote epidemie dansante 1518 (renvoi Instagram seul, 17/12)",
+  "legende": "Strasbourg, juillet 1518. Une femme se met à danser dans la rue. Sans musique. Et elle ne s'arrête plus 💃\nEn un mois, une chronique parle de 400 danseurs.\n\nLa ville a même payé des musiciens pour « soigner » la danse… par la danse. Évidemment, c'était pire. Les historiens l'appellent l'épidémie dansante de 1518.\n\n💬 Tu crois que ça pourrait arriver aujourd'hui ?\n📌 Enregistre-la pour la raconter à ton prochain dîner.\n➕ Suis @histoirefolle_fr pour l'histoire qu'on ne t'a pas racontée à l'école.\n\n📚 Sources : chronique de la famille Imlin, The Public Domain Review.\n🤖 Images créées avec l'IA.\n🎵 Musique : « Myst on the Moor » – Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#histoire #histoirevraie #strasbourg #anecdote #faitsvrais\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {},
+  "seulement": [
+   "reel_instagram"
+  ],
+  "renvoi": true
  },
  {
   "tag": "argent-malin-20261217-1715",
@@ -705,6 +737,38 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "psycho-facts-20261216-1800",
+  "compte": "psycho-facts",
+  "heure": "2026-12-18T12:18:00+01:00",
+  "nom": "effet IKEA sans musique (renvoi Instagram seul, 17/12)",
+  "legende": "Ton étagère bancale, tu la trouves magnifique ? Ce n'est pas de la mauvaise foi 🛠️\nLes psychologues appellent ça l'effet IKEA.\n\nDans l'étude de Norton, Mochon et Ariely, ceux qui avaient monté une simple boîte de rangement étaient prêts à la payer 63 % plus cher que les autres. Leurs origamis ratés, ils les estimaient presque autant que ceux d'un expert. Une seule condition : finir.\n\n💬 C'est quoi l'objet que tu as fait toi-même et que tu ne vendrais jamais ?\n📌 Enregistre-la pour la ressortir au prochain montage de meuble.\n➕ Suis @psychofacts_fr pour comprendre ce que ton cerveau te fait faire.\n\n📚 Source : Norton, Mochon & Ariely, « The IKEA Effect », Journal of Consumer Psychology (2012).\n🤖 Images créées avec l'IA.\n\n#psychologie #psycho #cerveau #biais #effetikea\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {},
+  "seulement": [
+   "reel_instagram"
+  ],
+  "renvoi": true
+ },
+ {
+  "tag": "ia-decodee-20261216-1900",
+  "compte": "ia-decodee",
+  "heure": "2026-12-18T13:11:00+01:00",
+  "nom": "Merlin Bird ID sans musique (renvoi Instagram seul, 17/12)",
+  "legende": "Une appli gratuite reconnaît un oiseau rien qu'à son chant 🐦\nMême quand ils chantent à plusieurs. Même sans réseau.\n\nElle s'appelle Merlin Bird ID et vient du Cornell Lab of Ornithology. Tu lances l'écoute, le nom de l'oiseau s'affiche pendant qu'il chante. Elle marche aussi sur photo, et hors ligne une fois les oiseaux de ta région téléchargés. Plus de 2 000 espèces reconnues au chant, Europe comprise.\n\n💬 C'est quel oiseau qui te réveille le matin ?\n📌 Enregistre-la pour ta prochaine balade.\n➕ Suis @iadecodee_fr pour les outils IA qui changent vraiment la vie.\n\n🔗 merlinbirds.org (gratuit, iPhone et Android)\n🤖 Images créées avec l'IA.\n\n#ia #intelligenceartificielle #oiseaux #nature #applis\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {},
+  "seulement": [
+   "reel_instagram"
+  ],
+  "renvoi": true
  },
  {
   "tag": "argent-malin-20261218-1715",

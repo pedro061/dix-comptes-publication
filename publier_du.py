@@ -10,6 +10,7 @@ Pour chaque élément EN ATTENTE dont l'heure est passée (et pas de plus de 12 
 télécharge les fichiers de la Release <tag>, publie les 4 (reel + story Instagram, reel + story
 Facebook) avec meta_api.py, note le résultat, puis supprime la Release (les vidéos).
 Un élément « test » vérifie la chaîne sans rien publier.
+« seulement » : [\"reel_instagram\", ...] ne publie que ces parties (renvoi Instagram après un échec, 17/12/2026).
 """
 import datetime, json, os, subprocess, sys, tempfile
 
@@ -57,7 +58,7 @@ def main():
                 else:
                     leg = os.path.join(d, "legende.txt")
                     open(leg, "w", encoding="utf-8").write(it["legende"])
-                    res = meta_api.tout(video, leg, cover)
+                    res = meta_api.tout(video, leg, cover, it.get("seulement"))
                     ok = all("ERREUR" not in (v or {}) for v in res.values())
             except (RuntimeError, SystemExit) as e:
                 res, ok = {"ERREUR": str(e)}, False
