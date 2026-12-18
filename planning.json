@@ -1382,5 +1382,17 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "psycho-facts-20261221-1811",
+  "compte": "psycho-facts",
+  "heure": "2026-12-21T18:11:00+01:00",
+  "nom": "psycho-facts 2026-12-21",
+  "legende": "On te montre trois lignes. La bonne réponse est évidente. Et pourtant, tu vas te tromper 🧠\nEn 1951, Solomon Asch réunit 8 étudiants : 7 sont des complices. Sur les essais truqués, les complices donnent tous la même mauvaise réponse, et le vrai participant parle en dernier. Résultat : environ 3 personnes sur 4 (74 %) suivent le groupe au moins une fois. Mais avec un seul allié qui donne la bonne réponse, presque tout le monde ose dire la vérité (5 % seulement cèdent encore).\n\n💬 Tu aurais suivi le groupe ?\n📌 Enregistre-la pour la prochaine réunion où tout le monde est d'accord.\n➕ Suis @psychofacts_fr pour comprendre ton cerveau en 1 minute.\n\n📚 Sources : voir sources (Wikipédia et sources citées).\n🤖 Images créées avec l'IA.\n\n#psychologie #cerveau #conformisme #lesaviezvous #experience\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
