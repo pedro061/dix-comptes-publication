@@ -968,19 +968,16 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "PUBLIÉ",
   "resultat": {
    "reel_instagram": {
-    "ERREUR": "[ig-api-upload, 22158904 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 22158904 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 22158904 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "id": "17943326505122012"
    }
   },
-  "seulement": [
-   "reel_instagram"
-  ],
   "renvoi": true,
   "premier_essai": "2026-12-18T16:04:48+00:00",
-  "essais": 2,
-  "publie_le": "2026-12-18T16:12:08+00:00",
+  "essais": 3,
+  "publie_le": "2026-12-18T16:16:57+00:00",
   "reprises": [
    {
     "le": "2026-12-18T16:04:48+00:00",
@@ -994,7 +991,8 @@
      "reel_instagram"
     ]
    }
-  ]
+  ],
+  "videos_supprimees": true
  },
  {
   "tag": "ia-decodee-20261216-1900",
@@ -1016,8 +1014,8 @@
   ],
   "renvoi": true,
   "premier_essai": "2026-12-18T16:08:22+00:00",
-  "essais": 2,
-  "publie_le": "2026-12-18T16:15:40+00:00",
+  "essais": 3,
+  "publie_le": "2026-12-18T16:20:31+00:00",
   "reprises": [
    {
     "le": "2026-12-18T16:08:22+00:00",
@@ -1027,6 +1025,12 @@
    },
    {
     "le": "2026-12-18T16:15:40+00:00",
+    "rates": [
+     "reel_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-18T16:20:31+00:00",
     "rates": [
      "reel_instagram"
     ]
@@ -1043,7 +1047,39 @@
   "couverture": "miniature.jpg",
   "test": false,
   "statut": "EN ATTENTE",
-  "resultat": {}
+  "resultat": {
+   "reel_instagram": {
+    "ERREUR": "[ig-api-upload, 16787060 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 16787060 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 16787060 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122100238419587595",
+    "video_id": "1670853184839949"
+   },
+   "story_instagram": {
+    "id": "18114980567227007"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2252023332027326"
+   }
+  },
+  "premier_essai": "2026-12-18T16:25:15+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-18T16:25:15+00:00",
+  "seulement": [
+   "reel_instagram"
+  ],
+  "reprises": [
+   {
+    "le": "2026-12-18T16:25:15+00:00",
+    "rates": [
+     "reel_instagram"
+    ]
+   }
+  ]
  },
  {
   "tag": "cosmos-explique-20261218-1730",
