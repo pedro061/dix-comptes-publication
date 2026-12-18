@@ -979,11 +979,17 @@
   ],
   "renvoi": true,
   "premier_essai": "2026-12-18T16:04:48+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-18T16:04:48+00:00",
+  "essais": 2,
+  "publie_le": "2026-12-18T16:12:08+00:00",
   "reprises": [
    {
     "le": "2026-12-18T16:04:48+00:00",
+    "rates": [
+     "reel_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-18T16:12:08+00:00",
     "rates": [
      "reel_instagram"
     ]
@@ -1010,11 +1016,17 @@
   ],
   "renvoi": true,
   "premier_essai": "2026-12-18T16:08:22+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-18T16:08:22+00:00",
+  "essais": 2,
+  "publie_le": "2026-12-18T16:15:40+00:00",
   "reprises": [
    {
     "le": "2026-12-18T16:08:22+00:00",
+    "rates": [
+     "reel_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-18T16:15:40+00:00",
     "rates": [
      "reel_instagram"
     ]
