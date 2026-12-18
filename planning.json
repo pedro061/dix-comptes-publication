@@ -969,11 +969,26 @@
   "couverture": "miniature.jpg",
   "test": false,
   "statut": "EN ATTENTE",
-  "resultat": {},
+  "resultat": {
+   "reel_instagram": {
+    "ERREUR": "[ig-api-upload, 22158904 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 22158904 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 22158904 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   }
+  },
   "seulement": [
    "reel_instagram"
   ],
-  "renvoi": true
+  "renvoi": true,
+  "premier_essai": "2026-12-18T16:04:48+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-18T16:04:48+00:00",
+  "reprises": [
+   {
+    "le": "2026-12-18T16:04:48+00:00",
+    "rates": [
+     "reel_instagram"
+    ]
+   }
+  ]
  },
  {
   "tag": "ia-decodee-20261216-1900",
@@ -985,11 +1000,26 @@
   "couverture": "miniature.jpg",
   "test": false,
   "statut": "EN ATTENTE",
-  "resultat": {},
+  "resultat": {
+   "reel_instagram": {
+    "ERREUR": "[ig-api-upload, 29628391 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 29628391 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 29628391 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   }
+  },
   "seulement": [
    "reel_instagram"
   ],
-  "renvoi": true
+  "renvoi": true,
+  "premier_essai": "2026-12-18T16:08:22+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-18T16:08:22+00:00",
+  "reprises": [
+   {
+    "le": "2026-12-18T16:08:22+00:00",
+    "rates": [
+     "reel_instagram"
+    ]
+   }
+  ]
  },
  {
   "tag": "argent-malin-20261218-1715",
