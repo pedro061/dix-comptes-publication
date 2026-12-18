@@ -1278,8 +1278,30 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18460145254133349"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122101081923586800",
+    "video_id": "1795289494863618"
+   },
+   "story_instagram": {
+    "id": "18101840384663408"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "3313135222373504"
+   }
+  },
+  "premier_essai": "2026-12-18T19:28:01+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-18T19:28:01+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "vie-de-milliardaire-20261218-2044",
