@@ -285,6 +285,16 @@ def deja_publie(nom, caption, depuis):
                 t = _date(m.get("created_time"))
                 if t and t >= depuis and (m.get("description") or "").strip()[:60] == debut:
                     return {"video_id": m["id"], "deja_en_ligne": True}
+        elif nom == "carrousel_instagram":
+            for m in call("GET", f"{BASE}/{IG}/media", {"fields": "id,caption,timestamp", "limit": "15"}).get("data", []):
+                t = _date(m.get("timestamp"))
+                if t and t >= depuis and (m.get("caption") or "").strip()[:60] == debut:
+                    return {"id": m["id"], "deja_en_ligne": True}
+        elif nom == "carrousel_facebook":
+            for m in call("GET", f"{BASE}/{PAGE}/posts", {"fields": "id,message,created_time", "limit": "15"}, page_token()).get("data", []):
+                t = _date(m.get("created_time"))
+                if t and t >= depuis and (m.get("message") or "").strip()[:60] == debut:
+                    return {"id": m["id"], "deja_en_ligne": True}
         elif nom == "story_instagram":
             for m in call("GET", f"{BASE}/{IG}/stories", {"fields": "id,timestamp"}).get("data", []):
                 t = _date(m.get("timestamp"))
@@ -319,6 +329,60 @@ def tout(path, legende_file, cover=None, seulement=None):
             res[nom] = {"ERREUR": str(e)}
             log(f"ECHEC {NOM} {nom}: {e}")
     return res
+
+
+# ---------- carrousel (18/12/2026, décision de l'utilisateur : un carrousel par jour sur les 10 comptes) ----------
+
+def ig_carrousel(paths, caption=None):
+    """Conteneur carrousel Instagram (2 à 10 images JPEG, 4:5) ; chaque image est hébergée comme une couverture."""
+    if not 2 <= len(paths) <= 10:
+        raise SystemExit(f"Carrousel : 2 à 10 images, pas {len(paths)}")
+    enfants = []
+    for pth in paths:
+        enfants.append(call("POST", f"{BASE}/{IG}/media", {"image_url": cover_url(pth), "is_carousel_item": "true"})["id"])
+    for cid in enfants:
+        _ig_wait(cid, tries=60)
+    data = {"media_type": "CAROUSEL", "children": ",".join(enfants)}
+    if caption:
+        data["caption"] = caption
+    cid = call("POST", f"{BASE}/{IG}/media", data)["id"]
+    _ig_wait(cid, tries=60)
+    return cid
+
+
+def carrousel_instagram(paths, caption):
+    return ig_publish(ig_carrousel(paths, caption))
+
+
+def carrousel_facebook(paths, caption):
+    """Publication multi-photos sur la Page : photos importées non publiées, puis un seul post qui les regroupe."""
+    ids = [multipart(f"{BASE}/{PAGE}/photos", {"published": "false"}, "source", pth, page_token())["id"] for pth in paths]
+    data = {"message": caption}
+    for i, pid in enumerate(ids):
+        data[f"attached_media[{i}]"] = json.dumps({"media_fbid": pid})
+    return call("POST", f"{BASE}/{PAGE}/feed", data, page_token())
+
+
+def tout_carrousel(paths, legende_file, seulement=None):
+    caption = open(legende_file, encoding="utf-8-sig").read()
+    res = {}
+    for nom, fn in (("carrousel_instagram", lambda: carrousel_instagram(paths, caption)),
+                    ("carrousel_facebook", lambda: carrousel_facebook(paths, caption))):
+        if seulement and nom not in seulement:
+            continue
+        try:
+            res[nom] = fn()
+            log(f"OK {NOM} {nom}: {json.dumps(res[nom])}")
+        except SystemExit as e:
+            res[nom] = {"ERREUR": str(e)}
+            log(f"ECHEC {NOM} {nom}: {e}")
+    return res
+
+
+def test_carrousel(paths):
+    """Crée le conteneur carrousel Instagram sans le publier (il expire en 24 h)."""
+    return {"images": len(paths), "carrousel_instagram_conteneur": ig_carrousel(paths, "TEST - non publié"),
+            "NOTE": "Conteneur carrousel créé mais NON publié."}
 
 
 # ---------- test sans publication ----------
@@ -365,5 +429,9 @@ if __name__ == "__main__":
         p(tout(a[2], a[3], a[4] if len(a) > 4 else None))
     elif a[1] == "test":
         p(test(a[2], a[3] if len(a) > 3 else None))
+    elif a[1] == "test-carrousel":
+        p(test_carrousel(a[2:]))
+    elif a[1] == "carrousel":
+        p(tout_carrousel(a[3:], a[2]))
     else:
         print(__doc__)

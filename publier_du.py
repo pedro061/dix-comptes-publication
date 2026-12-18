@@ -31,6 +31,7 @@ RETARD_MAX = datetime.timedelta(hours=12)   # premier essai : pas plus de 12 h a
 REPRISE_MAX = datetime.timedelta(hours=2)   # reprises : jusqu'à 2 h après le premier essai
 ESSAIS_MAX = 6
 SORTIES = ("reel_instagram", "reel_facebook", "story_instagram", "story_facebook")
+SORTIES_CARROUSEL = ("carrousel_instagram", "carrousel_facebook")   # 18/12/2026 : créneaux « type »: « carrousel »
 
 
 def sh(*args):
@@ -63,7 +64,8 @@ def main():
         compte = it.get("compte")
         print(f"== {it['tag']}" + (f" [{compte}]" if compte else "") + f" ({it.get('nom', '')}) prévu {it['heure']}"
               + (f", reprise n° {essais}" if essais else ""), flush=True)
-        a_faire = list(it.get("seulement") or SORTIES)
+        carrousel = it.get("type") == "carrousel"
+        a_faire = list(it.get("seulement") or (SORTIES_CARROUSEL if carrousel else SORTIES))
         resultat = dict(it.get("resultat") or {}) if essais else {}
         resultat.pop("ERREUR", None)
         erreur_globale = None
@@ -85,13 +87,17 @@ def main():
                     video = os.path.join(d, it.get("video", "reel.mp4"))
                     cover = os.path.join(d, it["couverture"]) if it.get("couverture") else None
                     print("fichiers :", {f: os.path.getsize(os.path.join(d, f)) for f in os.listdir(d)}, flush=True)
+                    images = [os.path.join(d, n) for n in it.get("images", [])]
                     if it.get("test"):
-                        resultat = meta_api.test(video, cover)
+                        resultat = meta_api.test_carrousel(images) if carrousel else meta_api.test(video, cover)
                         a_faire = []
                     else:
                         leg = os.path.join(d, "legende.txt")
                         open(leg, "w", encoding="utf-8").write(it["legende"])
-                        resultat.update(meta_api.tout(video, leg, cover, a_faire))
+                        if carrousel:
+                            resultat.update(meta_api.tout_carrousel(images, leg, a_faire))
+                        else:
+                            resultat.update(meta_api.tout(video, leg, cover, a_faire))
             except (RuntimeError, SystemExit) as e:
                 erreur_globale = str(e)
         if it.get("test"):

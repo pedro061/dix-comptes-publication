@@ -4,6 +4,7 @@ RIEN N'EST PROGRAMMÉ SANS L'ACCORD EXPLICITE DE L'UTILISATEUR (règle des 10 co
 
 Usage (compte = argent-malin, ia-decodee, psycho-facts, histoire-folle) :
   python -I planifier.py <compte> "AAAA-MM-JJ HH:MM" <reel.mp4> <legende.txt> <couverture.jpg> [--nom "pilote"] [--test]
+  python -I planifier.py <compte> "AAAA-MM-JJ HH:MM" <dossier images 01.jpg…> <legende.txt> --carrousel [--nom "..."]   (18/12/2026)
   python -I planifier.py etat            -> affiche le planning (statuts, résultats)
   python -I planifier.py lancer          -> déclenche tout de suite une passe de publication
   python -I planifier.py annuler <tag> [<tag> ...] -> retire un créneau EN ATTENTE et supprime sa Release
@@ -98,6 +99,34 @@ def programmer(compte, quand, video, legende, couverture, nom="", test=False):
     return tag
 
 
+def programmer_carrousel(compte, quand, dossier, legende, nom="", test=False):
+    """18/12/2026 : carrousel (images 01.jpg, 02.jpg… du dossier, 2 à 10) : carrousel Instagram + post multi-photos Facebook."""
+    if compte not in COMPTES:
+        raise SystemExit(f"Compte inconnu : {compte} (attendu : {', '.join(COMPTES)})")
+    dt = datetime.datetime.strptime(quand, "%Y-%m-%d %H:%M").astimezone()
+    if not test and dt <= datetime.datetime.now().astimezone() + datetime.timedelta(minutes=10):
+        raise SystemExit("Créneau passé ou trop proche (moins de 10 min)")
+    images = sorted(f for f in os.listdir(dossier) if f.lower().endswith((".jpg", ".jpeg")) and f[:2].isdigit())
+    if not 2 <= len(images) <= 10 or not os.path.isfile(legende):
+        raise SystemExit(f"Carrousel : 2 à 10 images 01.jpg… et une légende (trouvé {len(images)} images)")
+    tag = ("test-" if test else "") + "carrousel-" + compte + "-" + dt.strftime("%Y%m%d-%H%M")
+    synchro()
+    plan = [it for it in charger() if it["tag"] != tag]
+    run("gh", "release", "delete", tag, "--repo", REPO, "--yes", "--cleanup-tag", check=False)
+    run("gh", "release", "create", tag, *[os.path.abspath(os.path.join(dossier, f)) + "#" + f for f in images],
+        "--repo", REPO, "--title", f"{tag} {nom}".strip(), "--notes", nom or tag)
+    noms = [x["name"] for x in json.loads(run("gh", "release", "view", tag, "--repo", REPO, "--json", "assets"))["assets"]]
+    if sorted(noms) != images:
+        raise SystemExit(f"Images stockées différentes : {noms}")
+    plan.append({"tag": tag, "compte": compte, "type": "carrousel", "heure": dt.isoformat(), "nom": nom,
+                 "legende": open(legende, encoding="utf-8-sig").read(), "images": images, "test": test,
+                 "statut": "EN ATTENTE", "resultat": {}})
+    plan.sort(key=lambda it: it["heure"])
+    pousser(plan, f"Programme {tag} {nom}".strip())
+    print(f"PROGRAMMÉ (cloud) : {tag} {nom} -> {dt:%d/%m/%Y %H:%M} (Paris)")
+    return tag
+
+
 def annuler(*tags):
     synchro()
     plan = charger()
@@ -136,4 +165,7 @@ if __name__ == "__main__":
         print(run("gh", "workflow", "run", "publier.yml", "--repo", REPO) or "Passe de publication lancée")
     else:
         nom = a[a.index("--nom") + 1] if "--nom" in a else ""
-        programmer(a[0], a[1], a[2], a[3], a[4], nom=nom, test="--test" in a)
+        if "--carrousel" in a:   # planifier.py <compte> "AAAA-MM-JJ HH:MM" <dossier des images> <legende.txt> --carrousel [--nom ...]
+            programmer_carrousel(a[0], a[1], a[2], a[3], nom=nom, test="--test" in a)
+        else:
+            programmer(a[0], a[1], a[2], a[3], a[4], nom=nom, test="--test" in a)
