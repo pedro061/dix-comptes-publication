@@ -1414,8 +1414,30 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18043394084894759"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122094669705596142",
+    "video_id": "2258980745040324"
+   },
+   "story_instagram": {
+    "id": "18149333812592343"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1173953582153430"
+   }
+  },
+  "premier_essai": "2026-12-18T20:58:05+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-18T20:58:05+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "argent-malin-20261219-1720",
