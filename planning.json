@@ -1003,19 +1003,16 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "PUBLIÉ",
   "resultat": {
    "reel_instagram": {
-    "ERREUR": "[ig-api-upload, 29628391 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 29628391 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 29628391 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "id": "18615515452064228"
    }
   },
-  "seulement": [
-   "reel_instagram"
-  ],
   "renvoi": true,
   "premier_essai": "2026-12-18T16:08:22+00:00",
-  "essais": 3,
-  "publie_le": "2026-12-18T16:20:31+00:00",
+  "essais": 4,
+  "publie_le": "2026-12-18T16:26:32+00:00",
   "reprises": [
    {
     "le": "2026-12-18T16:08:22+00:00",
@@ -1035,7 +1032,8 @@
      "reel_instagram"
     ]
    }
-  ]
+  ],
+  "videos_supprimees": true
  },
  {
   "tag": "argent-malin-20261218-1715",
@@ -1046,10 +1044,10 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "PUBLIÉ",
   "resultat": {
    "reel_instagram": {
-    "ERREUR": "[ig-api-upload, 16787060 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 16787060 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 16787060 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "id": "17918397234285846"
    },
    "reel_facebook": {
     "success": true,
@@ -1067,11 +1065,8 @@
    }
   },
   "premier_essai": "2026-12-18T16:25:15+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-18T16:25:15+00:00",
-  "seulement": [
-   "reel_instagram"
-  ],
+  "essais": 2,
+  "publie_le": "2026-12-18T16:27:41+00:00",
   "reprises": [
    {
     "le": "2026-12-18T16:25:15+00:00",
@@ -1079,7 +1074,8 @@
      "reel_instagram"
     ]
    }
-  ]
+  ],
+  "videos_supprimees": true
  },
  {
   "tag": "cosmos-explique-20261218-1730",
