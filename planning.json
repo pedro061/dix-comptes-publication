@@ -1394,5 +1394,17 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "ia-decodee-20261221-1911",
+  "compte": "ia-decodee",
+  "heure": "2026-12-21T19:11:00+01:00",
+  "nom": "ia-decodee 2026-12-21",
+  "legende": "En 1966, une secrétaire demande à son patron de sortir de la pièce. Pour parler seule à seule… avec un programme 🤖\nCe programme, c'est ELIZA, écrit au MIT par Joseph Weizenbaum (1964-1967) pour imiter un psychothérapeute. Il ne comprend rien : il repère un mot et le renvoie en question. Pourtant, des gens lui confient leurs secrets. Weizenbaum en est choqué et écrit en 1976 « Computer Power and Human Reason » pour mettre en garde. Ce piège a un nom : l'effet ELIZA, croire qu'une machine nous comprend.\n\n💬 Tu as déjà confié un secret à une IA ?\n📌 Enregistre-la pour la prochaine fois que tu parles à un chatbot.\n➕ Suis @iadecodee_fr pour comprendre l'IA sans jargon.\n\n📚 Sources : voir sources (Wikipédia et sources citées).\n🤖 Images créées avec l'IA.\n\n#ia #intelligenceartificielle #chatbot #lesaviezvous #tech\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
