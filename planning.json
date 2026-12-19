@@ -1536,7 +1536,22 @@
    "reel_instagram"
   ],
   "renvoi": true,
-  "resultat": {}
+  "resultat": {
+   "reel_instagram": {
+    "ERREUR": "[ig-api-upload, 25830877 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 25830877 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 25830877 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   }
+  },
+  "premier_essai": "2026-12-19T16:54:11+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-19T16:54:11+00:00",
+  "reprises": [
+   {
+    "le": "2026-12-19T16:54:11+00:00",
+    "rates": [
+     "reel_instagram"
+    ]
+   }
+  ]
  },
  {
   "tag": "psycho-facts-20261219-1804",
