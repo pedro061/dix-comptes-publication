@@ -1560,10 +1560,10 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "PUBLIÉ",
   "resultat": {
    "reel_instagram": {
-    "ERREUR": "[ig-api-upload, 40248551 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 40248551 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 40248551 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "id": "18124232722767157"
    },
    "reel_facebook": {
     "success": true,
@@ -1581,11 +1581,8 @@
    }
   },
   "premier_essai": "2026-12-19T17:12:49+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-19T17:12:49+00:00",
-  "seulement": [
-   "reel_instagram"
-  ],
+  "essais": 2,
+  "publie_le": "2026-12-19T17:15:22+00:00",
   "reprises": [
    {
     "le": "2026-12-19T17:12:49+00:00",
@@ -1593,7 +1590,8 @@
      "reel_instagram"
     ]
    }
-  ]
+  ],
+  "videos_supprimees": true
  },
  {
   "tag": "ia-decodee-20261219-1906",
