@@ -1602,10 +1602,10 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "PUBLIÉ",
   "resultat": {
    "reel_instagram": {
-    "ERREUR": "[ig-api-upload, 32100410 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 32100410 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 32100410 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "id": "17962934460289745"
    },
    "reel_facebook": {
     "success": true,
@@ -1623,11 +1623,8 @@
    }
   },
   "premier_essai": "2026-12-19T18:15:23+00:00",
-  "essais": 2,
-  "publie_le": "2026-12-19T18:19:38+00:00",
-  "seulement": [
-   "reel_instagram"
-  ],
+  "essais": 3,
+  "publie_le": "2026-12-19T18:23:18+00:00",
   "reprises": [
    {
     "le": "2026-12-19T18:15:23+00:00",
@@ -1641,7 +1638,8 @@
      "reel_instagram"
     ]
    }
-  ]
+  ],
+  "videos_supprimees": true
  },
  {
   "tag": "histoire-folle-20261219-2012",
