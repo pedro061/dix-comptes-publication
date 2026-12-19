@@ -1623,14 +1623,20 @@
    }
   },
   "premier_essai": "2026-12-19T18:15:23+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-19T18:15:23+00:00",
+  "essais": 2,
+  "publie_le": "2026-12-19T18:19:38+00:00",
   "seulement": [
    "reel_instagram"
   ],
   "reprises": [
    {
     "le": "2026-12-19T18:15:23+00:00",
+    "rates": [
+     "reel_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-19T18:19:38+00:00",
     "rates": [
      "reel_instagram"
     ]
