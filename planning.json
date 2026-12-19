@@ -1837,7 +1837,7 @@
   "statut": "EN ATTENTE",
   "resultat": {
    "reel_instagram": {
-    "ERREUR": "[ig-api-upload, 60524684 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 60524684 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || ERREUR API: {\"error\":{\"code\":1,\"message\":\"Please reduce the amount of data you're asking for, then retry your request\"}}"
+    "ERREUR": "[ig-api-upload, 60524684 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 60524684 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 60524684 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
    },
    "reel_facebook": {
     "success": true,
@@ -1855,8 +1855,8 @@
    }
   },
   "premier_essai": "2026-12-19T21:02:55+00:00",
-  "essais": 3,
-  "publie_le": "2026-12-19T21:10:09+00:00",
+  "essais": 4,
+  "publie_le": "2026-12-19T21:14:18+00:00",
   "seulement": [
    "reel_instagram"
   ],
@@ -1875,6 +1875,12 @@
    },
    {
     "le": "2026-12-19T21:10:09+00:00",
+    "rates": [
+     "reel_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-19T21:14:18+00:00",
     "rates": [
      "reel_instagram"
     ]
