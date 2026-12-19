@@ -1836,6 +1836,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-argent-malin-20261222-2227",
+  "compte": "argent-malin",
+  "type": "carrousel",
+  "heure": "2026-12-22T22:27:00+01:00",
+  "nom": "carrousel argent-malin 2026-12-22",
+  "legende": "Les 2 pizzas les plus chères de l'histoire 🍕\nLe 22 mai 2010, Laszlo Hanyecz paie 10 000 bitcoins pour 2 pizzas (environ 41 $). Au plus haut de 2025, plus d'un milliard de dollars. La leçon : le coût d'opportunité. Histoire vraie, pas un conseil d'investissement : le bitcoin est très volatil.\n\n💬 Tu aurais gardé les bitcoins ou mangé les pizzas ?\n📚 Sources : Fortune, Decrypt, Wikipédia.\n🤖 Images créées avec l'IA.\n\n#argent #bitcoin #finance #epargne\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-histoire-folle-20261222-2228",
   "compte": "histoire-folle",
   "type": "carrousel",
