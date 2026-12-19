@@ -1816,6 +1816,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-dossiers-inexpliques-20261221-2211",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2026-12-21T22:11:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2026-12-21",
+  "legende": "3 gardiens de phare disparus : 4 indices 🌊\nÎles Flannan, Écosse, décembre 1900 : James Ducat, Thomas Marshall et Donald MacArthur disparaissent. L'enquête conclut à une vague énorme ; leurs corps n'ont jamais été retrouvés.\n\n💬 Tu crois à la vague géante ?\n📚 Sources : Wikipédia « Flannan Isles Lighthouse », National Records of Scotland.\n🤖 Images créées avec l'IA.\n\n#mystere #enigme #inexplique #histoirevraie\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-vie-de-milliardaire-20261221-2214",
   "compte": "vie-de-milliardaire",
   "type": "carrousel",
