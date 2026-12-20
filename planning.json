@@ -1936,8 +1936,30 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18131437349299109"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122107201299581381",
+    "video_id": "2023308488647043"
+   },
+   "story_instagram": {
+    "id": "18511100815103839"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1485570843004211"
+   }
+  },
+  "premier_essai": "2026-12-20T16:48:01+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-20T16:48:01+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "mental-de-fer-20261220-1741",
@@ -1949,7 +1971,39 @@
   "couverture": "miniature.jpg",
   "test": false,
   "statut": "EN ATTENTE",
-  "resultat": {}
+  "resultat": {
+   "reel_instagram": {
+    "id": "18081617627453971"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122103072651586800",
+    "video_id": "1180130844413202"
+   },
+   "story_instagram": {
+    "ERREUR": "[ig-api-upload, 25753968 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 25753968 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 25753968 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "3764423447057709"
+   }
+  },
+  "premier_essai": "2026-12-20T16:55:32+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-20T16:55:32+00:00",
+  "seulement": [
+   "story_instagram"
+  ],
+  "reprises": [
+   {
+    "le": "2026-12-20T16:55:32+00:00",
+    "rates": [
+     "story_instagram"
+    ]
+   }
+  ]
  },
  {
   "tag": "psycho-facts-20261220-1814",
