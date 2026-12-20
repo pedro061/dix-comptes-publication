@@ -2300,14 +2300,20 @@
    }
   },
   "premier_essai": "2026-12-20T19:45:44+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-20T19:45:44+00:00",
+  "essais": 2,
+  "publie_le": "2026-12-20T19:49:41+00:00",
   "seulement": [
    "story_instagram"
   ],
   "reprises": [
    {
     "le": "2026-12-20T19:45:44+00:00",
+    "rates": [
+     "story_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-20T19:49:41+00:00",
     "rates": [
      "story_instagram"
     ]
