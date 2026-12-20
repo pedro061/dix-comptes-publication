@@ -2136,7 +2136,39 @@
   "couverture": "miniature.jpg",
   "test": false,
   "statut": "EN ATTENTE",
-  "resultat": {}
+  "resultat": {
+   "reel_instagram": {
+    "ERREUR": "[ig-api-upload, 20537427 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 20537427 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 20537427 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122099589633591450",
+    "video_id": "1664605015468423"
+   },
+   "story_instagram": {
+    "id": "17978757102191000"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1627796819034791"
+   }
+  },
+  "premier_essai": "2026-12-20T18:23:11+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-20T18:23:11+00:00",
+  "seulement": [
+   "reel_instagram"
+  ],
+  "reprises": [
+   {
+    "le": "2026-12-20T18:23:11+00:00",
+    "rates": [
+     "reel_instagram"
+    ]
+   }
+  ]
  },
  {
   "tag": "histoire-folle-20261220-1946",
