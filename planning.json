@@ -2049,7 +2049,7 @@
   "statut": "EN ATTENTE",
   "resultat": {
    "reel_instagram": {
-    "ERREUR": "[ig-api-upload, 23529914 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 23529914 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 23529914 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "ERREUR": "[ig-api-upload, 23529914 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":false,\\\"error\\\":{\\\"message\\\":\\\"{\\\\\\\"message\\\\\\\":\\\\\\\"(OVERALL_TIMEOUT) Overall timeout after '22173'ms for tier 'instagram.distillery.media_service', please follow wiki https:\\\\\\\\\\\\/\\\\\\\\\\\\/fburl.com\\\\\\\\\\\\/overall_timeout to debug it TAAL[BLAME_dirs,www\\\\\\\\\\\\/flib\\\\\\\\\\\\/core\\\\\\\\\\\\/servicerouter\\\\\\\\\\\\/,www\\\\\\\\\\\\/flib\\\\\\\\\\\\/core\\\\\\\\\\\\/thrift\\\\\\\\\\\\/,www\\\\\\\\\\\\/flib\\\\\\\\\\\\/thrift\\\\\\\\\\\\/]\\\\\\\\n\\\\\\\"}\\\"}}\"}} || [ig-api-upload, 23529914 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 23529914 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
    },
    "reel_facebook": {
     "success": true,
@@ -2058,7 +2058,7 @@
     "video_id": "1199145149332755"
    },
    "story_instagram": {
-    "ERREUR": "[ig-api-upload, 23529914 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 23529914 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 23529914 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "id": "18402885538161480"
    },
    "story_facebook": {
     "success": true,
@@ -2067,11 +2067,10 @@
    }
   },
   "premier_essai": "2026-12-20T17:38:17+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-20T17:38:17+00:00",
+  "essais": 2,
+  "publie_le": "2026-12-20T17:44:12+00:00",
   "seulement": [
-   "reel_instagram",
-   "story_instagram"
+   "reel_instagram"
   ],
   "reprises": [
    {
@@ -2079,6 +2078,12 @@
     "rates": [
      "reel_instagram",
      "story_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-20T17:44:12+00:00",
+    "rates": [
+     "reel_instagram"
     ]
    }
   ]
