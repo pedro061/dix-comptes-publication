@@ -2280,7 +2280,39 @@
   "couverture": "miniature.jpg",
   "test": false,
   "statut": "EN ATTENTE",
-  "resultat": {}
+  "resultat": {
+   "reel_instagram": {
+    "id": "18114197774626554"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122096239407596142",
+    "video_id": "1164954862811907"
+   },
+   "story_instagram": {
+    "ERREUR": "[ig-api-upload, 66448387 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 66448387 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 66448387 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1650880929598441"
+   }
+  },
+  "premier_essai": "2026-12-20T19:45:44+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-20T19:45:44+00:00",
+  "seulement": [
+   "story_instagram"
+  ],
+  "reprises": [
+   {
+    "le": "2026-12-20T19:45:44+00:00",
+    "rates": [
+     "story_instagram"
+    ]
+   }
+  ]
  },
  {
   "tag": "argent-malin-20261221-1724",
