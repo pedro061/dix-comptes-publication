@@ -1970,7 +1970,7 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "PUBLIÉ",
   "resultat": {
    "reel_instagram": {
     "id": "18081617627453971"
@@ -1982,7 +1982,7 @@
     "video_id": "1180130844413202"
    },
    "story_instagram": {
-    "ERREUR": "[ig-api-upload, 25753968 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 25753968 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 25753968 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "id": "18126409007049209"
    },
    "story_facebook": {
     "success": true,
@@ -1991,11 +1991,8 @@
    }
   },
   "premier_essai": "2026-12-20T16:55:32+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-20T16:55:32+00:00",
-  "seulement": [
-   "story_instagram"
-  ],
+  "essais": 2,
+  "publie_le": "2026-12-20T16:56:38+00:00",
   "reprises": [
    {
     "le": "2026-12-20T16:55:32+00:00",
@@ -2003,7 +2000,8 @@
      "story_instagram"
     ]
    }
-  ]
+  ],
+  "videos_supprimees": true
  },
  {
   "tag": "psycho-facts-20261220-1814",
