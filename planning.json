@@ -2624,7 +2624,41 @@
   "couverture": "miniature.jpg",
   "test": false,
   "statut": "EN ATTENTE",
-  "resultat": {}
+  "resultat": {
+   "reel_instagram": {
+    "ERREUR": "[ig-api-upload, 75824812 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 75824812 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 75824812 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122110378677575474",
+    "video_id": "1687274749610186"
+   },
+   "story_instagram": {
+    "ERREUR": "[ig-api-upload, 75824812 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 75824812 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 75824812 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2731286990623821"
+   }
+  },
+  "premier_essai": "2026-12-21T19:13:40+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-21T19:13:40+00:00",
+  "seulement": [
+   "reel_instagram",
+   "story_instagram"
+  ],
+  "reprises": [
+   {
+    "le": "2026-12-21T19:13:40+00:00",
+    "rates": [
+     "reel_instagram",
+     "story_instagram"
+    ]
+   }
+  ]
  },
  {
   "tag": "ton-corps-explique-20261221-2043",
