@@ -2635,7 +2635,7 @@
     "video_id": "1687274749610186"
    },
    "story_instagram": {
-    "ERREUR": "[ig-api-upload, 75824812 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 75824812 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 75824812 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "id": "18138171532689353"
    },
    "story_facebook": {
     "success": true,
@@ -2644,11 +2644,10 @@
    }
   },
   "premier_essai": "2026-12-21T19:13:40+00:00",
-  "essais": 3,
-  "publie_le": "2026-12-21T19:29:13+00:00",
+  "essais": 4,
+  "publie_le": "2026-12-21T19:35:48+00:00",
   "seulement": [
-   "reel_instagram",
-   "story_instagram"
+   "reel_instagram"
   ],
   "reprises": [
    {
@@ -2670,6 +2669,12 @@
     "rates": [
      "reel_instagram",
      "story_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-21T19:35:48+00:00",
+    "rates": [
+     "reel_instagram"
     ]
    }
   ]
