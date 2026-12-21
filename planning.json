@@ -2533,7 +2533,7 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "PUBLIÉ",
   "resultat": {
    "reel_instagram": {
     "id": "18114697820209520"
@@ -2545,7 +2545,7 @@
     "video_id": "1041147615719301"
    },
    "story_instagram": {
-    "ERREUR": "[ig-api-upload, 21863167 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 21863167 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 21863167 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "id": "17885557779631730"
    },
    "story_facebook": {
     "success": true,
@@ -2554,11 +2554,8 @@
    }
   },
   "premier_essai": "2026-12-21T18:23:45+00:00",
-  "essais": 3,
-  "publie_le": "2026-12-21T18:37:52+00:00",
-  "seulement": [
-   "story_instagram"
-  ],
+  "essais": 4,
+  "publie_le": "2026-12-21T18:45:35+00:00",
   "reprises": [
    {
     "le": "2026-12-21T18:23:45+00:00",
@@ -2580,7 +2577,8 @@
      "story_instagram"
     ]
    }
-  ]
+  ],
+  "videos_supprimees": true
  },
  {
   "tag": "dossiers-inexpliques-20261221-1931",
