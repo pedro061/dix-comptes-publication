@@ -2706,7 +2706,7 @@
     "video_id": "1646612213334544"
    },
    "story_instagram": {
-    "ERREUR": "[ig-api-upload, 20173891 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 20173891 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 20173891 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "id": "17913068595671014"
    },
    "story_facebook": {
     "success": true,
@@ -2715,11 +2715,10 @@
    }
   },
   "premier_essai": "2026-12-21T19:53:19+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-21T19:53:19+00:00",
+  "essais": 2,
+  "publie_le": "2026-12-21T19:58:15+00:00",
   "seulement": [
-   "reel_instagram",
-   "story_instagram"
+   "reel_instagram"
   ],
   "reprises": [
    {
@@ -2727,6 +2726,12 @@
     "rates": [
      "reel_instagram",
      "story_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-21T19:58:15+00:00",
+    "rates": [
+     "reel_instagram"
     ]
    }
   ]
@@ -2741,7 +2746,39 @@
   "couverture": "miniature.jpg",
   "test": false,
   "statut": "EN ATTENTE",
-  "resultat": {}
+  "resultat": {
+   "reel_instagram": {
+    "ERREUR": "[ig-api-upload, 48244738 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 48244738 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 48244738 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122097116877596142",
+    "video_id": "30190880323932130"
+   },
+   "story_instagram": {
+    "id": "18084907376751880"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1195458432936735"
+   }
+  },
+  "premier_essai": "2026-12-21T20:03:42+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-21T20:03:42+00:00",
+  "seulement": [
+   "reel_instagram"
+  ],
+  "reprises": [
+   {
+    "le": "2026-12-21T20:03:42+00:00",
+    "rates": [
+     "reel_instagram"
+    ]
+   }
+  ]
  },
  {
   "tag": "carrousel-empires-20261221-2204",
