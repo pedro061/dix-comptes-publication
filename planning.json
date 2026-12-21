@@ -2362,7 +2362,41 @@
   "couverture": "miniature.jpg",
   "test": false,
   "statut": "EN ATTENTE",
-  "resultat": {}
+  "resultat": {
+   "reel_instagram": {
+    "ERREUR": "[ig-api-upload, 19695238 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 19695238 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 19695238 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122107788639581381",
+    "video_id": "1570728758482506"
+   },
+   "story_instagram": {
+    "ERREUR": "[ig-api-upload, 19695238 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 19695238 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 19695238 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1740977007581617"
+   }
+  },
+  "premier_essai": "2026-12-21T16:42:57+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-21T16:42:57+00:00",
+  "seulement": [
+   "reel_instagram",
+   "story_instagram"
+  ],
+  "reprises": [
+   {
+    "le": "2026-12-21T16:42:57+00:00",
+    "rates": [
+     "reel_instagram",
+     "story_instagram"
+    ]
+   }
+  ]
  },
  {
   "tag": "mental-de-fer-20261221-1751",
