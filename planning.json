@@ -2958,8 +2958,20 @@
    "06.jpg"
   ],
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "carrousel_instagram": {
+    "id": "18135307582888675"
+   },
+   "carrousel_facebook": {
+    "id": "1550396354814058_122104364829586800",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "premier_essai": "2026-12-21T21:46:59+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-21T21:46:59+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "argent-malin-20261222-1708",
