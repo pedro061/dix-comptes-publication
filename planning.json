@@ -2361,10 +2361,10 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "PUBLIÉ",
   "resultat": {
    "reel_instagram": {
-    "ERREUR": "[ig-api-upload, 19695238 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 19695238 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 19695238 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "id": "18490463314116487"
    },
    "reel_facebook": {
     "success": true,
@@ -2382,11 +2382,8 @@
    }
   },
   "premier_essai": "2026-12-21T16:42:57+00:00",
-  "essais": 4,
-  "publie_le": "2026-12-21T16:55:10+00:00",
-  "seulement": [
-   "reel_instagram"
-  ],
+  "essais": 5,
+  "publie_le": "2026-12-21T17:06:17+00:00",
   "reprises": [
    {
     "le": "2026-12-21T16:42:57+00:00",
@@ -2413,7 +2410,8 @@
      "reel_instagram"
     ]
    }
-  ]
+  ],
+  "videos_supprimees": true
  },
  {
   "tag": "mental-de-fer-20261221-1751",
@@ -2424,10 +2422,10 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "PUBLIÉ",
   "resultat": {
    "reel_instagram": {
-    "ERREUR": "[ig-api-upload, 28816578 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 28816578 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 28816578 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "id": "18352869673256593"
    },
    "reel_facebook": {
     "success": true,
@@ -2436,7 +2434,7 @@
     "video_id": "2213322702607650"
    },
    "story_instagram": {
-    "ERREUR": "[ig-api-upload, 28816578 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 28816578 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 28816578 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "id": "18117499376249360"
    },
    "story_facebook": {
     "success": true,
@@ -2445,12 +2443,8 @@
    }
   },
   "premier_essai": "2026-12-21T17:02:35+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-21T17:02:35+00:00",
-  "seulement": [
-   "reel_instagram",
-   "story_instagram"
-  ],
+  "essais": 2,
+  "publie_le": "2026-12-21T17:08:27+00:00",
   "reprises": [
    {
     "le": "2026-12-21T17:02:35+00:00",
@@ -2459,7 +2453,8 @@
      "story_instagram"
     ]
    }
-  ]
+  ],
+  "videos_supprimees": true
  },
  {
   "tag": "psycho-facts-20261221-1811",
