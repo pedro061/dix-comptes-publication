@@ -2536,7 +2536,7 @@
   "statut": "EN ATTENTE",
   "resultat": {
    "reel_instagram": {
-    "ERREUR": "[ig-api-upload, 21863167 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 21863167 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 21863167 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "id": "18114697820209520"
    },
    "reel_facebook": {
     "success": true,
@@ -2554,10 +2554,9 @@
    }
   },
   "premier_essai": "2026-12-21T18:23:45+00:00",
-  "essais": 2,
-  "publie_le": "2026-12-21T18:30:59+00:00",
+  "essais": 3,
+  "publie_le": "2026-12-21T18:37:52+00:00",
   "seulement": [
-   "reel_instagram",
    "story_instagram"
   ],
   "reprises": [
@@ -2574,6 +2573,12 @@
      "reel_instagram",
      "story_instagram"
     ]
+   },
+   {
+    "le": "2026-12-21T18:37:52+00:00",
+    "rates": [
+     "story_instagram"
+    ]
    }
   ]
  },
@@ -2586,8 +2591,30 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18406459480200794"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122100656217591450",
+    "video_id": "1725220789217884"
+   },
+   "story_instagram": {
+    "id": "18127032967946395"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1667882238358413"
+   }
+  },
+  "premier_essai": "2026-12-21T18:43:19+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-21T18:43:19+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "histoire-folle-20261221-2003",
