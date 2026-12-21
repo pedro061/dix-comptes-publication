@@ -2857,7 +2857,29 @@
   ],
   "test": false,
   "statut": "EN ATTENTE",
-  "resultat": {}
+  "resultat": {
+   "carrousel_instagram": {
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Le contenu n’est pas prêt à être publié, patientez un peu\",\"error_user_title\":\"Impossible de publier\",\"fbtrace_id\":\"ApQkjpUX4mXsqLamfq_MSXB\"}}"
+   },
+   "carrousel_facebook": {
+    "id": "1552786007913825_122100784755591450",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "premier_essai": "2026-12-21T21:16:39+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-21T21:16:39+00:00",
+  "seulement": [
+   "carrousel_instagram"
+  ],
+  "reprises": [
+   {
+    "le": "2026-12-21T21:16:39+00:00",
+    "rates": [
+     "carrousel_instagram"
+    ]
+   }
+  ]
  },
  {
   "tag": "carrousel-vie-de-milliardaire-20261221-2214",
@@ -2876,8 +2898,20 @@
    "07.jpg"
   ],
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "carrousel_instagram": {
+    "id": "18137021458868130"
+   },
+   "carrousel_facebook": {
+    "id": "1519520977913695_122100708183590773",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "premier_essai": "2026-12-21T21:17:48+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-21T21:17:48+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "carrousel-ton-corps-explique-20261221-2234",
