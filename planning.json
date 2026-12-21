@@ -2554,8 +2554,8 @@
    }
   },
   "premier_essai": "2026-12-21T18:23:45+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-21T18:23:45+00:00",
+  "essais": 2,
+  "publie_le": "2026-12-21T18:30:59+00:00",
   "seulement": [
    "reel_instagram",
    "story_instagram"
@@ -2563,6 +2563,13 @@
   "reprises": [
    {
     "le": "2026-12-21T18:23:45+00:00",
+    "rates": [
+     "reel_instagram",
+     "story_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-21T18:30:59+00:00",
     "rates": [
      "reel_instagram",
      "story_instagram"
