@@ -3049,7 +3049,7 @@
     "id": "17922439290264903"
    },
    "story_instagram": {
-    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"ABn3RshTDsxs5ULGXm9BP34\"}} || ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"A4vwxDPKe-gYan9SnXj-bWn\"}} || ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"A0O152T5snP_WonznM31f6w\"}}"
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"ACd0-odfcF1jYVOsMtT8eW5\"}} || ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"A0_WqSM-zoqTcHQT0JTSKFy\"}} || [ig-api-upload, 18116159 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
    }
   },
   "seulement": [
@@ -3070,11 +3070,17 @@
    }
   },
   "premier_essai": "2026-12-22T21:25:10+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-22T21:25:10+00:00",
+  "essais": 2,
+  "publie_le": "2026-12-22T21:27:17+00:00",
   "reprises": [
    {
     "le": "2026-12-22T21:25:10+00:00",
+    "rates": [
+     "story_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-22T21:27:17+00:00",
     "rates": [
      "story_instagram"
     ]
@@ -3591,7 +3597,29 @@
   ],
   "test": false,
   "statut": "EN ATTENTE",
-  "resultat": {}
+  "resultat": {
+   "carrousel_instagram": {
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AuSxo4XbCQF6bAiPIKU4oMX\"}}"
+   },
+   "carrousel_facebook": {
+    "id": "1585196688000481_122098089267596142",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "premier_essai": "2026-12-22T21:28:19+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-22T21:28:19+00:00",
+  "seulement": [
+   "carrousel_instagram"
+  ],
+  "reprises": [
+   {
+    "le": "2026-12-22T21:28:19+00:00",
+    "rates": [
+     "carrousel_instagram"
+    ]
+   }
+  ]
  },
  {
   "tag": "carrousel-argent-malin-20261222-2227",
