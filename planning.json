@@ -3097,7 +3097,7 @@
     "id": "17922439290264903"
    },
    "story_instagram": {
-    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AdYzrq5KLux3zR1yMZFrRQk\"}} || ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AjjseyyrzH9GOsTVZsCYcaa\"}} || [ig-api-upload, 18116159 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"ALy60we6sb_uZ5GZubJV5jL\"}} || ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AvpQCrA-HsXGMAgGUtzuBqw\"}} || [ig-api-upload, 18116159 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
    }
   },
   "seulement": [
@@ -3118,8 +3118,8 @@
    }
   },
   "premier_essai": "2026-12-22T21:25:10+00:00",
-  "essais": 4,
-  "publie_le": "2026-12-22T21:37:15+00:00",
+  "essais": 5,
+  "publie_le": "2026-12-22T21:42:40+00:00",
   "reprises": [
    {
     "le": "2026-12-22T21:25:10+00:00",
@@ -3144,8 +3144,15 @@
     "rates": [
      "story_instagram"
     ]
+   },
+   {
+    "le": "2026-12-22T21:42:40+00:00",
+    "rates": [
+     "story_instagram"
+    ]
    }
-  ]
+  ],
+  "pas_avant": "2026-12-22T22:02:40+00:00"
  },
  {
   "tag": "ia-decodee-20261222-1914",
