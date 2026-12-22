@@ -3091,18 +3091,15 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "PUBLIÉ",
   "resultat": {
    "reel_instagram": {
     "id": "17922439290264903"
    },
    "story_instagram": {
-    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"ALy60we6sb_uZ5GZubJV5jL\"}} || ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AvpQCrA-HsXGMAgGUtzuBqw\"}} || [ig-api-upload, 18116159 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "id": "18150776485593425"
    }
   },
-  "seulement": [
-   "story_instagram"
-  ],
   "heure_origine": "2026-12-22T18:32:00+01:00",
   "resultat_avant": {
    "reel_facebook": {
@@ -3118,8 +3115,8 @@
    }
   },
   "premier_essai": "2026-12-22T21:25:10+00:00",
-  "essais": 5,
-  "publie_le": "2026-12-22T21:42:40+00:00",
+  "essais": 6,
+  "publie_le": "2026-12-22T22:17:45+00:00",
   "reprises": [
    {
     "le": "2026-12-22T21:25:10+00:00",
@@ -3152,7 +3149,8 @@
     ]
    }
   ],
-  "pas_avant": "2026-12-22T22:02:40+00:00"
+  "pas_avant": "2026-12-22T22:02:40+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "ia-decodee-20261222-1914",
@@ -3314,7 +3312,7 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "PUBLIÉ",
   "resultat": {
    "reel_instagram": {
     "id": "17948943003393700"
@@ -3326,7 +3324,7 @@
     "video_id": "1154125737224138"
    },
    "story_instagram": {
-    "ERREUR": "[ig-api-upload, 39650323 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 39650323 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 39650323 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "id": "18135155533840913"
    },
    "story_facebook": {
     "success": true,
@@ -3335,11 +3333,8 @@
    }
   },
   "premier_essai": "2026-12-22T19:40:46+00:00",
-  "essais": 6,
-  "publie_le": "2026-12-22T20:19:42+00:00",
-  "seulement": [
-   "story_instagram"
-  ],
+  "essais": 7,
+  "publie_le": "2026-12-22T22:18:26+00:00",
   "reprises": [
    {
     "le": "2026-12-22T19:40:46+00:00",
@@ -3371,7 +3366,8 @@
      "story_instagram"
     ]
    }
-  ]
+  ],
+  "videos_supprimees": true
  },
  {
   "tag": "ton-corps-explique-20261222-2044",
@@ -3666,7 +3662,7 @@
   "statut": "EN ATTENTE",
   "resultat": {
    "carrousel_instagram": {
-    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AR0ru0xuFbhftNzz1MF0N3j\"}}"
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Nous restreignons certaines activités afin de protéger notre communauté. Si vous pensez que nous avons fait erreur, faites-le-nous savoir.\",\"error_user_title\":\"l’action est bloquée\",\"fbtrace_id\":\"ALq_fttbLDR1DQ4I_2tE7-s\"}}"
    },
    "carrousel_facebook": {
     "id": "1585196688000481_122098089267596142",
@@ -3674,8 +3670,8 @@
    }
   },
   "premier_essai": "2026-12-22T21:28:19+00:00",
-  "essais": 3,
-  "publie_le": "2026-12-22T21:37:53+00:00",
+  "essais": 4,
+  "publie_le": "2026-12-22T22:19:17+00:00",
   "seulement": [
    "carrousel_instagram"
   ],
@@ -3697,8 +3693,15 @@
     "rates": [
      "carrousel_instagram"
     ]
+   },
+   {
+    "le": "2026-12-22T22:19:17+00:00",
+    "rates": [
+     "carrousel_instagram"
+    ]
    }
-  ]
+  ],
+  "pas_avant": "2026-12-22T22:39:17+00:00"
  },
  {
   "tag": "carrousel-argent-malin-20261222-2227",
