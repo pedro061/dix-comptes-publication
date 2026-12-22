@@ -55,6 +55,8 @@ def main():
         quand = datetime.datetime.fromisoformat(it["heure"])
         if quand > now:
             continue
+        if it.get("pas_avant") and now < datetime.datetime.fromisoformat(it["pas_avant"]):
+            continue
         essais = int(it.get("essais", 0))
         if essais == 0 and now - quand > RETARD_MAX:
             it["statut"] = "ÉCHEC"
@@ -118,13 +120,16 @@ def main():
         it["resultat"] = resultat
         it["essais"] = essais
         it["publie_le"] = maintenant()
-        # 22/12/2026 : « l'action est bloquée » (2207051) = Instagram restreint ce compte. Ne pas insister : ÉCHEC tout de suite.
+        # 22/12/2026 : « l'action est bloquée » (2207051) = Instagram restreint ce compte un moment. Ne pas insister : 30 min de pause.
         bloque = any("2207051" in json.dumps(resultat.get(n) or "") for n in rates)
         if not rates:
             it["statut"] = "TEST OK" if it.get("test") else "PUBLIÉ"
             it.pop("seulement", None)
-        elif not it.get("test") and not bloque and essais < ESSAIS_MAX and now - premier < REPRISE_MAX:
+        elif not it.get("test") and essais < ESSAIS_MAX and now - premier < REPRISE_MAX:
             it["seulement"] = rates
+            it.pop("pas_avant", None)
+            if bloque:
+                it["pas_avant"] = (now + datetime.timedelta(minutes=30)).isoformat(timespec="seconds")
             it["reprises"] = it.get("reprises", []) + [{"le": maintenant(), "rates": rates}]
             print(f"À REPRENDRE au prochain passage : {rates}", flush=True)
         else:
