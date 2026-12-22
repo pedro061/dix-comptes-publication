@@ -3088,14 +3088,20 @@
    }
   },
   "premier_essai": "2026-12-22T16:42:45+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-22T16:42:45+00:00",
+  "essais": 2,
+  "publie_le": "2026-12-22T16:46:26+00:00",
   "seulement": [
    "reel_instagram"
   ],
   "reprises": [
    {
     "le": "2026-12-22T16:42:45+00:00",
+    "rates": [
+     "reel_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-22T16:46:26+00:00",
     "rates": [
      "reel_instagram"
     ]
