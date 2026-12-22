@@ -85,6 +85,10 @@ def main():
                 if a_faire:
                     sh("gh", "release", "download", it["tag"], "-D", d, "--clobber")
                     video = os.path.join(d, it.get("video", "reel.mp4"))
+                    if hasattr(meta_api, "VIDEO_URL"):   # 22/12/2026 : Instagram télécharge la vidéo depuis la Release (dépôt public)
+                        depot = os.environ.get("GH_REPO") or os.environ.get("GITHUB_REPOSITORY")
+                        meta_api.VIDEO_URL = (f"https://github.com/{depot}/releases/download/{it['tag']}/{os.path.basename(video)}"
+                                              if depot and not carrousel else None)
                     cover = os.path.join(d, it["couverture"]) if it.get("couverture") else None
                     print("fichiers :", {f: os.path.getsize(os.path.join(d, f)) for f in os.listdir(d)}, flush=True)
                     images = [os.path.join(d, n) for n in it.get("images", [])]

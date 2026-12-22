@@ -46,6 +46,9 @@ def _pages():
 
 PAGES = _pages()  # {page_id: {"name", "token", "ig_id", "ig"}}
 TOKEN = IG = PAGE = None
+# 22/12/2026 : adresse publique de la vidéo (Release GitHub), donnée par publier_du.py. Instagram va la chercher lui-même :
+# l'envoi direct (rupload) échouait souvent (« ProcessingFailedError ») sur les 10 comptes, le lien passe avec les mêmes fichiers.
+VIDEO_URL = None
 NOM = ""
 
 
@@ -176,7 +179,7 @@ def _ig_wait(container, tries=120):
 
 def ig_container(media_type, path, caption=None, cover=None, essais=3):
     """Un conteneur Instagram ne reçoit qu'un envoi : en cas d'échec, on en recrée un neuf."""
-    data = {"media_type": media_type, "upload_type": "resumable"}
+    data = {"media_type": media_type}
     if caption:
         data["caption"] = caption
     if media_type == "REELS":
@@ -186,7 +189,11 @@ def ig_container(media_type, path, caption=None, cover=None, essais=3):
     erreurs = []
     for essai in range(essais):
         try:
-            cid = call("POST", f"{BASE}/{IG}/media", data)["id"]
+            if VIDEO_URL and essai < essais - 1:   # par lien d'abord ; envoi direct en secours au dernier essai
+                cid = call("POST", f"{BASE}/{IG}/media", dict(data, video_url=VIDEO_URL))["id"]
+                _ig_wait(cid)
+                return cid
+            cid = call("POST", f"{BASE}/{IG}/media", dict(data, upload_type="resumable"))["id"]
             # 17/12/2026 : envoyer tout de suite après la création du conteneur donnait souvent
             # « ProcessingFailedError / Request processing failed » (1 sur 3 OK) ; avec 20 s d'attente : 4 sur 4 OK.
             time.sleep(20)
