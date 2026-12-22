@@ -3419,7 +3419,7 @@
   "statut": "EN ATTENTE",
   "resultat": {
    "carrousel_instagram": {
-    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Le contenu n’est pas prêt à être publié, patientez un peu\",\"error_user_title\":\"Impossible de publier\",\"fbtrace_id\":\"AmPr_lvYy5Ju2UL4sYheo_W\"}}"
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Le contenu n’est pas prêt à être publié, patientez un peu\",\"error_user_title\":\"Impossible de publier\",\"fbtrace_id\":\"Agg04onpaTovwseQMBmlV4t\"}}"
    },
    "carrousel_facebook": {
     "id": "1552786007913825_122101756125591450",
@@ -3427,14 +3427,20 @@
    }
   },
   "premier_essai": "2026-12-22T21:07:41+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-22T21:07:41+00:00",
+  "essais": 2,
+  "publie_le": "2026-12-22T21:11:15+00:00",
   "seulement": [
    "carrousel_instagram"
   ],
   "reprises": [
    {
     "le": "2026-12-22T21:07:41+00:00",
+    "rates": [
+     "carrousel_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-22T21:11:15+00:00",
     "rates": [
      "carrousel_instagram"
     ]
@@ -3521,7 +3527,29 @@
   ],
   "test": false,
   "statut": "EN ATTENTE",
-  "resultat": {}
+  "resultat": {
+   "carrousel_instagram": {
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Le contenu n’est pas prêt à être publié, patientez un peu\",\"error_user_title\":\"Impossible de publier\",\"fbtrace_id\":\"AtVoihTaZ-F27UWyrGju5dd\"}}"
+   },
+   "carrousel_facebook": {
+    "id": "1547900525065289_122108947257580359",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "premier_essai": "2026-12-22T21:12:05+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-22T21:12:05+00:00",
+  "seulement": [
+   "carrousel_instagram"
+  ],
+  "reprises": [
+   {
+    "le": "2026-12-22T21:12:05+00:00",
+    "rates": [
+     "carrousel_instagram"
+    ]
+   }
+  ]
  },
  {
   "tag": "carrousel-mental-de-fer-20261222-2213",
