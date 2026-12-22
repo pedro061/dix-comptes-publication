@@ -3216,8 +3216,8 @@
    }
   },
   "premier_essai": "2026-12-22T17:52:38+00:00",
-  "essais": 3,
-  "publie_le": "2026-12-22T18:22:14+00:00",
+  "essais": 4,
+  "publie_le": "2026-12-22T18:29:32+00:00",
   "seulement": [
    "reel_instagram",
    "story_instagram"
@@ -3243,6 +3243,13 @@
      "reel_instagram",
      "story_instagram"
     ]
+   },
+   {
+    "le": "2026-12-22T18:29:32+00:00",
+    "rates": [
+     "reel_instagram",
+     "story_instagram"
+    ]
    }
   ]
  },
@@ -3256,7 +3263,39 @@
   "couverture": "miniature.jpg",
   "test": false,
   "statut": "EN ATTENTE",
-  "resultat": {}
+  "resultat": {
+   "reel_instagram": {
+    "ERREUR": "[ig-api-upload, 24068379 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 24068379 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 24068379 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122108891877580359",
+    "video_id": "2416350175848827"
+   },
+   "story_instagram": {
+    "id": "18106242314388525"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1495267986134786"
+   }
+  },
+  "premier_essai": "2026-12-22T18:35:24+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-22T18:35:24+00:00",
+  "seulement": [
+   "reel_instagram"
+  ],
+  "reprises": [
+   {
+    "le": "2026-12-22T18:35:24+00:00",
+    "rates": [
+     "reel_instagram"
+    ]
+   }
+  ]
  },
  {
   "tag": "dossiers-inexpliques-20261222-1939",
