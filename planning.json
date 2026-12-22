@@ -3416,10 +3416,10 @@
    "06.jpg"
   ],
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "PUBLIÉ",
   "resultat": {
    "carrousel_instagram": {
-    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Le contenu n’est pas prêt à être publié, patientez un peu\",\"error_user_title\":\"Impossible de publier\",\"fbtrace_id\":\"Agg04onpaTovwseQMBmlV4t\"}}"
+    "id": "18364148674170073"
    },
    "carrousel_facebook": {
     "id": "1552786007913825_122101756125591450",
@@ -3427,11 +3427,8 @@
    }
   },
   "premier_essai": "2026-12-22T21:07:41+00:00",
-  "essais": 2,
-  "publie_le": "2026-12-22T21:11:15+00:00",
-  "seulement": [
-   "carrousel_instagram"
-  ],
+  "essais": 3,
+  "publie_le": "2026-12-22T21:16:29+00:00",
   "reprises": [
    {
     "le": "2026-12-22T21:07:41+00:00",
@@ -3445,7 +3442,8 @@
      "carrousel_instagram"
     ]
    }
-  ]
+  ],
+  "videos_supprimees": true
  },
  {
   "tag": "carrousel-cosmos-explique-20261222-2204",
@@ -3529,7 +3527,7 @@
   "statut": "EN ATTENTE",
   "resultat": {
    "carrousel_instagram": {
-    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"Le contenu n’est pas prêt à être publié, patientez un peu\",\"error_user_title\":\"Impossible de publier\",\"fbtrace_id\":\"AtVoihTaZ-F27UWyrGju5dd\"}}"
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Nous restreignons certaines activités afin de protéger notre communauté. Si vous pensez que nous avons fait erreur, faites-le-nous savoir.\",\"error_user_title\":\"l’action est bloquée\",\"fbtrace_id\":\"AMsWWHqG6ccHT9nhFTRugZb\"}}"
    },
    "carrousel_facebook": {
     "id": "1547900525065289_122108947257580359",
@@ -3537,14 +3535,20 @@
    }
   },
   "premier_essai": "2026-12-22T21:12:05+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-22T21:12:05+00:00",
+  "essais": 2,
+  "publie_le": "2026-12-22T21:17:27+00:00",
   "seulement": [
    "carrousel_instagram"
   ],
   "reprises": [
    {
     "le": "2026-12-22T21:12:05+00:00",
+    "rates": [
+     "carrousel_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-22T21:17:27+00:00",
     "rates": [
      "carrousel_instagram"
     ]
@@ -3567,8 +3571,20 @@
    "06.jpg"
   ],
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "carrousel_instagram": {
+    "id": "18120043286184027"
+   },
+   "carrousel_facebook": {
+    "id": "1550396354814058_122105393667586800",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "premier_essai": "2026-12-22T21:18:37+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-22T21:18:37+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "carrousel-empires-20261222-2224",
