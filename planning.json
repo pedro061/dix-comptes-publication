@@ -3092,6 +3092,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-ton-corps-explique-20261222-2204",
+  "compte": "ton-corps-explique",
+  "type": "carrousel",
+  "heure": "2026-12-22T22:04:00+01:00",
+  "nom": "carrousel ton-corps-explique 2026-12-22",
+  "legende": "La chair de poule en 4 faits 🥶\nUn muscle sous chaque poil, un réflexe hérité du pelage, et un rôle caché découvert en 2020 : aider le poil à repousser (chez la souris).\n\n💬 Qu'est-ce qui te donne la chair de poule ?\n📚 Sources : Harvard Stem Cell Institute (2020), revue Cell (2020), NIH.\n🤖 Images créées avec l'IA.\n\n#corpshumain #science #lesaviezvous #chairdepoule\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-ia-decodee-20261222-2207",
   "compte": "ia-decodee",
   "type": "carrousel",
