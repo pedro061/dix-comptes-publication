@@ -3226,5 +3226,25 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-psycho-facts-20261223-2233",
+  "compte": "psycho-facts",
+  "type": "carrousel",
+  "heure": "2026-12-23T22:33:00+01:00",
+  "nom": "carrousel psycho-facts 2026-12-23",
+  "legende": "Un seul mot a changé leur souvenir 🚗\nEn 1974, Loftus et Palmer changent un verbe dans une question, et des étudiants se rappellent un accident plus violent. Une semaine plus tard, 16 sur 50 du groupe « écrasées » disent avoir vu du verre brisé, contre 6 sur 50 dans le groupe sans question de vitesse. Il n'y en avait pas.\n\n💬 Un souvenir dont tu n'es plus sûr ?\n📚 Sources : Loftus et Palmer (1974), Simply Psychology.\n🤖 Images créées avec l'IA.\n\n#psychologie #memoire #cerveau #lesaviezvous\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
