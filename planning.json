@@ -1828,17 +1828,14 @@
  {
   "tag": "empires-20261219-2155",
   "compte": "empires",
-  "heure": "2026-12-23T12:15:00+01:00",
+  "heure": "2026-12-19T21:55:00+01:00",
   "nom": "rattrapage IG+FB, vidéo du 19/12",
   "legende": "En 2007, Nokia vend plus de téléphones que n'importe qui sur la planète 📵\nLa même année, Apple présente l'iPhone ; Nokia reste fidèle à Symbian et à ses claviers. En février 2011, son nouveau patron écrit aux salariés qu'ils sont « sur une plateforme en feu » et passe à Windows Phone. En 2013, Nokia vend ses téléphones à Microsoft pour 5,44 milliards d'euros ; en 2015, Microsoft passe 7,6 milliards de dollars en pertes et supprime 7 800 emplois.\n\n💬 C'était quoi ton premier Nokia ?\n📌 Enregistre-la pour le jour où tu te crois intouchable.\n➕ Suis @empires_fr pour l'histoire des géants qui sont tombés.\n🤖 Images créées avec l'IA.\n\n#business #nokia #histoire #entrepreneur #tech\n",
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "ÉCHEC",
   "resultat": {
-   "reel_instagram": {
-    "ERREUR": "[ig-api-upload, 60524684 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 60524684 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 60524684 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-   },
    "reel_facebook": {
     "success": true,
     "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
@@ -1857,23 +1854,7 @@
   "seulement": [
    "reel_instagram"
   ],
-  "heure_origine": "2026-12-19T21:55:00+01:00",
-  "resultat_avant": {
-   "reel_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
-    "post_id": "122095387209596142",
-    "video_id": "1158862063662490"
-   },
-   "story_instagram": {
-    "id": "18111272228202288"
-   },
-   "story_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
-    "post_id": "2762753624142340"
-   }
-  }
+  "note": "Instagram manquant, Release gardée : réserve pour un jour sans reel Instagram"
  },
  {
   "tag": "argent-malin-20261220-1713",
@@ -2599,17 +2580,14 @@
  {
   "tag": "histoire-folle-20261221-2003",
   "compte": "histoire-folle",
-  "heure": "2026-12-23T12:15:00+01:00",
+  "heure": "2026-12-21T20:03:00+01:00",
   "nom": "histoire-folle 2026-12-21",
   "legende": "En 897, à Rome, un pape est jugé. Il est mort depuis 9 mois 💀\nLe pape Étienne VI fait exhumer son prédécesseur Formose, l'assoit sur un trône et le fait juger ; un diacre répond à sa place. Verdict : coupable. On lui coupe les 3 doigts de la bénédiction et son corps finit dans le Tibre. Quelques mois plus tard, Rome se soulève : Étienne VI est déposé, emprisonné et étranglé. C'est le « synode du cadavre ».\n\n💬 Tu connais un procès plus absurde ?\n📌 Enregistre-la pour ton prochain quiz d'histoire.\n➕ Suis @histoirefolle_fr pour les histoires vraies les plus folles.\n\n📚 Sources : voir sources (Wikipédia et sources citées).\n🤖 Images créées avec l'IA.\n\n#histoire #histoirevraie #insolite #moyenage #lesaviezvous\n",
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "ÉCHEC",
   "resultat": {
-   "reel_instagram": {
-    "ERREUR": "[ig-api-upload, 75824812 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 75824812 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 75824812 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-   },
    "reel_facebook": {
     "success": true,
     "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
@@ -2628,38 +2606,19 @@
   "seulement": [
    "reel_instagram"
   ],
-  "heure_origine": "2026-12-21T20:03:00+01:00",
-  "resultat_avant": {
-   "reel_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
-    "post_id": "122110378677575474",
-    "video_id": "1687274749610186"
-   },
-   "story_instagram": {
-    "id": "18138171532689353"
-   },
-   "story_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
-    "post_id": "2731286990623821"
-   }
-  }
+  "note": "Instagram manquant, Release gardée : réserve pour un jour sans reel Instagram"
  },
  {
   "tag": "ton-corps-explique-20261221-2043",
   "compte": "ton-corps-explique",
-  "heure": "2026-12-23T12:15:00+01:00",
+  "heure": "2026-12-21T20:43:00+01:00",
   "nom": "ton-corps-explique 2026-12-21",
   "legende": "Ton estomac contient un acide assez fort pour attaquer certains métaux. Alors pourquoi il ne se digère pas lui-même ? 🧪\nL'acide chlorhydrique de l'estomac (pH 1,5 à 3,5) tue les microbes et lance la digestion des protéines. La paroi est protégée par une couche de mucus riche en bicarbonate, et ses cellules de surface sont renouvelées tous les 3 à 5 jours environ. Quand la protection lâche : l'ulcère. On l'attribuait au stress et aux plats épicés, jusqu'à ce que l'Australien Barry Marshall avale en 1984 une culture d'Helicobacter pylori et développe une gastrite en quelques jours. Avec Robin Warren, il reçoit le prix Nobel de médecine en 2005. Contenu informatif, pas un avis médical.\n\n💬 Tu aurais osé avaler ce bouillon ?\n📌 Enregistre-la pour ton prochain repas épicé.\n➕ Suis @toncorpsexplique_fr pour comprendre ton corps en 1 minute.\n\n📚 Sources : voir sources (Wikipédia et sources citées).\n🤖 Images créées avec l'IA.\n\n#corpshumain #sante #science #lesaviezvous #digestion\n",
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "ÉCHEC",
   "resultat": {
-   "reel_instagram": {
-    "ERREUR": "[ig-api-upload, 20173891 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 20173891 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 20173891 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-   },
    "reel_facebook": {
     "success": true,
     "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
@@ -2678,23 +2637,7 @@
   "seulement": [
    "reel_instagram"
   ],
-  "heure_origine": "2026-12-21T20:43:00+01:00",
-  "resultat_avant": {
-   "reel_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
-    "post_id": "122098799163594194",
-    "video_id": "1646612213334544"
-   },
-   "story_instagram": {
-    "id": "17913068595671014"
-   },
-   "story_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
-    "post_id": "1109948908745630"
-   }
-  }
+  "note": "Instagram manquant, Release gardée : réserve pour un jour sans reel Instagram"
  },
  {
   "tag": "empires-20261221-2047",
