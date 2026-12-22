@@ -167,13 +167,15 @@ def cover_url(cover):
 # ---------- Instagram ----------
 
 def _ig_wait(container, tries=120):
-    for _ in range(tries):
+    # 22/12/2026 : une lecture toutes les 15 s au lieu de 5 (même durée totale) : trois fois moins d'appels, l'application Meta
+    # partagée par les 10 comptes ayant atteint sa limite (« Application request limit reached »).
+    for _ in range(max(1, tries // 3)):
         s = call("GET", f"{BASE}/{container}", {"fields": "status_code,status"})
         if s.get("status_code") == "FINISHED":
             return
         if s.get("status_code") in ("ERROR", "EXPIRED"):
             raise SystemExit("Traitement Instagram échoué: " + json.dumps(s))
-        time.sleep(5)
+        time.sleep(15)
     raise SystemExit("Délai dépassé pendant le traitement Instagram")
 
 

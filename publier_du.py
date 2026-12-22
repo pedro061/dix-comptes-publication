@@ -49,13 +49,16 @@ def main():
     plan = json.load(open(PLANNING, encoding="utf-8")) if os.path.exists(PLANNING) else []
     now = datetime.datetime.now(datetime.timezone.utc)
     change = False
+    # pause commune : la limite d'appels Meta vaut pour l'application, donc pour tous les comptes
+    pause = max((datetime.datetime.fromisoformat(it["pas_avant"]) for it in plan
+                 if it.get("statut") == "EN ATTENTE" and it.get("pas_avant")), default=None)
     for it in plan:
         if it.get("statut") != "EN ATTENTE":
             continue
         quand = datetime.datetime.fromisoformat(it["heure"])
         if quand > now:
             continue
-        if it.get("pas_avant") and now < datetime.datetime.fromisoformat(it["pas_avant"]):
+        if pause and now < pause:
             continue
         essais = int(it.get("essais", 0))
         if essais == 0 and now - quand > RETARD_MAX:
@@ -120,8 +123,8 @@ def main():
         it["resultat"] = resultat
         it["essais"] = essais
         it["publie_le"] = maintenant()
-        # 22/12/2026 : « l'action est bloquée » (2207051) = Instagram restreint ce compte un moment. Ne pas insister : 30 min de pause.
-        bloque = any("2207051" in json.dumps(resultat.get(n) or "") for n in rates)
+        # 22/12/2026 : limite d'appels atteinte ou « l'action est bloquée » (2207051). Ne pas insister : 20 min de pause pour tous.
+        bloque = any(x in json.dumps(resultat.get(n) or "") for n in rates for x in ("2207051", "request limit reached"))
         if not rates:
             it["statut"] = "TEST OK" if it.get("test") else "PUBLIÉ"
             it.pop("seulement", None)
@@ -129,7 +132,8 @@ def main():
             it["seulement"] = rates
             it.pop("pas_avant", None)
             if bloque:
-                it["pas_avant"] = (now + datetime.timedelta(minutes=30)).isoformat(timespec="seconds")
+                pause = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=20)
+                it["pas_avant"] = pause.isoformat(timespec="seconds")
             it["reprises"] = it.get("reprises", []) + [{"le": maintenant(), "rates": rates}]
             print(f"À REPRENDRE au prochain passage : {rates}", flush=True)
         else:
