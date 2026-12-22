@@ -3049,7 +3049,7 @@
     "id": "17922439290264903"
    },
    "story_instagram": {
-    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"ACd0-odfcF1jYVOsMtT8eW5\"}} || ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"A0_WqSM-zoqTcHQT0JTSKFy\"}} || [ig-api-upload, 18116159 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"Avge8Ppm7j-xsE78MEWQgwb\"}} || ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AnjTUsLJaiaKMg71lf5rdoy\"}} || ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AF75enaD_KoahkOa--Ixp-1\"}}"
    }
   },
   "seulement": [
@@ -3070,8 +3070,8 @@
    }
   },
   "premier_essai": "2026-12-22T21:25:10+00:00",
-  "essais": 2,
-  "publie_le": "2026-12-22T21:27:17+00:00",
+  "essais": 3,
+  "publie_le": "2026-12-22T21:32:35+00:00",
   "reprises": [
    {
     "le": "2026-12-22T21:25:10+00:00",
@@ -3081,6 +3081,12 @@
    },
    {
     "le": "2026-12-22T21:27:17+00:00",
+    "rates": [
+     "story_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-22T21:32:35+00:00",
     "rates": [
      "story_instagram"
     ]
@@ -3599,7 +3605,7 @@
   "statut": "EN ATTENTE",
   "resultat": {
    "carrousel_instagram": {
-    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AuSxo4XbCQF6bAiPIKU4oMX\"}}"
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AEw8wkIN8fryAf0wLjKtW9z\"}}"
    },
    "carrousel_facebook": {
     "id": "1585196688000481_122098089267596142",
@@ -3607,14 +3613,20 @@
    }
   },
   "premier_essai": "2026-12-22T21:28:19+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-22T21:28:19+00:00",
+  "essais": 2,
+  "publie_le": "2026-12-22T21:33:16+00:00",
   "seulement": [
    "carrousel_instagram"
   ],
   "reprises": [
    {
     "le": "2026-12-22T21:28:19+00:00",
+    "rates": [
+     "carrousel_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-22T21:33:16+00:00",
     "rates": [
      "carrousel_instagram"
     ]
@@ -3638,7 +3650,29 @@
   ],
   "test": false,
   "statut": "EN ATTENTE",
-  "resultat": {}
+  "resultat": {
+   "carrousel_instagram": {
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AZF0DOod2-isYI0yAmfXQfd\"}}"
+   },
+   "carrousel_facebook": {
+    "id": "1434091179796435_122104393263587595",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "premier_essai": "2026-12-22T21:34:06+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-22T21:34:06+00:00",
+  "seulement": [
+   "carrousel_instagram"
+  ],
+  "reprises": [
+   {
+    "le": "2026-12-22T21:34:06+00:00",
+    "rates": [
+     "carrousel_instagram"
+    ]
+   }
+  ]
  },
  {
   "tag": "carrousel-histoire-folle-20261222-2228",
@@ -3658,7 +3692,29 @@
   ],
   "test": false,
   "statut": "EN ATTENTE",
-  "resultat": {}
+  "resultat": {
+   "carrousel_instagram": {
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"A3eGoSLZZIEr7un7wBsiKch\"}}"
+   },
+   "carrousel_facebook": {
+    "id": "1501184726410414_122110822215575474",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "premier_essai": "2026-12-22T21:34:56+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-22T21:34:56+00:00",
+  "seulement": [
+   "carrousel_instagram"
+  ],
+  "reprises": [
+   {
+    "le": "2026-12-22T21:34:56+00:00",
+    "rates": [
+     "carrousel_instagram"
+    ]
+   }
+  ]
  },
  {
   "tag": "carrousel-psycho-facts-20261222-2234",
