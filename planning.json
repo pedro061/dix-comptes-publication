@@ -1828,13 +1828,13 @@
  {
   "tag": "empires-20261219-2155",
   "compte": "empires",
-  "heure": "2026-12-19T21:55:00+01:00",
+  "heure": "2026-12-23T12:15:00+01:00",
   "nom": "rattrapage IG+FB, vidéo du 19/12",
   "legende": "En 2007, Nokia vend plus de téléphones que n'importe qui sur la planète 📵\nLa même année, Apple présente l'iPhone ; Nokia reste fidèle à Symbian et à ses claviers. En février 2011, son nouveau patron écrit aux salariés qu'ils sont « sur une plateforme en feu » et passe à Windows Phone. En 2013, Nokia vend ses téléphones à Microsoft pour 5,44 milliards d'euros ; en 2015, Microsoft passe 7,6 milliards de dollars en pertes et supprime 7 800 emplois.\n\n💬 C'était quoi ton premier Nokia ?\n📌 Enregistre-la pour le jour où tu te crois intouchable.\n➕ Suis @empires_fr pour l'histoire des géants qui sont tombés.\n🤖 Images créées avec l'IA.\n\n#business #nokia #histoire #entrepreneur #tech\n",
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "ÉCHEC",
+  "statut": "EN ATTENTE",
   "resultat": {
    "reel_instagram": {
     "ERREUR": "[ig-api-upload, 60524684 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 60524684 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 60524684 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
@@ -1854,44 +1854,26 @@
     "post_id": "2762753624142340"
    }
   },
-  "premier_essai": "2026-12-19T21:02:55+00:00",
-  "essais": 6,
-  "publie_le": "2026-12-19T21:24:27+00:00",
   "seulement": [
    "reel_instagram"
   ],
-  "reprises": [
-   {
-    "le": "2026-12-19T21:02:55+00:00",
-    "rates": [
-     "reel_instagram"
-    ]
+  "heure_origine": "2026-12-19T21:55:00+01:00",
+  "resultat_avant": {
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122095387209596142",
+    "video_id": "1158862063662490"
    },
-   {
-    "le": "2026-12-19T21:06:45+00:00",
-    "rates": [
-     "reel_instagram"
-    ]
+   "story_instagram": {
+    "id": "18111272228202288"
    },
-   {
-    "le": "2026-12-19T21:10:09+00:00",
-    "rates": [
-     "reel_instagram"
-    ]
-   },
-   {
-    "le": "2026-12-19T21:14:18+00:00",
-    "rates": [
-     "reel_instagram"
-    ]
-   },
-   {
-    "le": "2026-12-19T21:19:29+00:00",
-    "rates": [
-     "reel_instagram"
-    ]
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2762753624142340"
    }
-  ]
+  }
  },
  {
   "tag": "argent-malin-20261220-1713",
@@ -2617,13 +2599,13 @@
  {
   "tag": "histoire-folle-20261221-2003",
   "compte": "histoire-folle",
-  "heure": "2026-12-21T20:03:00+01:00",
+  "heure": "2026-12-23T12:15:00+01:00",
   "nom": "histoire-folle 2026-12-21",
   "legende": "En 897, à Rome, un pape est jugé. Il est mort depuis 9 mois 💀\nLe pape Étienne VI fait exhumer son prédécesseur Formose, l'assoit sur un trône et le fait juger ; un diacre répond à sa place. Verdict : coupable. On lui coupe les 3 doigts de la bénédiction et son corps finit dans le Tibre. Quelques mois plus tard, Rome se soulève : Étienne VI est déposé, emprisonné et étranglé. C'est le « synode du cadavre ».\n\n💬 Tu connais un procès plus absurde ?\n📌 Enregistre-la pour ton prochain quiz d'histoire.\n➕ Suis @histoirefolle_fr pour les histoires vraies les plus folles.\n\n📚 Sources : voir sources (Wikipédia et sources citées).\n🤖 Images créées avec l'IA.\n\n#histoire #histoirevraie #insolite #moyenage #lesaviezvous\n",
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "ÉCHEC",
+  "statut": "EN ATTENTE",
   "resultat": {
    "reel_instagram": {
     "ERREUR": "[ig-api-upload, 75824812 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 75824812 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 75824812 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
@@ -2643,58 +2625,37 @@
     "post_id": "2731286990623821"
    }
   },
-  "premier_essai": "2026-12-21T19:13:40+00:00",
-  "essais": 6,
-  "publie_le": "2026-12-21T19:44:19+00:00",
   "seulement": [
    "reel_instagram"
   ],
-  "reprises": [
-   {
-    "le": "2026-12-21T19:13:40+00:00",
-    "rates": [
-     "reel_instagram",
-     "story_instagram"
-    ]
+  "heure_origine": "2026-12-21T20:03:00+01:00",
+  "resultat_avant": {
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122110378677575474",
+    "video_id": "1687274749610186"
    },
-   {
-    "le": "2026-12-21T19:21:14+00:00",
-    "rates": [
-     "reel_instagram",
-     "story_instagram"
-    ]
+   "story_instagram": {
+    "id": "18138171532689353"
    },
-   {
-    "le": "2026-12-21T19:29:13+00:00",
-    "rates": [
-     "reel_instagram",
-     "story_instagram"
-    ]
-   },
-   {
-    "le": "2026-12-21T19:35:48+00:00",
-    "rates": [
-     "reel_instagram"
-    ]
-   },
-   {
-    "le": "2026-12-21T19:39:53+00:00",
-    "rates": [
-     "reel_instagram"
-    ]
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2731286990623821"
    }
-  ]
+  }
  },
  {
   "tag": "ton-corps-explique-20261221-2043",
   "compte": "ton-corps-explique",
-  "heure": "2026-12-21T20:43:00+01:00",
+  "heure": "2026-12-23T12:15:00+01:00",
   "nom": "ton-corps-explique 2026-12-21",
   "legende": "Ton estomac contient un acide assez fort pour attaquer certains métaux. Alors pourquoi il ne se digère pas lui-même ? 🧪\nL'acide chlorhydrique de l'estomac (pH 1,5 à 3,5) tue les microbes et lance la digestion des protéines. La paroi est protégée par une couche de mucus riche en bicarbonate, et ses cellules de surface sont renouvelées tous les 3 à 5 jours environ. Quand la protection lâche : l'ulcère. On l'attribuait au stress et aux plats épicés, jusqu'à ce que l'Australien Barry Marshall avale en 1984 une culture d'Helicobacter pylori et développe une gastrite en quelques jours. Avec Robin Warren, il reçoit le prix Nobel de médecine en 2005. Contenu informatif, pas un avis médical.\n\n💬 Tu aurais osé avaler ce bouillon ?\n📌 Enregistre-la pour ton prochain repas épicé.\n➕ Suis @toncorpsexplique_fr pour comprendre ton corps en 1 minute.\n\n📚 Sources : voir sources (Wikipédia et sources citées).\n🤖 Images créées avec l'IA.\n\n#corpshumain #sante #science #lesaviezvous #digestion\n",
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "ÉCHEC",
+  "statut": "EN ATTENTE",
   "resultat": {
    "reel_instagram": {
     "ERREUR": "[ig-api-upload, 20173891 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 20173891 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 20173891 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
@@ -2714,45 +2675,26 @@
     "post_id": "1109948908745630"
    }
   },
-  "premier_essai": "2026-12-21T19:53:19+00:00",
-  "essais": 6,
-  "publie_le": "2026-12-21T20:29:35+00:00",
   "seulement": [
    "reel_instagram"
   ],
-  "reprises": [
-   {
-    "le": "2026-12-21T19:53:19+00:00",
-    "rates": [
-     "reel_instagram",
-     "story_instagram"
-    ]
+  "heure_origine": "2026-12-21T20:43:00+01:00",
+  "resultat_avant": {
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122098799163594194",
+    "video_id": "1646612213334544"
    },
-   {
-    "le": "2026-12-21T19:58:15+00:00",
-    "rates": [
-     "reel_instagram"
-    ]
+   "story_instagram": {
+    "id": "17913068595671014"
    },
-   {
-    "le": "2026-12-21T20:07:26+00:00",
-    "rates": [
-     "reel_instagram"
-    ]
-   },
-   {
-    "le": "2026-12-21T20:14:44+00:00",
-    "rates": [
-     "reel_instagram"
-    ]
-   },
-   {
-    "le": "2026-12-21T20:22:11+00:00",
-    "rates": [
-     "reel_instagram"
-    ]
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1109948908745630"
    }
-  ]
+  }
  },
  {
   "tag": "empires-20261221-2047",
@@ -3115,13 +3057,13 @@
  {
   "tag": "psycho-facts-20261222-1814",
   "compte": "psycho-facts",
-  "heure": "2026-12-22T18:14:00+01:00",
+  "heure": "2026-12-22T22:18:00+01:00",
   "nom": "psycho-facts 2026-12-22",
   "legende": "2 personnes sur 3 sont prêtes à envoyer 450 volts à un inconnu. Juste parce qu'on le leur demande ⚡\nEn 1961, à Yale, Stanley Milgram recrute des volontaires pour une « étude sur la mémoire ». Le volontaire joue le professeur et envoie des décharges de plus en plus fortes à un élève à chaque erreur. À 300 volts, l'élève tape contre le mur, puis se tait. Un homme en blouse grise répète : « L'expérience exige que vous continuiez. » Résultat : 26 volontaires sur 40 (65 %) vont jusqu'à 450 volts. Mais personne ne recevait de décharge : l'élève était un complice. Le vrai sujet, c'était l'obéissance.\n\n💬 Tu aurais arrêté avant la fin ?\n📌 Enregistre-la pour la prochaine fois qu'on te dit « c'est la règle ».\n➕ Suis @psychofacts_fr pour comprendre ton cerveau en 1 minute.\n\n📚 Sources : voir sources (Wikipédia et sources citées).\n🤖 Images créées avec l'IA.\n\n#psychologie #cerveau #obeissance #lesaviezvous #experience\n",
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "ÉCHEC",
+  "statut": "EN ATTENTE",
   "resultat": {
    "reel_instagram": {
     "ERREUR": "[ig-api-upload, 37785495 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 37785495 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 37785495 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
@@ -3141,61 +3083,35 @@
     "post_id": "3281602825382098"
    }
   },
-  "premier_essai": "2026-12-22T17:23:34+00:00",
-  "essais": 6,
-  "publie_le": "2026-12-22T18:14:59+00:00",
   "seulement": [
    "reel_instagram",
    "story_instagram"
   ],
-  "reprises": [
-   {
-    "le": "2026-12-22T17:23:34+00:00",
-    "rates": [
-     "reel_instagram",
-     "story_instagram"
-    ]
+  "heure_origine": "2026-12-22T18:14:00+01:00",
+  "resultat_avant": {
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122106735393585281",
+    "video_id": "1043006728856193"
    },
-   {
-    "le": "2026-12-22T17:30:49+00:00",
-    "rates": [
-     "reel_instagram",
-     "story_instagram"
-    ]
-   },
-   {
-    "le": "2026-12-22T17:38:07+00:00",
-    "rates": [
-     "reel_instagram",
-     "story_instagram"
-    ]
-   },
-   {
-    "le": "2026-12-22T17:45:22+00:00",
-    "rates": [
-     "reel_instagram",
-     "story_instagram"
-    ]
-   },
-   {
-    "le": "2026-12-22T18:00:03+00:00",
-    "rates": [
-     "reel_instagram",
-     "story_instagram"
-    ]
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "3281602825382098"
    }
-  ]
+  }
  },
  {
   "tag": "vie-de-milliardaire-20261222-1832",
   "compte": "vie-de-milliardaire",
-  "heure": "2026-12-22T18:32:00+01:00",
+  "heure": "2026-12-22T22:20:00+01:00",
   "nom": "vie-de-milliardaire 2026-12-22",
   "legende": "450 millions de dollars. Et plus personne ne sait où est ce tableau 🖼️\nLe 15 novembre 2017, chez Christie's à New York, le Salvator Mundi, attribué à Léonard de Vinci, est vendu 450,3 millions de dollars : le tableau le plus cher jamais vendu. En 2005, abîmé et repeint, il avait été acheté pour moins de 10 000 dollars lors d'une vente en Louisiane, avant d'être restauré et attribué au maître (une attribution encore discutée). Selon la presse, l'acheteur, le prince saoudien Badr ben Abdallah, agissait pour le prince héritier Mohammed ben Salmane. Sa présentation au Louvre Abu Dhabi, prévue en septembre 2018, a été reportée sans explication ; il n'a plus été exposé depuis. Des médias l'ont dit sur un yacht, d'autres dans un entrepôt à Genève.\n\n💬 Tu paierais ce prix pour un tableau dont l'auteur est contesté ?\n📌 Enregistre-la pour ta prochaine visite au musée.\n➕ Suis @viedemilliardaire_fr pour voir comment vivent les ultra-riches.\n\n📚 Sources : voir sources (Wikipédia et sources citées).\n🤖 Images créées avec l'IA.\n\n#milliardaire #richesse #leonarddevinci #art #lesaviezvous\n",
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "ÉCHEC",
+  "statut": "EN ATTENTE",
   "resultat": {
    "reel_instagram": {
     "ERREUR": "[ig-api-upload, 18116159 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 18116159 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 18116159 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
@@ -3215,50 +3131,24 @@
     "post_id": "1120707447667127"
    }
   },
-  "premier_essai": "2026-12-22T17:52:38+00:00",
-  "essais": 6,
-  "publie_le": "2026-12-22T18:53:24+00:00",
   "seulement": [
    "reel_instagram",
    "story_instagram"
   ],
-  "reprises": [
-   {
-    "le": "2026-12-22T17:52:38+00:00",
-    "rates": [
-     "reel_instagram",
-     "story_instagram"
-    ]
+  "heure_origine": "2026-12-22T18:32:00+01:00",
+  "resultat_avant": {
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122101500111590773",
+    "video_id": "29739792845678848"
    },
-   {
-    "le": "2026-12-22T18:07:13+00:00",
-    "rates": [
-     "reel_instagram",
-     "story_instagram"
-    ]
-   },
-   {
-    "le": "2026-12-22T18:22:14+00:00",
-    "rates": [
-     "reel_instagram",
-     "story_instagram"
-    ]
-   },
-   {
-    "le": "2026-12-22T18:29:32+00:00",
-    "rates": [
-     "reel_instagram",
-     "story_instagram"
-    ]
-   },
-   {
-    "le": "2026-12-22T18:42:42+00:00",
-    "rates": [
-     "reel_instagram",
-     "story_instagram"
-    ]
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1120707447667127"
    }
-  ]
+  }
  },
  {
   "tag": "ia-decodee-20261222-1914",
