@@ -3314,7 +3314,7 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "ÉCHEC",
+  "statut": "EN ATTENTE",
   "resultat": {
    "reel_instagram": {
     "id": "17948943003393700"
