@@ -2983,7 +2983,41 @@
   "couverture": "miniature.jpg",
   "test": false,
   "statut": "EN ATTENTE",
-  "resultat": {}
+  "resultat": {
+   "reel_instagram": {
+    "ERREUR": "[ig-api-upload, 22154852 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 22154852 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 22154852 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122104176381587595",
+    "video_id": "1689293359412440"
+   },
+   "story_instagram": {
+    "ERREUR": "[ig-api-upload, 22154852 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 22154852 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 22154852 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1708073110985835"
+   }
+  },
+  "premier_essai": "2026-12-22T16:18:00+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-22T16:18:00+00:00",
+  "seulement": [
+   "reel_instagram",
+   "story_instagram"
+  ],
+  "reprises": [
+   {
+    "le": "2026-12-22T16:18:00+00:00",
+    "rates": [
+     "reel_instagram",
+     "story_instagram"
+    ]
+   }
+  ]
  },
  {
   "tag": "cosmos-explique-20261222-1724",
