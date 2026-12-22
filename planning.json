@@ -3025,7 +3025,7 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "PUBLIÉ",
   "resultat": {
    "reel_instagram": {
     "id": "18150477922609560"
@@ -3037,7 +3037,7 @@
     "video_id": "2130437787587252"
    },
    "story_instagram": {
-    "ERREUR": "[ig-api-upload, 21133628 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 21133628 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 21133628 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "id": "18156993232558369"
    },
    "story_facebook": {
     "success": true,
@@ -3046,11 +3046,8 @@
    }
   },
   "premier_essai": "2026-12-22T16:31:41+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-22T16:31:41+00:00",
-  "seulement": [
-   "story_instagram"
-  ],
+  "essais": 2,
+  "publie_le": "2026-12-22T16:33:54+00:00",
   "reprises": [
    {
     "le": "2026-12-22T16:31:41+00:00",
@@ -3058,7 +3055,8 @@
      "story_instagram"
     ]
    }
-  ]
+  ],
+  "videos_supprimees": true
  },
  {
   "tag": "mental-de-fer-20261222-1733",
