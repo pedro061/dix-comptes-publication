@@ -3441,8 +3441,8 @@
    }
   },
   "premier_essai": "2026-12-22T19:40:46+00:00",
-  "essais": 2,
-  "publie_le": "2026-12-22T19:44:32+00:00",
+  "essais": 3,
+  "publie_le": "2026-12-22T19:49:24+00:00",
   "seulement": [
    "story_instagram"
   ],
@@ -3455,6 +3455,12 @@
    },
    {
     "le": "2026-12-22T19:44:32+00:00",
+    "rates": [
+     "story_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-22T19:49:24+00:00",
     "rates": [
      "story_instagram"
     ]
@@ -3471,7 +3477,41 @@
   "couverture": "miniature.jpg",
   "test": false,
   "statut": "EN ATTENTE",
-  "resultat": {}
+  "resultat": {
+   "reel_instagram": {
+    "ERREUR": "[ig-api-upload, 17156106 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 17156106 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 17156106 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122099766573594194",
+    "video_id": "1740003137527218"
+   },
+   "story_instagram": {
+    "ERREUR": "[ig-api-upload, 17156106 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 17156106 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 17156106 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1394505522648947"
+   }
+  },
+  "premier_essai": "2026-12-22T19:56:41+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-22T19:56:41+00:00",
+  "seulement": [
+   "reel_instagram",
+   "story_instagram"
+  ],
+  "reprises": [
+   {
+    "le": "2026-12-22T19:56:41+00:00",
+    "rates": [
+     "reel_instagram",
+     "story_instagram"
+    ]
+   }
+  ]
  },
  {
   "tag": "carrousel-vie-de-milliardaire-20261222-2202",
