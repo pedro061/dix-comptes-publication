@@ -3420,7 +3420,7 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "ÉCHEC",
   "resultat": {
    "reel_instagram": {
     "id": "17948943003393700"
@@ -3441,8 +3441,8 @@
    }
   },
   "premier_essai": "2026-12-22T19:40:46+00:00",
-  "essais": 5,
-  "publie_le": "2026-12-22T20:11:27+00:00",
+  "essais": 6,
+  "publie_le": "2026-12-22T20:19:42+00:00",
   "seulement": [
    "story_instagram"
   ],
@@ -3488,10 +3488,10 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "PUBLIÉ",
   "resultat": {
    "reel_instagram": {
-    "ERREUR": "[ig-api-upload, 17156106 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 17156106 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}} || [ig-api-upload, 17156106 octets] ERREUR API: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+    "id": "18137898313809647"
    },
    "reel_facebook": {
     "success": true,
@@ -3509,11 +3509,8 @@
    }
   },
   "premier_essai": "2026-12-22T19:56:41+00:00",
-  "essais": 3,
-  "publie_le": "2026-12-22T20:15:56+00:00",
-  "seulement": [
-   "reel_instagram"
-  ],
+  "essais": 4,
+  "publie_le": "2026-12-22T20:21:57+00:00",
   "reprises": [
    {
     "le": "2026-12-22T19:56:41+00:00",
@@ -3535,7 +3532,8 @@
      "reel_instagram"
     ]
    }
-  ]
+  ],
+  "videos_supprimees": true
  },
  {
   "tag": "carrousel-vie-de-milliardaire-20261222-2202",
