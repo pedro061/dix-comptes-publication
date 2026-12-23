@@ -5517,5 +5517,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-dossiers-inexpliques-20261231-2227",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2026-12-31T22:27:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2026-12-31",
+  "legende": "Le réveillon sans explication\nIls quittent un réveillon ensemble. Au matin, on les retrouve morts. Et personne ne sait comment 🌫️\n\n💬 Le gaz de la rivière, tu y crois ?\n📚 Sources : Wikipedia « Bogle–Chandler case » ; travaux de Peter Butt (2006).\n🤖 Images créées avec l'IA.\n\n#mystere #enigme #histoirevraie #australie\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
