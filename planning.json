@@ -4263,6 +4263,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-dossiers-inexpliques-20261226-2201",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2026-12-26T22:01:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2026-12-26",
+  "legende": "La radio qui bourdonne depuis 40 ans\nLe même bourdonnement, jour et nuit, depuis plus de 40 ans. Et parfois, une voix 📻\n\n💬 Tu oserais l'écouter, seul, la nuit ?\n📚 Sources : Wikipédia « UVB-76 » ; Futura Sciences ; Hackaday.\n🤖 Images créées avec l'IA.\n\n#mystere #enigme #radio #inexplique\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20261226-2214",
   "compte": "cosmos-explique",
   "type": "carrousel",
