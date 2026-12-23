@@ -5646,6 +5646,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-mental-de-fer-20270101-2224",
+  "compte": "mental-de-fer",
+  "type": "carrousel",
+  "heure": "2027-01-01T22:24:00+01:00",
+  "nom": "carrousel mental-de-fer 2027-01-01",
+  "legende": "Ta vie est assez longue\nTu crois que la vie est courte ? Sénèque te répond : non. Tu la gaspilles ⏳\n\n💬 À qui tu ne donneras plus une minute cette année ?\n📚 Sources : Sénèque, De la brièveté de la vie, chapitre 1.\n🤖 Images créées avec l'IA.\n\n#stoicisme #seneque #temps #nouvelleannee\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-histoire-folle-20270101-2234",
   "compte": "histoire-folle",
   "type": "carrousel",
