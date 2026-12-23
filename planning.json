@@ -4675,6 +4675,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-mental-de-fer-20261228-2229",
+  "compte": "mental-de-fer",
+  "type": "carrousel",
+  "heure": "2026-12-28T22:29:00+01:00",
+  "nom": "carrousel mental-de-fer 2026-12-28",
+  "legende": "Il s'entraînait à avoir honte\nIl sortait mal habillé. Exprès. Pour s'entraîner 👣\n\n💬 De quoi as-tu eu honte pour rien ?\n📚 Sources : Plutarque, Vie de Caton le Jeune, 6 ; Wikipedia « Cato the Younger ».\n🤖 Images créées avec l'IA.\n\n#stoicisme #confiance #mental #philosophie\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20261228-2236",
   "compte": "cosmos-explique",
   "type": "carrousel",
