@@ -4311,6 +4311,18 @@
   "resultat": {}
  },
  {
+  "tag": "ia-decodee-20261226-1912",
+  "compte": "ia-decodee",
+  "heure": "2026-12-26T19:12:00+01:00",
+  "nom": "ia-decodee 2026-12-26",
+  "legende": "Montre-lui une photo de vacances, sans légende ni position : cette IA devine où tu étais 📍\nEn 2023, trois étudiants de Stanford entraînent PIGEON, une IA, sur le jeu GeoGuessr : reconnaître un lieu à partir d'images de rue. Elle trouve le bon pays dans 92 % des cas sur ces images, tombe à moins de 25 km dans plus de 40 % des cas, et gagne ses six parties contre l'un des meilleurs joueurs du monde. Le journaliste Geoff Brumfiel (NPR) lui donne ses propres photos : un sentier de Yellowstone est placé à environ 35 miles (56 km) du vrai endroit. Par prudence, les étudiants n'ont pas publié le modèle complet. Depuis 2025, des assistants grand public comme ChatGPT savent aussi deviner des lieux, avec des erreurs. Avant de poster : plaque de rue, façade, vue de la fenêtre, tout parle.\n\n💬 Tu vérifies l'arrière-plan avant de publier ?\n📌 Enregistre-la avant tes prochaines photos de vacances.\n➕ Suis @iadecodee_fr pour voir ce que l'IA sait vraiment faire.\n\n📚 Sources : article PIGEON (arXiv), NPR, TechCrunch.\n🤖 Images créées avec l'IA.\n\n#ia #intelligenceartificielle #vieprivee #photo #lesaviezvous\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-dossiers-inexpliques-20261226-2201",
   "compte": "dossiers-inexpliques",
   "type": "carrousel",
