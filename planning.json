@@ -3615,8 +3615,30 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18117726185179802"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122105156139587595",
+    "video_id": "1900288974333259"
+   },
+   "story_instagram": {
+    "id": "18154662751560015"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1706408817860234"
+   }
+  },
+  "premier_essai": "2026-12-23T16:33:49+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-23T16:33:49+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "cosmos-explique-20261223-1727",
@@ -3627,8 +3649,30 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18107991368474176"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122108694165581381",
+    "video_id": "2398390154327151"
+   },
+   "story_instagram": {
+    "id": "18089420108352536"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1203296408718402"
+   }
+  },
+  "premier_essai": "2026-12-23T16:36:07+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-23T16:36:07+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "psycho-facts-20261223-1757",
