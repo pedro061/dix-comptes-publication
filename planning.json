@@ -3819,8 +3819,30 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18120087113324636"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122102719203591450",
+    "video_id": "990458340614175"
+   },
+   "story_instagram": {
+    "id": "18122015147112323"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2730486964052047"
+   }
+  },
+  "premier_essai": "2026-12-23T18:33:56+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-23T18:33:56+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "histoire-folle-20261223-1957",
