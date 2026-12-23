@@ -1826,53 +1826,6 @@
   "videos_supprimees": true
  },
  {
-  "tag": "empires-20261219-2155",
-  "compte": "empires",
-  "heure": "2026-12-25T20:49:00+01:00",
-  "nom": "rattrapage IG+FB, vidéo du 19/12",
-  "legende": "En 2007, Nokia vend plus de téléphones que n'importe qui sur la planète 📵\nLa même année, Apple présente l'iPhone ; Nokia reste fidèle à Symbian et à ses claviers. En février 2011, son nouveau patron écrit aux salariés qu'ils sont « sur une plateforme en feu » et passe à Windows Phone. En 2013, Nokia vend ses téléphones à Microsoft pour 5,44 milliards d'euros ; en 2015, Microsoft passe 7,6 milliards de dollars en pertes et supprime 7 800 emplois.\n\n💬 C'était quoi ton premier Nokia ?\n📌 Enregistre-la pour le jour où tu te crois intouchable.\n➕ Suis @empires_fr pour l'histoire des géants qui sont tombés.\n🤖 Images créées avec l'IA.\n\n#business #nokia #histoire #entrepreneur #tech\n",
-  "video": "reel.mp4",
-  "couverture": "miniature.jpg",
-  "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {
-   "reel_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
-    "post_id": "122095387209596142",
-    "video_id": "1158862063662490"
-   },
-   "story_instagram": {
-    "id": "18111272228202288"
-   },
-   "story_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
-    "post_id": "2762753624142340"
-   }
-  },
-  "seulement": [
-   "reel_instagram"
-  ],
-  "heure_origine": "2026-12-19T21:55:00+01:00",
-  "resultat_avant": {
-   "reel_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
-    "post_id": "122095387209596142",
-    "video_id": "1158862063662490"
-   },
-   "story_instagram": {
-    "id": "18111272228202288"
-   },
-   "story_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
-    "post_id": "2762753624142340"
-   }
-  }
- },
- {
   "tag": "argent-malin-20261220-1713",
   "compte": "argent-malin",
   "heure": "2026-12-20T17:13:00+01:00",
@@ -2594,100 +2547,6 @@
   "videos_supprimees": true
  },
  {
-  "tag": "histoire-folle-20261221-2003",
-  "compte": "histoire-folle",
-  "heure": "2026-12-25T19:52:00+01:00",
-  "nom": "histoire-folle 2026-12-21",
-  "legende": "En 897, à Rome, un pape est jugé. Il est mort depuis 9 mois 💀\nLe pape Étienne VI fait exhumer son prédécesseur Formose, l'assoit sur un trône et le fait juger ; un diacre répond à sa place. Verdict : coupable. On lui coupe les 3 doigts de la bénédiction et son corps finit dans le Tibre. Quelques mois plus tard, Rome se soulève : Étienne VI est déposé, emprisonné et étranglé. C'est le « synode du cadavre ».\n\n💬 Tu connais un procès plus absurde ?\n📌 Enregistre-la pour ton prochain quiz d'histoire.\n➕ Suis @histoirefolle_fr pour les histoires vraies les plus folles.\n\n📚 Sources : voir sources (Wikipédia et sources citées).\n🤖 Images créées avec l'IA.\n\n#histoire #histoirevraie #insolite #moyenage #lesaviezvous\n",
-  "video": "reel.mp4",
-  "couverture": "miniature.jpg",
-  "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {
-   "reel_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
-    "post_id": "122110378677575474",
-    "video_id": "1687274749610186"
-   },
-   "story_instagram": {
-    "id": "18138171532689353"
-   },
-   "story_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
-    "post_id": "2731286990623821"
-   }
-  },
-  "seulement": [
-   "reel_instagram"
-  ],
-  "heure_origine": "2026-12-21T20:03:00+01:00",
-  "resultat_avant": {
-   "reel_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
-    "post_id": "122110378677575474",
-    "video_id": "1687274749610186"
-   },
-   "story_instagram": {
-    "id": "18138171532689353"
-   },
-   "story_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
-    "post_id": "2731286990623821"
-   }
-  }
- },
- {
-  "tag": "ton-corps-explique-20261221-2043",
-  "compte": "ton-corps-explique",
-  "heure": "2026-12-24T20:31:00+01:00",
-  "nom": "ton-corps-explique 2026-12-21",
-  "legende": "Ton estomac contient un acide assez fort pour attaquer certains métaux. Alors pourquoi il ne se digère pas lui-même ? 🧪\nL'acide chlorhydrique de l'estomac (pH 1,5 à 3,5) tue les microbes et lance la digestion des protéines. La paroi est protégée par une couche de mucus riche en bicarbonate, et ses cellules de surface sont renouvelées tous les 3 à 5 jours environ. Quand la protection lâche : l'ulcère. On l'attribuait au stress et aux plats épicés, jusqu'à ce que l'Australien Barry Marshall avale en 1984 une culture d'Helicobacter pylori et développe une gastrite en quelques jours. Avec Robin Warren, il reçoit le prix Nobel de médecine en 2005. Contenu informatif, pas un avis médical.\n\n💬 Tu aurais osé avaler ce bouillon ?\n📌 Enregistre-la pour ton prochain repas épicé.\n➕ Suis @toncorpsexplique_fr pour comprendre ton corps en 1 minute.\n\n📚 Sources : voir sources (Wikipédia et sources citées).\n🤖 Images créées avec l'IA.\n\n#corpshumain #sante #science #lesaviezvous #digestion\n",
-  "video": "reel.mp4",
-  "couverture": "miniature.jpg",
-  "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {
-   "reel_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
-    "post_id": "122098799163594194",
-    "video_id": "1646612213334544"
-   },
-   "story_instagram": {
-    "id": "17913068595671014"
-   },
-   "story_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
-    "post_id": "1109948908745630"
-   }
-  },
-  "seulement": [
-   "reel_instagram"
-  ],
-  "heure_origine": "2026-12-21T20:43:00+01:00",
-  "resultat_avant": {
-   "reel_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
-    "post_id": "122098799163594194",
-    "video_id": "1646612213334544"
-   },
-   "story_instagram": {
-    "id": "17913068595671014"
-   },
-   "story_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
-    "post_id": "1109948908745630"
-   }
-  }
- },
- {
   "tag": "empires-20261221-2047",
   "compte": "empires",
   "heure": "2026-12-21T20:47:00+01:00",
@@ -3043,113 +2902,6 @@
     ]
    }
   ],
-  "videos_supprimees": true
- },
- {
-  "tag": "psycho-facts-20261222-1814",
-  "compte": "psycho-facts",
-  "heure": "2026-12-22T22:18:00+01:00",
-  "nom": "psycho-facts 2026-12-22",
-  "legende": "2 personnes sur 3 sont prêtes à envoyer 450 volts à un inconnu. Juste parce qu'on le leur demande ⚡\nEn 1961, à Yale, Stanley Milgram recrute des volontaires pour une « étude sur la mémoire ». Le volontaire joue le professeur et envoie des décharges de plus en plus fortes à un élève à chaque erreur. À 300 volts, l'élève tape contre le mur, puis se tait. Un homme en blouse grise répète : « L'expérience exige que vous continuiez. » Résultat : 26 volontaires sur 40 (65 %) vont jusqu'à 450 volts. Mais personne ne recevait de décharge : l'élève était un complice. Le vrai sujet, c'était l'obéissance.\n\n💬 Tu aurais arrêté avant la fin ?\n📌 Enregistre-la pour la prochaine fois qu'on te dit « c'est la règle ».\n➕ Suis @psychofacts_fr pour comprendre ton cerveau en 1 minute.\n\n📚 Sources : voir sources (Wikipédia et sources citées).\n🤖 Images créées avec l'IA.\n\n#psychologie #cerveau #obeissance #lesaviezvous #experience\n",
-  "video": "reel.mp4",
-  "couverture": "miniature.jpg",
-  "test": false,
-  "statut": "PUBLIÉ",
-  "resultat": {
-   "reel_instagram": {
-    "id": "18092057525313274"
-   },
-   "story_instagram": {
-    "id": "18007950006032172"
-   }
-  },
-  "heure_origine": "2026-12-22T18:14:00+01:00",
-  "resultat_avant": {
-   "reel_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
-    "post_id": "122106735393585281",
-    "video_id": "1043006728856193"
-   },
-   "story_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
-    "post_id": "3281602825382098"
-   }
-  },
-  "premier_essai": "2026-12-22T21:22:38+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-22T21:22:38+00:00",
-  "videos_supprimees": true
- },
- {
-  "tag": "vie-de-milliardaire-20261222-1832",
-  "compte": "vie-de-milliardaire",
-  "heure": "2026-12-22T22:20:00+01:00",
-  "nom": "vie-de-milliardaire 2026-12-22",
-  "legende": "450 millions de dollars. Et plus personne ne sait où est ce tableau 🖼️\nLe 15 novembre 2017, chez Christie's à New York, le Salvator Mundi, attribué à Léonard de Vinci, est vendu 450,3 millions de dollars : le tableau le plus cher jamais vendu. En 2005, abîmé et repeint, il avait été acheté pour moins de 10 000 dollars lors d'une vente en Louisiane, avant d'être restauré et attribué au maître (une attribution encore discutée). Selon la presse, l'acheteur, le prince saoudien Badr ben Abdallah, agissait pour le prince héritier Mohammed ben Salmane. Sa présentation au Louvre Abu Dhabi, prévue en septembre 2018, a été reportée sans explication ; il n'a plus été exposé depuis. Des médias l'ont dit sur un yacht, d'autres dans un entrepôt à Genève.\n\n💬 Tu paierais ce prix pour un tableau dont l'auteur est contesté ?\n📌 Enregistre-la pour ta prochaine visite au musée.\n➕ Suis @viedemilliardaire_fr pour voir comment vivent les ultra-riches.\n\n📚 Sources : voir sources (Wikipédia et sources citées).\n🤖 Images créées avec l'IA.\n\n#milliardaire #richesse #leonarddevinci #art #lesaviezvous\n",
-  "video": "reel.mp4",
-  "couverture": "miniature.jpg",
-  "test": false,
-  "statut": "PUBLIÉ",
-  "resultat": {
-   "reel_instagram": {
-    "id": "17922439290264903"
-   },
-   "story_instagram": {
-    "id": "18150776485593425"
-   }
-  },
-  "heure_origine": "2026-12-22T18:32:00+01:00",
-  "resultat_avant": {
-   "reel_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
-    "post_id": "122101500111590773",
-    "video_id": "29739792845678848"
-   },
-   "story_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
-    "post_id": "1120707447667127"
-   }
-  },
-  "premier_essai": "2026-12-22T21:25:10+00:00",
-  "essais": 6,
-  "publie_le": "2026-12-22T22:17:45+00:00",
-  "reprises": [
-   {
-    "le": "2026-12-22T21:25:10+00:00",
-    "rates": [
-     "story_instagram"
-    ]
-   },
-   {
-    "le": "2026-12-22T21:27:17+00:00",
-    "rates": [
-     "story_instagram"
-    ]
-   },
-   {
-    "le": "2026-12-22T21:32:35+00:00",
-    "rates": [
-     "story_instagram"
-    ]
-   },
-   {
-    "le": "2026-12-22T21:37:15+00:00",
-    "rates": [
-     "story_instagram"
-    ]
-   },
-   {
-    "le": "2026-12-22T21:42:40+00:00",
-    "rates": [
-     "story_instagram"
-    ]
-   }
-  ],
-  "pas_avant": "2026-12-22T22:02:40+00:00",
   "videos_supprimees": true
  },
  {
@@ -3643,6 +3395,113 @@
   "videos_supprimees": true
  },
  {
+  "tag": "psycho-facts-20261222-1814",
+  "compte": "psycho-facts",
+  "heure": "2026-12-22T22:18:00+01:00",
+  "nom": "psycho-facts 2026-12-22",
+  "legende": "2 personnes sur 3 sont prêtes à envoyer 450 volts à un inconnu. Juste parce qu'on le leur demande ⚡\nEn 1961, à Yale, Stanley Milgram recrute des volontaires pour une « étude sur la mémoire ». Le volontaire joue le professeur et envoie des décharges de plus en plus fortes à un élève à chaque erreur. À 300 volts, l'élève tape contre le mur, puis se tait. Un homme en blouse grise répète : « L'expérience exige que vous continuiez. » Résultat : 26 volontaires sur 40 (65 %) vont jusqu'à 450 volts. Mais personne ne recevait de décharge : l'élève était un complice. Le vrai sujet, c'était l'obéissance.\n\n💬 Tu aurais arrêté avant la fin ?\n📌 Enregistre-la pour la prochaine fois qu'on te dit « c'est la règle ».\n➕ Suis @psychofacts_fr pour comprendre ton cerveau en 1 minute.\n\n📚 Sources : voir sources (Wikipédia et sources citées).\n🤖 Images créées avec l'IA.\n\n#psychologie #cerveau #obeissance #lesaviezvous #experience\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18092057525313274"
+   },
+   "story_instagram": {
+    "id": "18007950006032172"
+   }
+  },
+  "heure_origine": "2026-12-22T18:14:00+01:00",
+  "resultat_avant": {
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122106735393585281",
+    "video_id": "1043006728856193"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "3281602825382098"
+   }
+  },
+  "premier_essai": "2026-12-22T21:22:38+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-22T21:22:38+00:00",
+  "videos_supprimees": true
+ },
+ {
+  "tag": "vie-de-milliardaire-20261222-1832",
+  "compte": "vie-de-milliardaire",
+  "heure": "2026-12-22T22:20:00+01:00",
+  "nom": "vie-de-milliardaire 2026-12-22",
+  "legende": "450 millions de dollars. Et plus personne ne sait où est ce tableau 🖼️\nLe 15 novembre 2017, chez Christie's à New York, le Salvator Mundi, attribué à Léonard de Vinci, est vendu 450,3 millions de dollars : le tableau le plus cher jamais vendu. En 2005, abîmé et repeint, il avait été acheté pour moins de 10 000 dollars lors d'une vente en Louisiane, avant d'être restauré et attribué au maître (une attribution encore discutée). Selon la presse, l'acheteur, le prince saoudien Badr ben Abdallah, agissait pour le prince héritier Mohammed ben Salmane. Sa présentation au Louvre Abu Dhabi, prévue en septembre 2018, a été reportée sans explication ; il n'a plus été exposé depuis. Des médias l'ont dit sur un yacht, d'autres dans un entrepôt à Genève.\n\n💬 Tu paierais ce prix pour un tableau dont l'auteur est contesté ?\n📌 Enregistre-la pour ta prochaine visite au musée.\n➕ Suis @viedemilliardaire_fr pour voir comment vivent les ultra-riches.\n\n📚 Sources : voir sources (Wikipédia et sources citées).\n🤖 Images créées avec l'IA.\n\n#milliardaire #richesse #leonarddevinci #art #lesaviezvous\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "17922439290264903"
+   },
+   "story_instagram": {
+    "id": "18150776485593425"
+   }
+  },
+  "heure_origine": "2026-12-22T18:32:00+01:00",
+  "resultat_avant": {
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122101500111590773",
+    "video_id": "29739792845678848"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1120707447667127"
+   }
+  },
+  "premier_essai": "2026-12-22T21:25:10+00:00",
+  "essais": 6,
+  "publie_le": "2026-12-22T22:17:45+00:00",
+  "reprises": [
+   {
+    "le": "2026-12-22T21:25:10+00:00",
+    "rates": [
+     "story_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-22T21:27:17+00:00",
+    "rates": [
+     "story_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-22T21:32:35+00:00",
+    "rates": [
+     "story_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-22T21:37:15+00:00",
+    "rates": [
+     "story_instagram"
+    ]
+   },
+   {
+    "le": "2026-12-22T21:42:40+00:00",
+    "rates": [
+     "story_instagram"
+    ]
+   }
+  ],
+  "pas_avant": "2026-12-22T22:02:40+00:00",
+  "videos_supprimees": true
+ },
+ {
   "tag": "carrousel-empires-20261222-2224",
   "compte": "empires",
   "type": "carrousel",
@@ -3964,86 +3823,6 @@
   "resultat": {}
  },
  {
-  "tag": "carrousel-argent-malin-20261223-2208",
-  "compte": "argent-malin",
-  "type": "carrousel",
-  "heure": "2026-12-25T17:11:00+01:00",
-  "nom": "carrousel argent-malin 2026-12-23",
-  "legende": "Un cadeau peut te coûter très cher 🧥\nEn 1772, Diderot raconte comment une belle robe de chambre l'a poussé à changer tout son bureau. En 1988, l'anthropologue Grant McCracken donne son nom à ce piège : l'effet Diderot.\n\n💬 Quel achat t'en a fait faire trois autres ?\n📚 Sources : Diderot, « Regrets sur ma vieille robe de chambre » ; McCracken (1988).\n🤖 Images créées avec l'IA.\n\n#argent #budget #epargne #consommation\n",
-  "images": [
-   "01.jpg",
-   "02.jpg",
-   "03.jpg",
-   "04.jpg",
-   "05.jpg",
-   "06.jpg",
-   "07.jpg"
-  ],
-  "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
- },
- {
-  "tag": "carrousel-histoire-folle-20261223-2212",
-  "compte": "histoire-folle",
-  "type": "carrousel",
-  "heure": "2026-12-26T17:04:00+01:00",
-  "nom": "carrousel histoire-folle 2026-12-23",
-  "legende": "Il a continué une guerre déjà finie pendant 29 ans 🌴\nHiroo Onoda, envoyé à Lubang (Philippines) en décembre 1944, ne se rend que le 9 mars 1974, sur ordre de son ancien supérieur. Pendant ces années, ses attaques et celles de ses compagnons ont aussi tué une trentaine d'habitants de l'île.\n\n💬 Tu aurais cru aux tracts ?\n📚 Sources : Britannica, Wikipédia « Hiroo Onoda ».\n🤖 Images créées avec l'IA.\n\n#histoire #histoirevraie #insolite #lesaviezvous\n",
-  "images": [
-   "01.jpg",
-   "02.jpg",
-   "03.jpg",
-   "04.jpg",
-   "05.jpg",
-   "06.jpg",
-   "07.jpg"
-  ],
-  "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
- },
- {
-  "tag": "carrousel-empires-20261223-2216",
-  "compte": "empires",
-  "type": "carrousel",
-  "heure": "2026-12-29T17:03:00+01:00",
-  "nom": "carrousel empires 2026-12-23",
-  "legende": "Comment Lego a évité la faillite\nLe jouet le plus connu du monde a failli disparaître 🧱\n\n💬 C'était quoi, ta première boîte de Lego ?\n📚 Sources : Knowledge at Wharton ; Harvard Business School ; Wikipédia « The Lego Group ».\n🤖 Images créées avec l'IA.\n\n#business #entrepreneur #lego #strategie\n",
-  "images": [
-   "01.jpg",
-   "02.jpg",
-   "03.jpg",
-   "04.jpg",
-   "05.jpg",
-   "06.jpg",
-   "07.jpg"
-  ],
-  "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
- },
- {
-  "tag": "carrousel-ia-decodee-20261223-2222",
-  "compte": "ia-decodee",
-  "type": "carrousel",
-  "heure": "2026-12-28T17:08:00+01:00",
-  "nom": "carrousel ia-decodee 2026-12-23",
-  "legende": "Sans une IA, cette chanson ne serait jamais sortie 🎹\n« Now and Then » part d'une maquette de John Lennon de la fin des années 70. Abandonnée en 1995, elle sort le 2 novembre 2023 grâce à une IA qui sépare la voix du piano, puis gagne un Grammy en 2025. La voix n'a pas été fabriquée : elle était déjà sur la cassette.\n\n💬 Quel enregistrement tu aimerais nettoyer ?\n📚 Sources : BBC News (2023), Wikipédia « Now and Then ».\n🤖 Images créées avec l'IA.\n\n#ia #intelligenceartificielle #musique #lesaviezvous\n",
-  "images": [
-   "01.jpg",
-   "02.jpg",
-   "03.jpg",
-   "04.jpg",
-   "05.jpg",
-   "06.jpg",
-   "07.jpg"
-  ],
-  "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
- },
- {
   "tag": "carrousel-cosmos-explique-20261223-2223",
   "compte": "cosmos-explique",
   "type": "carrousel",
@@ -4083,12 +3862,12 @@
   "resultat": {}
  },
  {
-  "tag": "carrousel-vie-de-milliardaire-20261223-2227",
-  "compte": "vie-de-milliardaire",
+  "tag": "carrousel-mental-de-fer-20261223-2243",
+  "compte": "mental-de-fer",
   "type": "carrousel",
-  "heure": "2026-12-30T17:09:00+01:00",
-  "nom": "carrousel vie-de-milliardaire 2026-12-23",
-  "legende": "Le milliardaire le plus radin\nL'un des hommes les plus riches du monde. Et chez lui, les invités payaient pour téléphoner ☎️\n\n💬 Tu aurais payé tout de suite ?\n📚 Sources : Wikipédia « J. Paul Getty » ; Rolling Stone ; HISTORY.\n🤖 Images créées avec l'IA.\n\n#milliardaire #argent #histoirevraie #richesse\n",
+  "heure": "2026-12-23T22:43:00+01:00",
+  "nom": "carrousel mental-de-fer 2026-12-23",
+  "legende": "Le naufrage qui a créé le stoïcisme\nIl a tout perdu en une seule journée. Et c'est la meilleure chose qui lui soit arrivée 🌊\n\n💬 Quel échec t'a finalement rendu service ?\n📚 Sources : Diogène Laërce, livre VII ; Wikipédia « Zeno of Citium ».\n🤖 Images créées avec l'IA.\n\n#stoicisme #mental #philosophie #echec\n",
   "images": [
    "01.jpg",
    "02.jpg",
@@ -4096,6 +3875,226 @@
    "04.jpg",
    "05.jpg",
    "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
+  "tag": "carrousel-ton-corps-explique-20261223-2239",
+  "compte": "ton-corps-explique",
+  "type": "carrousel",
+  "heure": "2026-12-24T17:06:00+01:00",
+  "nom": "carrousel ton-corps-explique 2026-12-23",
+  "legende": "Le hoquet en 4 faits\nCet homme a eu le hoquet pendant 68 ans. Sans s'arrêter 🫢\n\n💬 C'est quoi ta technique pour arrêter le hoquet ?\n📚 Sources : Guinness World Records ; Smithsonian Magazine ; Wikipédia « Hiccup ». Contenu informatif, pas un avis médical.\n🤖 Images créées avec l'IA.\n\n#corpshumain #science #sante #lesaviezvous\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
+  "tag": "ton-corps-explique-20261221-2043",
+  "compte": "ton-corps-explique",
+  "heure": "2026-12-24T20:31:00+01:00",
+  "nom": "ton-corps-explique 2026-12-21",
+  "legende": "Ton estomac contient un acide assez fort pour attaquer certains métaux. Alors pourquoi il ne se digère pas lui-même ? 🧪\nL'acide chlorhydrique de l'estomac (pH 1,5 à 3,5) tue les microbes et lance la digestion des protéines. La paroi est protégée par une couche de mucus riche en bicarbonate, et ses cellules de surface sont renouvelées tous les 3 à 5 jours environ. Quand la protection lâche : l'ulcère. On l'attribuait au stress et aux plats épicés, jusqu'à ce que l'Australien Barry Marshall avale en 1984 une culture d'Helicobacter pylori et développe une gastrite en quelques jours. Avec Robin Warren, il reçoit le prix Nobel de médecine en 2005. Contenu informatif, pas un avis médical.\n\n💬 Tu aurais osé avaler ce bouillon ?\n📌 Enregistre-la pour ton prochain repas épicé.\n➕ Suis @toncorpsexplique_fr pour comprendre ton corps en 1 minute.\n\n📚 Sources : voir sources (Wikipédia et sources citées).\n🤖 Images créées avec l'IA.\n\n#corpshumain #sante #science #lesaviezvous #digestion\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122098799163594194",
+    "video_id": "1646612213334544"
+   },
+   "story_instagram": {
+    "id": "17913068595671014"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1109948908745630"
+   }
+  },
+  "seulement": [
+   "reel_instagram"
+  ],
+  "heure_origine": "2026-12-21T20:43:00+01:00",
+  "resultat_avant": {
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122098799163594194",
+    "video_id": "1646612213334544"
+   },
+   "story_instagram": {
+    "id": "17913068595671014"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1109948908745630"
+   }
+  }
+ },
+ {
+  "tag": "carrousel-cosmos-explique-20261224-2208",
+  "compte": "cosmos-explique",
+  "type": "carrousel",
+  "heure": "2026-12-24T22:08:00+01:00",
+  "nom": "carrousel cosmos-explique 2026-12-24",
+  "legende": "Lâche une pierre du haut de cette falaise : elle va tomber pendant 12 minutes 🪨\nVerona Rupes se trouve sur Miranda, une lune d'Uranus de 470 km de diamètre seulement. C'est la plus haute falaise connue du Système solaire : jusqu'à 20 km selon les estimations hautes, plus de deux fois l'Everest. La gravité y est plus de cent fois plus faible que sur Terre : une pierre ne descend que d'environ 4 cm pendant la première seconde, mais sans air pour la freiner elle arriverait en bas à près de 200 km/h, au bout de 12 minutes environ. Sa hauteur exacte reste discutée (de 5 à 20 km) : seule la sonde Voyager 2 l'a photographiée, en janvier 1986.\n\n💬 Tu oserais regarder en bas ?\n📚 Sources : NASA (APOD), Wikipédia « Verona Rupes ».\n🤖 Images créées avec l'IA.\n\n#espace #astronomie #science #uranus #lesaviezvous\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
+  "tag": "carrousel-argent-malin-20261223-2208",
+  "compte": "argent-malin",
+  "type": "carrousel",
+  "heure": "2026-12-25T17:11:00+01:00",
+  "nom": "carrousel argent-malin 2026-12-23",
+  "legende": "Un cadeau peut te coûter très cher 🧥\nEn 1772, Diderot raconte comment une belle robe de chambre l'a poussé à changer tout son bureau. En 1988, l'anthropologue Grant McCracken donne son nom à ce piège : l'effet Diderot.\n\n💬 Quel achat t'en a fait faire trois autres ?\n📚 Sources : Diderot, « Regrets sur ma vieille robe de chambre » ; McCracken (1988).\n🤖 Images créées avec l'IA.\n\n#argent #budget #epargne #consommation\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
+  "tag": "histoire-folle-20261221-2003",
+  "compte": "histoire-folle",
+  "heure": "2026-12-25T19:52:00+01:00",
+  "nom": "histoire-folle 2026-12-21",
+  "legende": "En 897, à Rome, un pape est jugé. Il est mort depuis 9 mois 💀\nLe pape Étienne VI fait exhumer son prédécesseur Formose, l'assoit sur un trône et le fait juger ; un diacre répond à sa place. Verdict : coupable. On lui coupe les 3 doigts de la bénédiction et son corps finit dans le Tibre. Quelques mois plus tard, Rome se soulève : Étienne VI est déposé, emprisonné et étranglé. C'est le « synode du cadavre ».\n\n💬 Tu connais un procès plus absurde ?\n📌 Enregistre-la pour ton prochain quiz d'histoire.\n➕ Suis @histoirefolle_fr pour les histoires vraies les plus folles.\n\n📚 Sources : voir sources (Wikipédia et sources citées).\n🤖 Images créées avec l'IA.\n\n#histoire #histoirevraie #insolite #moyenage #lesaviezvous\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122110378677575474",
+    "video_id": "1687274749610186"
+   },
+   "story_instagram": {
+    "id": "18138171532689353"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2731286990623821"
+   }
+  },
+  "seulement": [
+   "reel_instagram"
+  ],
+  "heure_origine": "2026-12-21T20:03:00+01:00",
+  "resultat_avant": {
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122110378677575474",
+    "video_id": "1687274749610186"
+   },
+   "story_instagram": {
+    "id": "18138171532689353"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2731286990623821"
+   }
+  }
+ },
+ {
+  "tag": "empires-20261219-2155",
+  "compte": "empires",
+  "heure": "2026-12-25T20:49:00+01:00",
+  "nom": "rattrapage IG+FB, vidéo du 19/12",
+  "legende": "En 2007, Nokia vend plus de téléphones que n'importe qui sur la planète 📵\nLa même année, Apple présente l'iPhone ; Nokia reste fidèle à Symbian et à ses claviers. En février 2011, son nouveau patron écrit aux salariés qu'ils sont « sur une plateforme en feu » et passe à Windows Phone. En 2013, Nokia vend ses téléphones à Microsoft pour 5,44 milliards d'euros ; en 2015, Microsoft passe 7,6 milliards de dollars en pertes et supprime 7 800 emplois.\n\n💬 C'était quoi ton premier Nokia ?\n📌 Enregistre-la pour le jour où tu te crois intouchable.\n➕ Suis @empires_fr pour l'histoire des géants qui sont tombés.\n🤖 Images créées avec l'IA.\n\n#business #nokia #histoire #entrepreneur #tech\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122095387209596142",
+    "video_id": "1158862063662490"
+   },
+   "story_instagram": {
+    "id": "18111272228202288"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2762753624142340"
+   }
+  },
+  "seulement": [
+   "reel_instagram"
+  ],
+  "heure_origine": "2026-12-19T21:55:00+01:00",
+  "resultat_avant": {
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122095387209596142",
+    "video_id": "1158862063662490"
+   },
+   "story_instagram": {
+    "id": "18111272228202288"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2762753624142340"
+   }
+  }
+ },
+ {
+  "tag": "carrousel-histoire-folle-20261223-2212",
+  "compte": "histoire-folle",
+  "type": "carrousel",
+  "heure": "2026-12-26T17:04:00+01:00",
+  "nom": "carrousel histoire-folle 2026-12-23",
+  "legende": "Il a continué une guerre déjà finie pendant 29 ans 🌴\nHiroo Onoda, envoyé à Lubang (Philippines) en décembre 1944, ne se rend que le 9 mars 1974, sur ordre de son ancien supérieur. Pendant ces années, ses attaques et celles de ses compagnons ont aussi tué une trentaine d'habitants de l'île.\n\n💬 Tu aurais cru aux tracts ?\n📚 Sources : Britannica, Wikipédia « Hiroo Onoda ».\n🤖 Images créées avec l'IA.\n\n#histoire #histoirevraie #insolite #lesaviezvous\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg"
   ],
   "test": false,
   "statut": "EN ATTENTE",
@@ -4122,31 +4121,52 @@
   "resultat": {}
  },
  {
-  "tag": "carrousel-ton-corps-explique-20261223-2239",
-  "compte": "ton-corps-explique",
+  "tag": "carrousel-ia-decodee-20261223-2222",
+  "compte": "ia-decodee",
   "type": "carrousel",
-  "heure": "2026-12-24T17:06:00+01:00",
-  "nom": "carrousel ton-corps-explique 2026-12-23",
-  "legende": "Le hoquet en 4 faits\nCet homme a eu le hoquet pendant 68 ans. Sans s'arrêter 🫢\n\n💬 C'est quoi ta technique pour arrêter le hoquet ?\n📚 Sources : Guinness World Records ; Smithsonian Magazine ; Wikipédia « Hiccup ». Contenu informatif, pas un avis médical.\n🤖 Images créées avec l'IA.\n\n#corpshumain #science #sante #lesaviezvous\n",
+  "heure": "2026-12-28T17:08:00+01:00",
+  "nom": "carrousel ia-decodee 2026-12-23",
+  "legende": "Sans une IA, cette chanson ne serait jamais sortie 🎹\n« Now and Then » part d'une maquette de John Lennon de la fin des années 70. Abandonnée en 1995, elle sort le 2 novembre 2023 grâce à une IA qui sépare la voix du piano, puis gagne un Grammy en 2025. La voix n'a pas été fabriquée : elle était déjà sur la cassette.\n\n💬 Quel enregistrement tu aimerais nettoyer ?\n📚 Sources : BBC News (2023), Wikipédia « Now and Then ».\n🤖 Images créées avec l'IA.\n\n#ia #intelligenceartificielle #musique #lesaviezvous\n",
   "images": [
    "01.jpg",
    "02.jpg",
    "03.jpg",
    "04.jpg",
    "05.jpg",
-   "06.jpg"
+   "06.jpg",
+   "07.jpg"
   ],
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
  },
  {
-  "tag": "carrousel-mental-de-fer-20261223-2243",
-  "compte": "mental-de-fer",
+  "tag": "carrousel-empires-20261223-2216",
+  "compte": "empires",
   "type": "carrousel",
-  "heure": "2026-12-23T22:43:00+01:00",
-  "nom": "carrousel mental-de-fer 2026-12-23",
-  "legende": "Le naufrage qui a créé le stoïcisme\nIl a tout perdu en une seule journée. Et c'est la meilleure chose qui lui soit arrivée 🌊\n\n💬 Quel échec t'a finalement rendu service ?\n📚 Sources : Diogène Laërce, livre VII ; Wikipédia « Zeno of Citium ».\n🤖 Images créées avec l'IA.\n\n#stoicisme #mental #philosophie #echec\n",
+  "heure": "2026-12-29T17:03:00+01:00",
+  "nom": "carrousel empires 2026-12-23",
+  "legende": "Comment Lego a évité la faillite\nLe jouet le plus connu du monde a failli disparaître 🧱\n\n💬 C'était quoi, ta première boîte de Lego ?\n📚 Sources : Knowledge at Wharton ; Harvard Business School ; Wikipédia « The Lego Group ».\n🤖 Images créées avec l'IA.\n\n#business #entrepreneur #lego #strategie\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
+  "tag": "carrousel-vie-de-milliardaire-20261223-2227",
+  "compte": "vie-de-milliardaire",
+  "type": "carrousel",
+  "heure": "2026-12-30T17:09:00+01:00",
+  "nom": "carrousel vie-de-milliardaire 2026-12-23",
+  "legende": "Le milliardaire le plus radin\nL'un des hommes les plus riches du monde. Et chez lui, les invités payaient pour téléphoner ☎️\n\n💬 Tu aurais payé tout de suite ?\n📚 Sources : Wikipédia « J. Paul Getty » ; Rolling Stone ; HISTORY.\n🤖 Images créées avec l'IA.\n\n#milliardaire #argent #histoirevraie #richesse\n",
   "images": [
    "01.jpg",
    "02.jpg",
