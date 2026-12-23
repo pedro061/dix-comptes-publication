@@ -3683,8 +3683,30 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18124940855061691"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122107572837585281",
+    "video_id": "1169908389070240"
+   },
+   "story_instagram": {
+    "id": "18103907888100193"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2375364593215767"
+   }
+  },
+  "premier_essai": "2026-12-23T17:03:49+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-23T17:03:49+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "mental-de-fer-20261223-1757",
@@ -3695,8 +3717,30 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "17949084234393989"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122106375141586800",
+    "video_id": "1481781064111939"
+   },
+   "story_instagram": {
+    "id": "18093018983292207"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2155508935110676"
+   }
+  },
+  "premier_essai": "2026-12-23T17:06:37+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-23T17:06:37+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "vie-de-milliardaire-20261223-1844",
