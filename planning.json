@@ -4263,6 +4263,26 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-cosmos-explique-20261226-2214",
+  "compte": "cosmos-explique",
+  "type": "carrousel",
+  "heure": "2026-12-26T22:14:00+01:00",
+  "nom": "carrousel cosmos-explique 2026-12-26",
+  "legende": "Elle est plus petite que notre Lune, et elle cacherait 2 fois plus d'eau que tous nos océans réunis 🌊\nEurope, une lune de Jupiter un peu plus petite que la nôtre, est couverte de glace : environ -160 °C à l'équateur. Dessous, il y aurait un océan salé de 60 à 150 km de profondeur, environ deux fois le volume de tous les océans de la Terre selon la NASA. Il resterait liquide parce que la gravité de Jupiter déforme la lune à chaque tour de 3,55 jours, ce qui la chauffe de l'intérieur. Personne n'a vu cet océan : la sonde Galileo l'a deviné grâce au champ magnétique, signe d'une couche qui conduit l'électricité. La sonde Europa Clipper, lancée en octobre 2024, arrivera en 2030 pour savoir si la vie y serait possible.\n\n💬 Tu penses qu'il y a quelque chose de vivant là-dessous ?\n📚 Sources : NASA (Europa Clipper), Wikipédia « Europe (lune) ».\n🤖 Images créées avec l'IA.\n\n#espace #astronomie #science #jupiter #lesaviezvous\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-ia-decodee-20261226-2234",
   "compte": "ia-decodee",
   "type": "carrousel",
