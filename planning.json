@@ -4283,6 +4283,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-mental-de-fer-20261226-2221",
+  "compte": "mental-de-fer",
+  "type": "carrousel",
+  "heure": "2026-12-26T22:21:00+01:00",
+  "nom": "carrousel mental-de-fer 2026-12-26",
+  "legende": "Condamné, il va déjeuner\nOn vient de le condamner à l'exil. Sa réponse : allons déjeuner 🍷\n\n💬 Quelle mauvaise nouvelle t'a gâché une journée entière ?\n📚 Sources : Épictète, Entretiens, I, 1 ; Wikipédia « Paconius Agrippinus ».\n🤖 Images créées avec l'IA.\n\n#stoicisme #mental #philosophie #epictete\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-ia-decodee-20261226-2234",
   "compte": "ia-decodee",
   "type": "carrousel",
