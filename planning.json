@@ -3853,8 +3853,30 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "17923562631516811"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122111184831575474",
+    "video_id": "1536981258294276"
+   },
+   "story_instagram": {
+    "id": "17999606295061814"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "29523102477340727"
+   }
+  },
+  "premier_essai": "2026-12-23T19:04:42+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-23T19:04:42+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "ton-corps-explique-20261223-2021",
