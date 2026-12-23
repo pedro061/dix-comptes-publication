@@ -5644,5 +5644,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-histoire-folle-20270101-2234",
+  "compte": "histoire-folle",
+  "type": "carrousel",
+  "heure": "2027-01-01T22:34:00+01:00",
+  "nom": "carrousel histoire-folle 2027-01-01",
+  "legende": "Les 10 jours disparus\nUn soir de 1582, les Français se couchent le 9 décembre. Ils se réveillent le 20 📅\n\n💬 Tu supprimerais quels dix jours de l'année ?\n📚 Sources : Wikipédia « Passage du calendrier julien au calendrier grégorien » ; Wikipedia « Adoption of the Gregorian calendar ».\n🤖 Images créées avec l'IA.\n\n#histoire #calendrier #histoirevraie #1erjanvier\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
