@@ -5646,6 +5646,18 @@
   "resultat": {}
  },
  {
+  "tag": "cosmos-explique-20270101-1731",
+  "compte": "cosmos-explique",
+  "heure": "2027-01-01T17:31:00+01:00",
+  "nom": "cosmos-explique 2027-01-01",
+  "legende": "Un 1er janvier, un homme a découvert une planète. Puis il l'a perdue 🪐\nLe 1er janvier 1801, à Palerme, le prêtre et astronome Giuseppe Piazzi repère un point lumineux qui se déplace. Il le suit quelques semaines, tombe malade, et l'objet disparaît dans la lumière du Soleil. Carl Friedrich Gauss, 24 ans, met au point une méthode de calcul d'orbite qui permet de le retrouver à la fin de la même année. C'est Cérès, annoncée d'abord comme une planète, classée planète naine en 2006. La sonde Dawn l'a visitée en 2015.\n\n💬 Tu fais quoi de ton 1er janvier ?\n📌 Enregistre-la pour briller au repas du Nouvel An.\n➕ Suis @cosmosexplique_fr pour l'espace expliqué simplement.\n\n📚 Sources : NASA Science « Ceres » ; Wikipedia « Ceres (dwarf planet) », « Giuseppe Piazzi ».\n🤖 Images créées avec l'IA.\n\n#espace #astronomie #1erjanvier #science #saviezvous\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-mental-de-fer-20270101-2224",
   "compte": "mental-de-fer",
   "type": "carrousel",
