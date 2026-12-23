@@ -3607,102 +3607,6 @@
   "videos_supprimees": true
  },
  {
-  "tag": "carrousel-histoire-folle-20261222-2228",
-  "compte": "histoire-folle",
-  "type": "carrousel",
-  "heure": "2026-12-22T22:28:00+01:00",
-  "nom": "carrousel histoire-folle 2026-12-22",
-  "legende": "Le pigeon qui a sauvé 194 soldats 🕊️\nOctobre 1918 : le « bataillon perdu », encerclé dans l'Argonne, est bombardé par l'artillerie américaine. Le pigeon Cher Ami porte le message, abattu puis reparti. Selon l'armée américaine, 194 soldats survivent. La France lui donne la Croix de guerre.\n\n💬 Tu connaissais ce héros à plumes ?\n📚 Sources : U.S. Army, Smithsonian, Wikipédia « Cher Ami ».\n🤖 Images créées avec l'IA.\n\n#histoire #histoirevraie #insolite #premiereguerremondiale\n",
-  "images": [
-   "01.jpg",
-   "02.jpg",
-   "03.jpg",
-   "04.jpg",
-   "05.jpg",
-   "06.jpg",
-   "07.jpg"
-  ],
-  "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {
-   "carrousel_instagram": {
-    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Nous restreignons certaines activités afin de protéger notre communauté. Si vous pensez que nous avons fait erreur, faites-le-nous savoir.\",\"error_user_title\":\"l’action est bloquée\",\"fbtrace_id\":\"AxbcDitmQInVkvKNg9qUHvW\"}}"
-   },
-   "carrousel_facebook": {
-    "id": "1501184726410414_122110822215575474",
-    "post_supports_client_mutation_id": true
-   }
-  },
-  "premier_essai": "2026-12-22T21:34:56+00:00",
-  "essais": 3,
-  "publie_le": "2026-12-22T23:07:06+00:00",
-  "seulement": [
-   "carrousel_instagram"
-  ],
-  "reprises": [
-   {
-    "le": "2026-12-22T21:34:56+00:00",
-    "rates": [
-     "carrousel_instagram"
-    ]
-   },
-   {
-    "le": "2026-12-22T21:39:13+00:00",
-    "rates": [
-     "carrousel_instagram"
-    ]
-   },
-   {
-    "le": "2026-12-22T23:07:06+00:00",
-    "rates": [
-     "carrousel_instagram"
-    ]
-   }
-  ],
-  "pas_avant": "2026-12-22T23:27:06+00:00"
- },
- {
-  "tag": "carrousel-psycho-facts-20261222-2234",
-  "compte": "psycho-facts",
-  "type": "carrousel",
-  "heure": "2026-12-22T22:34:00+01:00",
-  "nom": "carrousel psycho-facts 2026-12-22",
-  "legende": "Milgram : 4 détails que personne ne raconte ⚡\nEn 1961, à Yale, 26 volontaires sur 40 (65 %) sont allés jusqu'à 450 volts, alors que des étudiants de Yale prévoyaient 1,2 %. Les décharges étaient fausses : le vrai sujet, c'était l'obéissance.\n\n💬 Tu aurais arrêté avant la fin ?\n📚 Sources : Milgram (1963), Wikipédia « Milgram experiment ».\n🤖 Images créées avec l'IA.\n\n#psychologie #cerveau #obeissance #lesaviezvous\n",
-  "images": [
-   "01.jpg",
-   "02.jpg",
-   "03.jpg",
-   "04.jpg",
-   "05.jpg",
-   "06.jpg"
-  ],
-  "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {
-   "carrousel_instagram": {
-    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AUVxeDbgYRZ6iosHzJLs3No\"}}"
-   },
-   "carrousel_facebook": {
-    "id": "1482088594992110_122106956673585281",
-    "post_supports_client_mutation_id": true
-   }
-  },
-  "premier_essai": "2026-12-22T21:40:03+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-22T21:40:03+00:00",
-  "seulement": [
-   "carrousel_instagram"
-  ],
-  "reprises": [
-   {
-    "le": "2026-12-22T21:40:03+00:00",
-    "rates": [
-     "carrousel_instagram"
-    ]
-   }
-  ]
- },
- {
   "tag": "argent-malin-20261223-1726",
   "compte": "argent-malin",
   "heure": "2026-12-23T17:26:00+01:00",
@@ -4316,5 +4220,80 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-histoire-folle-20261222-2228",
+  "compte": "histoire-folle",
+  "type": "carrousel",
+  "heure": "2026-12-30T17:14:00+01:00",
+  "nom": "carrousel histoire-folle 2026-12-22",
+  "legende": "Le pigeon qui a sauvé 194 soldats 🕊️\nOctobre 1918 : le « bataillon perdu », encerclé dans l'Argonne, est bombardé par l'artillerie américaine. Le pigeon Cher Ami porte le message, abattu puis reparti. Selon l'armée américaine, 194 soldats survivent. La France lui donne la Croix de guerre.\n\n💬 Tu connaissais ce héros à plumes ?\n📚 Sources : U.S. Army, Smithsonian, Wikipédia « Cher Ami ».\n🤖 Images créées avec l'IA.\n\n#histoire #histoirevraie #insolite #premiereguerremondiale\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {
+   "carrousel_facebook": {
+    "id": "1501184726410414_122110822215575474",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "seulement": [
+   "carrousel_instagram"
+  ],
+  "heure_origine": "2026-12-22T22:28:00+01:00",
+  "resultat_avant": {
+   "carrousel_instagram": {
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Nous restreignons certaines activités afin de protéger notre communauté. Si vous pensez que nous avons fait erreur, faites-le-nous savoir.\",\"error_user_title\":\"l’action est bloquée\",\"fbtrace_id\":\"AxbcDitmQInVkvKNg9qUHvW\"}}"
+   },
+   "carrousel_facebook": {
+    "id": "1501184726410414_122110822215575474",
+    "post_supports_client_mutation_id": true
+   }
+  }
+ },
+ {
+  "tag": "carrousel-psycho-facts-20261222-2234",
+  "compte": "psycho-facts",
+  "type": "carrousel",
+  "heure": "2026-12-31T17:08:00+01:00",
+  "nom": "carrousel psycho-facts 2026-12-22",
+  "legende": "Milgram : 4 détails que personne ne raconte ⚡\nEn 1961, à Yale, 26 volontaires sur 40 (65 %) sont allés jusqu'à 450 volts, alors que des étudiants de Yale prévoyaient 1,2 %. Les décharges étaient fausses : le vrai sujet, c'était l'obéissance.\n\n💬 Tu aurais arrêté avant la fin ?\n📚 Sources : Milgram (1963), Wikipédia « Milgram experiment ».\n🤖 Images créées avec l'IA.\n\n#psychologie #cerveau #obeissance #lesaviezvous\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {
+   "carrousel_facebook": {
+    "id": "1482088594992110_122106956673585281",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "seulement": [
+   "carrousel_instagram"
+  ],
+  "heure_origine": "2026-12-22T22:34:00+01:00",
+  "resultat_avant": {
+   "carrousel_instagram": {
+    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"(#4) Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"is_transient\":true,\"fbtrace_id\":\"AUVxeDbgYRZ6iosHzJLs3No\"}}"
+   },
+   "carrousel_facebook": {
+    "id": "1482088594992110_122106956673585281",
+    "post_supports_client_mutation_id": true
+   }
+  }
  }
 ]
