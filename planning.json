@@ -5491,6 +5491,18 @@
   }
  },
  {
+  "tag": "cosmos-explique-20261231-1719",
+  "compte": "cosmos-explique",
+  "heure": "2026-12-31T17:19:00+01:00",
+  "nom": "cosmos-explique 2026-12-31",
+  "legende": "Depuis le dernier réveillon, tu as fait 940 millions de kilomètres. Même depuis ton canapé 🎆\nEn un an, la Terre parcourt environ 940 millions de kilomètres autour du Soleil, à près de 29,8 km par seconde, soit environ 107 000 km/h. À cette vitesse, la distance de la Lune se couvre en moins de 4 heures. On ne sent rien parce que la vitesse est presque constante et que tout avance avec nous : l'air, la maison, le verre de réveillon. Bonne année !\n\n💬 Tu le passes où, ce réveillon ?\n📌 Enregistre-la et raconte-la à minuit.\n➕ Suis @cosmosexplique_fr pour l'espace expliqué simplement.\n\n📚 Sources : Wikipedia « Earth's orbit » ; NASA, « Earth: Facts ».\n🤖 Images créées avec l'IA.\n\n#espace #reveillon #terre #science #nouvelan\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20261231-2207",
   "compte": "cosmos-explique",
   "type": "carrousel",
