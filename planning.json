@@ -5503,6 +5503,18 @@
   "resultat": {}
  },
  {
+  "tag": "argent-malin-20261231-1724",
+  "compte": "argent-malin",
+  "heure": "2026-12-31T17:24:00+01:00",
+  "nom": "argent-malin 2026-12-31",
+  "legende": "1 € cette semaine. Et dans un an, tu as 1 378 € 🐷\nLe défi des 52 semaines : 1 € la première semaine, 2 € la deuxième… jusqu'à 52 € la dernière. Total : 1 378 €. Le problème : en décembre, il faut sortir 49 + 50 + 51 + 52 = 202 €, juste avant les fêtes. L'astuce : le faire à l'envers. 52 € la première semaine de janvier, puis 51, puis 50… En décembre, il reste 4 + 3 + 2 + 1 = 10 €. Trop élevé ? Divise tout par deux : 689 €. Si tu as un découvert ou un crédit cher, rembourse d'abord.\n\n💬 Tu le ferais pour t'offrir quoi ?\n📌 Enregistre-la et commence cette semaine.\n➕ Suis @argentmalin_fr pour mieux gérer ton argent.\n\n📚 Sources : calcul : 1 + 2 + … + 52 = 1 378 ; défi d'épargne connu sous le nom de « 52-week money challenge ».\n🤖 Images créées avec l'IA.\n\n#argent #epargne #budget #defi #nouvelan\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20261231-2207",
   "compte": "cosmos-explique",
   "type": "carrousel",
