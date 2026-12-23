@@ -4516,6 +4516,26 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-dossiers-inexpliques-20261227-2214",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2026-12-27T22:14:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2026-12-27",
+  "legende": "5 disparus jamais retrouvés\n5 disparus célèbres. Aucun corps n'a jamais été retrouvé. Et le dernier dirigeait un pays 📁\n\n📚 Sources : Wikipedia (Louis Le Prince, Percy Fawcett, Amelia Earhart, Ettore Majorana, Disappearance of Harold Holt).\n🤖 Images créées avec l'IA.\n\n#mystere #histoirevraie #enigme #disparition\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20261227-2218",
   "compte": "cosmos-explique",
   "type": "carrousel",
