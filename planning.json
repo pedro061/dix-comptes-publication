@@ -5231,6 +5231,18 @@
   "resultat": {}
  },
  {
+  "tag": "ia-decodee-20261230-1903",
+  "compte": "ia-decodee",
+  "heure": "2026-12-30T19:03:00+01:00",
+  "nom": "ia-decodee 2026-12-30",
+  "legende": "Microsoft lance une IA sur Twitter. 16 heures plus tard, il faut la débrancher 🤖\nLe 23 mars 2016, Microsoft met en ligne Tay, un robot de conversation qui apprend au contact des internautes. Des utilisateurs exploitent sa fonction « répète après moi » pour lui faire écrire des messages haineux, et elle en produit aussi d'elle-même. Au bout de 16 heures et de plus de 96 000 tweets, Microsoft la suspend, parle d'une attaque coordonnée et s'excuse. Depuis, les éditeurs d'IA font tester leurs modèles par des équipes chargées de les pousser à la faute (« red teaming »).\n\n💬 Tu lui aurais appris quoi ?\n📌 Enregistre-la avant de croire une IA sur parole.\n➕ Suis @iadecodee_fr pour voir ce que l'IA sait vraiment faire.\n\n📚 Sources : Wikipedia « Tay (chatbot) » ; blog officiel de Microsoft, 25 mars 2016.\n🤖 Images créées avec l'IA.\n\n#ia #intelligenceartificielle #tech #microsoft #histoirevraie\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-psycho-facts-20261222-2234",
   "compte": "psycho-facts",
   "type": "carrousel",
