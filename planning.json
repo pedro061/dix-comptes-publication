@@ -5441,5 +5441,24 @@
     "post_supports_client_mutation_id": true
    }
   }
+ },
+ {
+  "tag": "carrousel-argent-malin-20261231-2224",
+  "compte": "argent-malin",
+  "type": "carrousel",
+  "heure": "2026-12-31T22:24:00+01:00",
+  "nom": "carrousel argent-malin 2026-12-31",
+  "legende": "Le défi des 52 semaines\n1 € cette semaine. Et dans un an, tu as 1 378 € 🐷\n\n💬 Tu le ferais pour t'offrir quoi ?\n📚 Sources : calcul : 1 + 2 + … + 52 = 1 378 ; défi d'épargne connu sous le nom de « 52-week money challenge ».\n🤖 Images créées avec l'IA.\n\n#argent #epargne #budget #defi\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
