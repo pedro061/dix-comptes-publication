@@ -5243,6 +5243,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-cosmos-explique-20261230-2214",
+  "compte": "cosmos-explique",
+  "type": "carrousel",
+  "heure": "2026-12-30T22:14:00+01:00",
+  "nom": "carrousel cosmos-explique 2026-12-30",
+  "legende": "372 jours par an\nLes dinosaures avaient des années de 372 jours 🦕\n\n💬 Tu ferais quoi de sept jours de plus ?\n📚 Sources : American Geophysical Union, mars 2020 ; ScienceDaily.\n🤖 Images créées avec l'IA.\n\n#espace #dinosaures #science #lune\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-psycho-facts-20261222-2234",
   "compte": "psycho-facts",
   "type": "carrousel",
