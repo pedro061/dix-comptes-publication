@@ -4294,8 +4294,20 @@
    "06.jpg"
   ],
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "carrousel_instagram": {
+    "id": "17942232069420244"
+   },
+   "carrousel_facebook": {
+    "id": "1552786007913825_122103759309591450",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "premier_essai": "2026-12-24T21:06:36+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-24T21:06:36+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "carrousel-cosmos-explique-20261224-2208",
