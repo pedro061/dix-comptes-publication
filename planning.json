@@ -7216,5 +7216,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-dossiers-inexpliques-20270111-2227",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-01-11T22:27:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-01-11",
+  "legende": "La femme d'Isdal\nElle avait au moins 8 identités. Aucune n'était la sienne 🧳\n\n💬 Tu crois qu'elle fuyait quoi ?\n📚 Sources : Wikipedia « Isdal Woman ».\n🤖 Images créées avec l'IA.\n\n#mystere #isdal #enigme #histoirevraie\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
