@@ -6774,6 +6774,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-dossiers-inexpliques-20270108-2242",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-01-08T22:42:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-01-08",
+  "legende": "La bête du Gévaudan\nPendant 3 ans, quelque chose a tué dans les montagnes de Lozère. On ne sait toujours pas quoi 🐺\n\n💬 Loup, chien-loup ou autre chose ?\n📚 Sources : Wikipedia « Beast of Gévaudan ».\n🤖 Images créées avec l'IA.\n\n#mystere #gevaudan #enigme #histoirevraie\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270108-2244",
   "compte": "cosmos-explique",
   "type": "carrousel",
