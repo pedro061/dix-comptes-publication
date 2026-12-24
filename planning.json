@@ -6753,5 +6753,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-cosmos-explique-20270108-2244",
+  "compte": "cosmos-explique",
+  "type": "carrousel",
+  "heure": "2027-01-08T22:44:00+01:00",
+  "nom": "carrousel cosmos-explique 2027-01-08",
+  "legende": "La plus grande réserve d'eau\nDans l'espace, il y a assez d'eau pour remplir nos océans cent mille milliards de fois 💧\n\n💬 Tu y penseras à ta prochaine gorgée ?\n📚 Sources : Wikipedia « APM 08279+5255 » ; NASA/JPL, 2011.\n🤖 Images créées avec l'IA.\n\n#espace #eau #trounoir #astronomie\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
