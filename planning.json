@@ -4056,8 +4056,20 @@
    "06.jpg"
   ],
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "carrousel_instagram": {
+    "id": "18092393813313503"
+   },
+   "carrousel_facebook": {
+    "id": "1543316498860954_122101560435594194",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "premier_essai": "2026-12-24T16:11:35+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-24T16:11:35+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "cosmos-explique-20261224-1733",
