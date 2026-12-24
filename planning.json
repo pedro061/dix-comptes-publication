@@ -5801,6 +5801,18 @@
   "resultat": {}
  },
  {
+  "tag": "cosmos-explique-20270102-1743",
+  "compte": "cosmos-explique",
+  "heure": "2027-01-02T17:43:00+01:00",
+  "nom": "cosmos-explique 2027-01-02",
+  "legende": "Cette nuit, la Terre est au plus près du Soleil. Et pourtant, tu as froid ☀️\nLe 3 janvier 2027 à 3 h 33 (heure de Paris), la Terre passe au périhélie, le point de son orbite le plus proche du Soleil : environ 147,1 millions de km, contre 152,1 millions début juillet. Les saisons ne viennent pas de cette distance mais de l'inclinaison de la Terre (23,4°) : en janvier, l'hémisphère Nord penche à l'opposé du Soleil, et c'est l'été en Australie.\n\n💬 Tu seras encore debout à 3 h 33 ?\n📌 Enregistre-la et mets un réveil.\n➕ Suis @cosmosexplique_fr pour l'espace expliqué simplement.\n\n📚 Sources : timeanddate.com (périhélie 2027) ; EarthSky ; Wikipedia « Apsis ».\n🤖 Images créées avec l'IA.\n\n#espace #soleil #terre #astronomie #saviezvous\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-mental-de-fer-20270102-2222",
   "compte": "mental-de-fer",
   "type": "carrousel",
