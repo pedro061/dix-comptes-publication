@@ -6734,5 +6734,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-argent-malin-20270108-2208",
+  "compte": "argent-malin",
+  "type": "carrousel",
+  "heure": "2027-01-08T22:08:00+01:00",
+  "nom": "carrousel argent-malin 2027-01-08",
+  "legende": "Le piège du 9\nLa même robe. À 49 dollars, elle se vend mieux qu'à 44 🏷️\n\n💬 Tu t'es déjà fait avoir par un prix en 9 ?\n📚 Sources : Anderson et Simester, Quantitative Marketing and Economics, 2003 ; Chicago Booth Review.\n🤖 Images créées avec l'IA.\n\n#argent #soldes #budget #psychologie\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
