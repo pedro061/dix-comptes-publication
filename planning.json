@@ -6488,6 +6488,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-dossiers-inexpliques-20270106-2224",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-01-06T22:24:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-01-06",
+  "legende": "L'homme masqué de Chicago\nUn homme masqué a pris le contrôle de la télé. Deux fois dans la même soirée 📺\n\n💬 Tu crois qu'il regarde encore la télé, tranquille ?\n📚 Sources : Wikipedia « Max Headroom signal hijackings ».\n🤖 Images créées avec l'IA.\n\n#mystere #piratage #enigme #annees80\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270106-2237",
   "compte": "cosmos-explique",
   "type": "carrousel",
