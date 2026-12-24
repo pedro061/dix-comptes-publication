@@ -6135,6 +6135,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-dossiers-inexpliques-20270104-2216",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-01-04T22:16:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-01-04",
+  "legende": "Cicada 3301\nIl y a 15 ans jour pour jour, un message étrange est apparu sur Internet 🦗\n\n💬 Tu aurais tenté le test ?\n📚 Sources : Wikipedia « Cicada 3301 ».\n🤖 Images créées avec l'IA.\n\n#mystere #cicada3301 #enigme #internet\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-mental-de-fer-20270104-2232",
   "compte": "mental-de-fer",
   "type": "carrousel",
