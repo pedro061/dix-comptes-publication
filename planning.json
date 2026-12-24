@@ -6889,5 +6889,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-histoire-folle-20270109-2226",
+  "compte": "histoire-folle",
+  "type": "carrousel",
+  "heure": "2027-01-09T22:26:00+01:00",
+  "nom": "carrousel histoire-folle 2027-01-09",
+  "legende": "Wojtek, l'ours soldat\nDans l'armée polonaise, il y avait un soldat qui buvait de la bière. C'était un ours 🐻\n\n💬 Tu l'aurais pris dans ton équipe ?\n📚 Sources : Wikipedia « Wojtek (bear) ».\n🤖 Images créées avec l'IA.\n\n#histoire #ours #wojtek #histoirevraie\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
