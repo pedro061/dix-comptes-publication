@@ -7866,6 +7866,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-dossiers-inexpliques-20270114-2216",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-01-14T22:16:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-01-14",
+  "legende": "Les masques de plomb\nDeux hommes morts sur une colline. En costume. Avec des masques en plomb 🎭\n\n💬 Tu crois qu'ils attendaient quoi ?\n📚 Sources : Wikipedia « Lead masks case ».\n🤖 Images créées avec l'IA.\n\n#mystere #masquesdeplomb #enigme #bresil\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-psycho-facts-20270114-2228",
   "compte": "psycho-facts",
   "type": "carrousel",
