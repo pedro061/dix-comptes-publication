@@ -7326,5 +7326,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-cosmos-explique-20270111-2233",
+  "compte": "cosmos-explique",
+  "type": "carrousel",
+  "heure": "2027-01-11T22:33:00+01:00",
+  "nom": "carrousel cosmos-explique 2027-01-11",
+  "legende": "La planète couchée\nIl existe une planète où la nuit peut durer 42 ans 🌑\n\n💬 Naître au début du jour ou de la nuit ?\n📚 Sources : Wikipedia « Uranus », « Titania (moon) ».\n🤖 Images créées avec l'IA.\n\n#espace #uranus #planete #astronomie\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
