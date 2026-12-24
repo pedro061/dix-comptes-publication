@@ -6271,6 +6271,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-dossiers-inexpliques-20270105-2201",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-01-05T22:01:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-01-05",
+  "legende": "L'explosion de Toungouska\nUne explosion a couché des millions d'arbres. Et on n'a jamais trouvé le cratère ☄️\n\n💬 Tu savais qu'une ville avait failli y passer ?\n📚 Sources : Wikipedia « Tunguska event ».\n🤖 Images créées avec l'IA.\n\n#mystere #siberie #asteroide #enigme\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270105-2202",
   "compte": "cosmos-explique",
   "type": "carrousel",
