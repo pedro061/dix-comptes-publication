@@ -4357,8 +4357,20 @@
    "06.jpg"
   ],
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "carrousel_instagram": {
+    "id": "18231088834339427"
+   },
+   "carrousel_facebook": {
+    "id": "1550396354814058_122107307817586800",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "premier_essai": "2026-12-24T21:16:52+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-24T21:16:52+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "carrousel-histoire-folle-20261224-2232",
