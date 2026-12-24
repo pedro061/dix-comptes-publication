@@ -7046,6 +7046,26 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-mental-de-fer-20270110-2202",
+  "compte": "mental-de-fer",
+  "type": "carrousel",
+  "heure": "2027-01-10T22:02:00+01:00",
+  "nom": "carrousel mental-de-fer 2027-01-10",
+  "legende": "5 phrases de Marc Aurèle\n5 phrases de l'empereur Marc Aurèle. Garde la 4e pour demain matin 📌\n\n📚 Sources : Marc Aurèle, « Pensées », livres V, VII, X et XII.\n🤖 Images créées avec l'IA.\n\n#stoicisme #marcaurele #citation #motivation\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-psycho-facts-20270110-2233",
   "compte": "psycho-facts",
   "type": "carrousel",
