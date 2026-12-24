@@ -6114,5 +6114,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-argent-malin-20270104-2208",
+  "compte": "argent-malin",
+  "type": "carrousel",
+  "heure": "2027-01-04T22:08:00+01:00",
+  "nom": "carrousel argent-malin 2027-01-04",
+  "legende": "Le piège des abonnements\nCombien tu paies d'abonnements par mois ? Ton chiffre est sûrement faux 💳\n\n💬 C'est quoi, l'abonnement le plus inutile que tu paies encore ?\n📚 Sources : C+R Research, « Subscription Service Statistics and Costs », 2022.\n🤖 Images créées avec l'IA.\n\n#argent #budget #abonnement #economie\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
