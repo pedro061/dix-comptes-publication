@@ -7434,5 +7434,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-cosmos-explique-20270112-2237",
+  "compte": "cosmos-explique",
+  "type": "carrousel",
+  "heure": "2027-01-12T22:37:00+01:00",
+  "nom": "carrousel cosmos-explique 2027-01-12",
+  "legende": "Le dernier Soviétique\nIl est parti dans l'espace. Quand il est revenu, son pays n'existait plus 🛰️\n\n💬 Tu aurais tenu combien de temps ?\n📚 Sources : Wikipedia « Sergei Krikalyov ».\n🤖 Images créées avec l'IA.\n\n#espace #cosmonaute #mir #histoirevraie\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
