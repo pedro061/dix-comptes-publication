@@ -5799,5 +5799,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-psycho-facts-20270102-2223",
+  "compte": "psycho-facts",
+  "type": "carrousel",
+  "heure": "2027-01-02T22:23:00+01:00",
+  "nom": "carrousel psycho-facts 2027-01-02",
+  "legende": "Le vrai temps d'une habitude\nOn t'a dit qu'une habitude se prend en 21 jours ? C'est faux 📆\n\n💬 C'est quoi, le geste que tu veux rendre automatique ?\n📚 Sources : Lally et al., European Journal of Social Psychology, 2009 ; Wikipedia « Habit ».\n🤖 Images créées avec l'IA.\n\n#psychologie #habitudes #resolutions #cerveau\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
