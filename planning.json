@@ -5996,6 +5996,26 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-dossiers-inexpliques-20270103-2206",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-01-03T22:06:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-01-03",
+  "legende": "5 mystères résolus\n5 mystères qu'on a enfin résolus. Le dernier était sous un parking ✅\n\n📚 Sources : Wikipedia « Sailing stones », « Bloop », « Anna Anderson », « Loch Ness Monster », « Exhumation of Richard III ».\n🤖 Images créées avec l'IA.\n\n#mystere #enigme #histoirevraie #lochness\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-ia-decodee-20270103-2239",
   "compte": "ia-decodee",
   "type": "carrousel",
