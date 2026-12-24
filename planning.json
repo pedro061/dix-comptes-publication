@@ -5974,5 +5974,25 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-cosmos-explique-20270103-2242",
+  "compte": "cosmos-explique",
+  "type": "carrousel",
+  "heure": "2027-01-03T22:42:00+01:00",
+  "nom": "carrousel cosmos-explique 2027-01-03",
+  "legende": "5 lunes folles\n5 lunes complètement folles. La dernière, tu l'as déjà vue au cinéma 🌙\n\n📚 Sources : Wikipedia « Io », « Enceladus », « Triton », « Phobos », « Mimas ».\n🤖 Images créées avec l'IA.\n\n#espace #lune #astronomie #starwars\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
