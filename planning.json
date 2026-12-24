@@ -6190,5 +6190,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-ton-corps-explique-20270104-2234",
+  "compte": "ton-corps-explique",
+  "type": "carrousel",
+  "heure": "2027-01-04T22:34:00+01:00",
+  "nom": "carrousel ton-corps-explique 2027-01-04",
+  "legende": "Le bâillement contagieux\nJe parie que tu vas bâiller avant la fin de cette vidéo 🥱\n\n💬 Sois honnête : tu as tenu ?\n📚 Sources : Wikipedia « Yawn » ; Joly-Mascheroni et al., Biology Letters, 2008.\n🤖 Images créées avec l'IA.\n\n#corps #science #chien #saviezvous\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
