@@ -6135,6 +6135,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-mental-de-fer-20270104-2232",
+  "compte": "mental-de-fer",
+  "type": "carrousel",
+  "heure": "2027-01-04T22:32:00+01:00",
+  "nom": "carrousel mental-de-fer 2027-01-04",
+  "legende": "Marc Aurèle tient bon\nIl voulait lire des livres. On lui a donné un empire, une guerre et une épidémie 🏛️\n\n💬 C'est quoi, la chose que tu vas faire aujourd'hui, même sans envie ?\n📚 Sources : Wikipedia « Antonine Plague », « Marcus Aurelius » ; Marc Aurèle, Pensées, II, 5.\n🤖 Images créées avec l'IA.\n\n#stoicisme #marcaurele #lundi #motivation\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270104-2233",
   "compte": "cosmos-explique",
   "type": "carrousel",
