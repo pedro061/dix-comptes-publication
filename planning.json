@@ -4389,8 +4389,20 @@
    "07.jpg"
   ],
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "carrousel_instagram": {
+    "id": "18680114134044929"
+   },
+   "carrousel_facebook": {
+    "id": "1501184726410414_122111594085575474",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "premier_essai": "2026-12-24T21:36:44+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-24T21:36:44+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "carrousel-empires-20261224-2238",
