@@ -7491,5 +7491,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-dossiers-inexpliques-20270112-2241",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-01-12T22:41:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-01-12",
+  "legende": "Le bourdonnement de Taos\nDans cette ville, certains habitants entendent un bruit. Les autres n'entendent rien 🔊\n\n💬 Tu entends quelque chose ?\n📚 Sources : Wikipedia « The Hum ».\n🤖 Images créées avec l'IA.\n\n#mystere #taoshum #enigme #son\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
