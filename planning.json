@@ -6600,6 +6600,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-dossiers-inexpliques-20270107-2206",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-01-07T22:06:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-01-07",
+  "legende": "Le masque de fer\nL'homme au masque de fer a vraiment existé. Mais son masque n'était pas en fer 🎭\n\n💬 C'est quoi, ta théorie ?\n📚 Sources : Wikipedia « Man in the Iron Mask ».\n🤖 Images créées avec l'IA.\n\n#mystere #masquedefer #louisxiv #histoire\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270107-2217",
   "compte": "cosmos-explique",
   "type": "carrousel",
