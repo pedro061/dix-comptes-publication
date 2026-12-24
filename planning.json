@@ -6891,6 +6891,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-dossiers-inexpliques-20270109-2216",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-01-09T22:16:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-01-09",
+  "legende": "La mort d'Edgar Poe\nOn a retrouvé Edgar Poe en plein délire. Dans des vêtements qui n'étaient pas les siens 🐦‍⬛\n\n💬 Tu choisis quelle théorie ?\n📚 Sources : Wikipedia « Death of Edgar Allan Poe ».\n🤖 Images créées avec l'IA.\n\n#mystere #edgarpoe #enigme #histoirevraie\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270109-2221",
   "compte": "cosmos-explique",
   "type": "carrousel",
