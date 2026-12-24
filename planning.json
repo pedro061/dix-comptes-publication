@@ -4421,10 +4421,11 @@
    "07.jpg"
   ],
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "PUBLIÉ",
   "resultat": {
    "carrousel_instagram": {
-    "ERREUR": "ERREUR API: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Nous restreignons certaines activités afin de protéger notre communauté. Si vous pensez que nous avons fait erreur, faites-le-nous savoir.\",\"error_user_title\":\"l’action est bloquée\",\"fbtrace_id\":\"AsGjr9nBnfC6I8ETT3yHUVQ\"}}"
+    "id": "17916567084575563",
+    "deja_en_ligne": true
    },
    "carrousel_facebook": {
     "id": "1585196688000481_122099862879596142",
@@ -4432,11 +4433,8 @@
    }
   },
   "premier_essai": "2026-12-24T21:41:58+00:00",
-  "essais": 1,
-  "publie_le": "2026-12-24T21:41:58+00:00",
-  "seulement": [
-   "carrousel_instagram"
-  ],
+  "essais": 2,
+  "publie_le": "2026-12-24T22:52:08+00:00",
   "pas_avant": "2026-12-24T22:01:58+00:00",
   "reprises": [
    {
@@ -4445,7 +4443,8 @@
      "carrousel_instagram"
     ]
    }
-  ]
+  ],
+  "videos_supprimees": true
  },
  {
   "tag": "carrousel-argent-malin-20261223-2208",
