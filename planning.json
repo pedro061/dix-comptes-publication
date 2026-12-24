@@ -5818,5 +5818,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-cosmos-explique-20270102-2227",
+  "compte": "cosmos-explique",
+  "type": "carrousel",
+  "heure": "2027-01-02T22:27:00+01:00",
+  "nom": "carrousel cosmos-explique 2027-01-02",
+  "legende": "Au plus près du Soleil\nCette nuit, la Terre est au plus près du Soleil. Et pourtant, tu as froid ☀️\n\n💬 Tu seras encore debout à 3 h 33 ?\n📚 Sources : timeanddate.com (périhélie 2027) ; EarthSky ; Wikipedia « Apsis ».\n🤖 Images créées avec l'IA.\n\n#espace #soleil #terre #astronomie\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
