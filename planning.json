@@ -7218,6 +7218,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-mental-de-fer-20270111-2207",
+  "compte": "mental-de-fer",
+  "type": "carrousel",
+  "heure": "2027-01-11T22:07:00+01:00",
+  "nom": "carrousel mental-de-fer 2027-01-11",
+  "legende": "Un pion d'avance\nOn vient le chercher pour l'exécuter. Il compte ses pions ♟️\n\n💬 Tu fais quoi ce soir, juste pour toi ?\n📚 Sources : Sénèque, « De la tranquillité de l'âme », 14.\n🤖 Images créées avec l'IA.\n\n#stoicisme #seneque #calme #lundi\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-empires-20270111-2208",
   "compte": "empires",
   "type": "carrousel",
