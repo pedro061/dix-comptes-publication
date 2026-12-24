@@ -5801,6 +5801,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-mental-de-fer-20270102-2222",
+  "compte": "mental-de-fer",
+  "type": "carrousel",
+  "heure": "2027-01-02T22:22:00+01:00",
+  "nom": "carrousel mental-de-fer 2027-01-02",
+  "legende": "Le bègue devenu orateur\nIl s'est rasé la moitié du crâne. Pour être sûr de ne pas sortir de chez lui 🗣️\n\n💬 C'est quoi l'excuse que tu vas raser cette année ?\n📚 Sources : Plutarque, Vie de Démosthène ; Wikipedia « Demosthenes ».\n🤖 Images créées avec l'IA.\n\n#motivation #discipline #mental #demosthene\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-psycho-facts-20270102-2223",
   "compte": "psycho-facts",
   "type": "carrousel",
