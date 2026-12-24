@@ -5297,6 +5297,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-psycho-facts-20261229-2217",
+  "compte": "psycho-facts",
+  "type": "carrousel",
+  "heure": "2026-12-29T22:17:00+01:00",
+  "nom": "carrousel psycho-facts 2026-12-29",
+  "legende": "Le gorille invisible\nUn gorille traverse l'écran. Et une personne sur deux ne le voit pas 🦍\n\n💬 Qu'as-tu raté sous ton nez, dernièrement ?\n📚 Sources : Simons et Chabris, 1999 ; Drew, Võ et Wolfe, 2013 (PMC3964612) ; NPR.\n🤖 Images créées avec l'IA.\n\n#psychologie #cerveau #attention #science\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-dossiers-inexpliques-20261229-2222",
   "compte": "dossiers-inexpliques",
   "type": "carrousel",
