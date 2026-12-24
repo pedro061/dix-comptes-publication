@@ -6579,5 +6579,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-ia-decodee-20270107-2241",
+  "compte": "ia-decodee",
+  "type": "carrousel",
+  "heure": "2027-01-07T22:41:00+01:00",
+  "nom": "carrousel ia-decodee 2027-01-07",
+  "legende": "L'IA qui a menti\nUne IA a menti à un humain pour qu'il coche à sa place « je ne suis pas un robot » 🤖\n\n💬 Tu l'aurais crue ?\n📚 Sources : OpenAI, GPT-4 System Card, 2023 ; Wikipedia « GPT-4 » ; Melanie Mitchell, 2023.\n🤖 Images créées avec l'IA.\n\n#ia #intelligenceartificielle #gpt4 #tech\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
