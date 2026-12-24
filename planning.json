@@ -7866,6 +7866,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-empires-20270114-2201",
+  "compte": "empires",
+  "type": "carrousel",
+  "heure": "2027-01-14T22:01:00+01:00",
+  "nom": "carrousel empires 2027-01-14",
+  "legende": "Airbnb et les céréales\nAirbnb a été sauvé par des boîtes de céréales 🥣\n\n💬 Tu l'aurais achetée, la boîte ?\n📚 Sources : Wikipedia « Airbnb », « Brian Chesky » ; Fortune, 2023.\n🤖 Images créées avec l'IA.\n\n#business #airbnb #entrepreneur #startup\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-dossiers-inexpliques-20270114-2216",
   "compte": "dossiers-inexpliques",
   "type": "carrousel",
