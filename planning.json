@@ -4521,8 +4521,30 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18137417458792001"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122107619481586800",
+    "video_id": "2418890845612466"
+   },
+   "story_instagram": {
+    "id": "18658575790019526"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1593736249227389"
+   }
+  },
+  "premier_essai": "2026-12-25T16:52:51+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-25T16:52:51+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "psycho-facts-20261225-1808",
