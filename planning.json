@@ -8020,6 +8020,18 @@
   "resultat": {}
  },
  {
+  "tag": "ia-decodee-20270115-1912",
+  "compte": "ia-decodee",
+  "heure": "2027-01-15T19:12:00+01:00",
+  "nom": "ia-decodee 2027-01-15",
+  "legende": "Un avocat cite six procès devant le juge. Problème : ils n'ont jamais existé ⚖️\nDans l'affaire Mata contre Avianca (New York, 2023), l'avocat d'un passager blessé au genou s'appuie sur des décisions de justice fournies par ChatGPT. Elles étaient inventées, citations comprises. Interrogée, l'IA avait assuré qu'elles existaient. En juin 2023, le juge Kevin Castel inflige 5 000 dollars d'amende aux avocats. On appelle cela une « hallucination » : le modèle produit un texte plausible, pas forcément vrai. Réflexe : demander la source, puis l'ouvrir soi-même.\n\n💬 Tu vérifies ce que l'IA te dit ?\n📌 Enregistre-la avant ton prochain devoir ou dossier.\n➕ Suis @iadecodee_fr pour voir ce que l'IA sait vraiment faire.\n\n📚 Sources : Wikipedia « Mata v. Avianca, Inc. » ; décision du 22 juin 2023.\n🤖 Images créées avec l'IA.\n\n#ia #chatgpt #intelligenceartificielle #justice #technologie\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270115-2209",
   "compte": "cosmos-explique",
   "type": "carrousel",
