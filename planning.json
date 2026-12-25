@@ -8829,5 +8829,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-ton-corps-explique-20270119-2241",
+  "compte": "ton-corps-explique",
+  "type": "carrousel",
+  "heure": "2027-01-19T22:41:00+01:00",
+  "nom": "carrousel ton-corps-explique 2027-01-19",
+  "legende": "Se chatouiller seul ?\nEssaie de te chatouiller. Là, maintenant. Rien 🪶\n\n💬 Tu as essayé ?\n📚 Sources : Wikipedia « Tickling » ; Blakemore, Frith, Wolpert, 1999.\n🤖 Images créées avec l'IA.\n\n#corpshumain #cerveau #science #chatouille\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
