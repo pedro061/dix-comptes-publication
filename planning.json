@@ -8757,6 +8757,18 @@
   "resultat": {}
  },
  {
+  "tag": "ia-decodee-20270119-1848",
+  "compte": "ia-decodee",
+  "heure": "2027-01-19T18:48:00+01:00",
+  "nom": "ia-decodee 2027-01-19",
+  "legende": "Cette IA reconnaissait les loups. Et elle n'avait jamais regardé un seul loup 🐺\nEn 2016, Marco Tulio Ribeiro et ses collègues (université de Washington) entraînent volontairement un mauvais classeur : toutes les photos de loups ont de la neige, pas celles de huskys. L'outil LIME montre que la machine se fie à la neige. Avant de voir l'explication, plus d'un tiers des étudiants interrogés lui faisaient confiance ; après, presque plus personne. La leçon : demander à une IA pourquoi elle répond, pas seulement ce qu'elle répond.\n\n💬 Tu lui demanderais pourquoi ?\n📌 Enregistre-la et teste ton IA préférée.\n➕ Suis @iadecodee_fr pour voir ce que l'IA sait vraiment faire.\n\n📚 Sources : Ribeiro, Singh, Guestrin, « Why Should I Trust You? », KDD 2016.\n🤖 Images créées avec l'IA.\n\n#ia #intelligenceartificielle #loup #science #technologie\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270119-2209",
   "compte": "cosmos-explique",
   "type": "carrousel",
