@@ -8890,6 +8890,18 @@
   "resultat": {}
  },
  {
+  "tag": "cosmos-explique-20270120-1737",
+  "compte": "cosmos-explique",
+  "heure": "2027-01-20T17:37:00+01:00",
+  "nom": "cosmos-explique 2027-01-20",
+  "legende": "Ils sont sur la Lune. Le bouton pour rentrer est cassé. Il leur reste un feutre 🖊️\nDans la cabine du module lunaire d'Apollo 11, le disjoncteur qui arme le moteur de remontée est cassé, sans doute par le sac à dos d'Aldrin. Le bout en plastique d'un feutre, qui ne conduit pas l'électricité, suffit pour l'enfoncer. Houston travaillait aussi sur une autre façon d'alimenter le moteur : le feutre était la solution la plus simple, pas forcément la seule. Aldrin a gardé le stylo et le morceau cassé.\n\n💬 Tu y aurais pensé, toi ?\n📌 Enregistre-la et garde toujours un stylo sur toi.\n➕ Suis @cosmosexplique_fr pour l'espace expliqué simplement.\n\n📚 Sources : Wikipedia « Apollo 11 » ; Buzz Aldrin, « Magnificent Desolation ».\n🤖 Images créées avec l'IA.\n\n#espace #apollo11 #lune #nasa #histoirevraie\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270120-2218",
   "compte": "cosmos-explique",
   "type": "carrousel",
