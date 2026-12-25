@@ -8397,5 +8397,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-cosmos-explique-20270118-2243",
+  "compte": "cosmos-explique",
+  "type": "carrousel",
+  "heure": "2027-01-18T22:43:00+01:00",
+  "nom": "carrousel cosmos-explique 2027-01-18",
+  "legende": "La Lune s'en va\nLa Lune est en train de nous quitter. Doucement 🌙\n\n💬 Tu l'as regardée, ces derniers soirs ?\n📚 Sources : Wikipedia « Lunar Laser Ranging experiments » ; Nasa.\n🤖 Images créées avec l'IA.\n\n#espace #lune #eclipse #astronomie\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
