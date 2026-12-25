@@ -8187,6 +8187,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-dossiers-inexpliques-20270116-2201",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-01-16T22:01:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-01-16",
+  "legende": "L'inconnu de Nuremberg\nUn jour, un inconnu apparaît dans une ville. Il sait à peine parler ✉️\n\n💬 Tu l'aurais cru ?\n📚 Sources : Wikipedia « Kaspar Hauser ».\n🤖 Images créées avec l'IA.\n\n#mystere #kasparhauser #enigme #histoirevraie\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-argent-malin-20270116-2226",
   "compte": "argent-malin",
   "type": "carrousel",
