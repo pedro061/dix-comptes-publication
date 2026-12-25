@@ -8295,6 +8295,26 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-mental-de-fer-20270117-2229",
+  "compte": "mental-de-fer",
+  "type": "carrousel",
+  "heure": "2027-01-17T22:29:00+01:00",
+  "nom": "carrousel mental-de-fer 2027-01-17",
+  "legende": "5 phrases d'Épictète\n5 phrases d'un ancien esclave. La troisième peut changer ta semaine 📌\n\n📚 Sources : Épictète, « Manuel », 8, 13, 17, 46 ; « Entretiens », III, 23.\n🤖 Images créées avec l'IA.\n\n#stoicisme #epictete #citation #motivation\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270117-2244",
   "compte": "cosmos-explique",
   "type": "carrousel",
