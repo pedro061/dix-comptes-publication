@@ -8635,6 +8635,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-vie-de-milliardaire-20270118-2241",
+  "compte": "vie-de-milliardaire",
+  "type": "carrousel",
+  "heure": "2027-01-18T22:41:00+01:00",
+  "nom": "carrousel vie-de-milliardaire 2027-01-18",
+  "legende": "Tesla, le génie ruiné\nIl a éclairé le monde. Et il est mort seul, dans une chambre d'hôtel 🕊️\n\n💬 Tu l'aurais déchiré, ce contrat ?\n📚 Sources : Wikipedia « Nikola Tesla ».\n🤖 Images créées avec l'IA.\n\n#histoire #tesla #inventeur #argent\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270118-2243",
   "compte": "cosmos-explique",
   "type": "carrousel",
