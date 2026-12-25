@@ -8597,6 +8597,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-mental-de-fer-20270118-2232",
+  "compte": "mental-de-fer",
+  "type": "carrousel",
+  "heure": "2027-01-18T22:32:00+01:00",
+  "nom": "carrousel mental-de-fer 2027-01-18",
+  "legende": "Le casque d'eau\nToute son armée meurt de soif. On lui apporte de l'eau. Il la jette 🏜️\n\n💬 Tu connais quelqu'un comme ça ?\n📚 Sources : Arrien, « Anabase d'Alexandre », VI, 26.\n🤖 Images créées avec l'IA.\n\n#mentalite #alexandrelegrand #leadership #courage\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-dossiers-inexpliques-20270118-2238",
   "compte": "dossiers-inexpliques",
   "type": "carrousel",
