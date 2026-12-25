@@ -8254,5 +8254,17 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "cosmos-explique-20270118-1738",
+  "compte": "cosmos-explique",
+  "heure": "2027-01-18T17:38:00+01:00",
+  "nom": "cosmos-explique 2027-01-18",
+  "legende": "La Lune est en train de nous quitter. Doucement 🌙\nGrâce aux réflecteurs posés par les missions Apollo, des tirs laser mesurent la distance de la Lune au millimètre près : elle s'éloigne d'environ 3,8 cm par an. Les marées lui transmettent de l'énergie et ralentissent la rotation de la Terre. Il y a environ un milliard d'années, un jour durait à peu près 19 heures. Dans environ 600 millions d'années, la Lune paraîtra trop petite pour cacher tout le Soleil : plus d'éclipse totale.\n\n💬 Tu l'as regardée, ces derniers soirs ?\n📌 Enregistre-la et lève les yeux ce soir.\n➕ Suis @cosmosexplique_fr pour l'espace expliqué simplement.\n\n📚 Sources : Wikipedia « Lunar Laser Ranging experiments » ; Nasa.\n🤖 Images créées avec l'IA.\n\n#espace #lune #eclipse #astronomie #saviezvous\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
