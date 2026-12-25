@@ -8295,6 +8295,26 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-empires-20270117-2228",
+  "compte": "empires",
+  "type": "carrousel",
+  "heure": "2027-01-17T22:28:00+01:00",
+  "nom": "carrousel empires 2027-01-17",
+  "legende": "Le secret de 5 marques\n5 marques que tu prononces tous les jours, sans savoir ce qu'elles veulent dire 🏷️\n\n📚 Sources : Wikipedia « Lego », « Haribo », « Volvo », « Häagen-Dazs », « Google ».\n🤖 Images créées avec l'IA.\n\n#business #marque #lego #google\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-mental-de-fer-20270117-2229",
   "compte": "mental-de-fer",
   "type": "carrousel",
