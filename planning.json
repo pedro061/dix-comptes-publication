@@ -4694,26 +4694,12 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "PUBLIÉ",
   "resultat": {
-   "reel_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
-    "post_id": "122095387209596142",
-    "video_id": "1158862063662490"
-   },
-   "story_instagram": {
-    "id": "18111272228202288"
-   },
-   "story_facebook": {
-    "success": true,
-    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
-    "post_id": "2762753624142340"
+   "reel_instagram": {
+    "id": "18107907338530564"
    }
   },
-  "seulement": [
-   "reel_instagram"
-  ],
   "heure_origine": "2026-12-19T21:55:00+01:00",
   "resultat_avant": {
    "reel_facebook": {
@@ -4730,7 +4716,11 @@
     "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
     "post_id": "2762753624142340"
    }
-  }
+  },
+  "premier_essai": "2026-12-25T19:51:41+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-25T19:51:41+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "carrousel-cosmos-explique-20261225-2213",
