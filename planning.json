@@ -8888,5 +8888,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-argent-malin-20270120-2229",
+  "compte": "argent-malin",
+  "type": "carrousel",
+  "heure": "2027-01-20T22:29:00+01:00",
+  "nom": "carrousel argent-malin 2027-01-20",
+  "legende": "Un degré de moins\nUn seul degré. Tu ne le sentiras presque pas. Ta facture, si 🌡️\n\n💬 Chez toi, c'est combien là ?\n📚 Sources : Ademe, « Comment bien se chauffer ».\n🤖 Images créées avec l'IA.\n\n#argent #chauffage #facture #economies\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
