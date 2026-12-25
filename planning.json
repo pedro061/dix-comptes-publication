@@ -8185,5 +8185,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-argent-malin-20270116-2226",
+  "compte": "argent-malin",
+  "type": "carrousel",
+  "heure": "2027-01-16T22:26:00+01:00",
+  "nom": "carrousel argent-malin 2027-01-16",
+  "legende": "Le paquet rétrécit\nTon paquet de chips a maigri. Pas son prix 🍫\n\n💬 Quel produit t'a le plus choqué ?\n📚 Sources : Wikipedia « Toblerone » ; ministère de l'Économie, arrêté du 16 avril 2024.\n🤖 Images créées avec l'IA.\n\n#argent #courses #shrinkflation #astuce\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
