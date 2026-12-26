@@ -10203,5 +10203,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-argent-malin-20270128-2227",
+  "compte": "argent-malin",
+  "type": "carrousel",
+  "heure": "2027-01-28T22:27:00+01:00",
+  "nom": "carrousel argent-malin 2027-01-28",
+  "legende": "Épargner plus demain\nIls ont presque quadruplé leur épargne. Sans se priver une seule fois 💸\n\n💬 Tu le règles sur combien ?\n📚 Sources : Thaler et Benartzi, « Save More Tomorrow », Journal of Political Economy, 2004.\n🤖 Images créées avec l'IA.\n\n#argent #epargne #astuce #economies\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
