@@ -10569,5 +10569,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-cosmos-explique-20270130-2227",
+  "compte": "cosmos-explique",
+  "type": "carrousel",
+  "heure": "2027-01-30T22:27:00+01:00",
+  "nom": "carrousel cosmos-explique 2027-01-30",
+  "legende": "L'étoile invitée\nUn matin, une deuxième lumière apparaît dans le ciel. En plein jour 🦀\n\n💬 Tu aurais eu peur, ce matin-là ?\n📚 Sources : Wikipedia « SN 1054 », « Crab Nebula ».\n🤖 Images créées avec l'IA.\n\n#espace #supernova #chine #histoire\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
