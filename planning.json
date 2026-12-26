@@ -9270,6 +9270,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-psycho-facts-20270122-2216",
+  "compte": "psycho-facts",
+  "type": "carrousel",
+  "heure": "2027-01-22T22:16:00+01:00",
+  "nom": "carrousel psycho-facts 2027-01-22",
+  "legende": "La prison de Stanford\nC'est l'expérience la plus célèbre de la psychologie. Et une partie était jouée 🎭\n\n💬 On te l'avait racontée comment ?\n📚 Sources : Wikipedia « Stanford prison experiment » ; Le Texier, « Histoire d'un mensonge », 2018.\n🤖 Images créées avec l'IA.\n\n#psychologie #stanford #experience #verite\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270122-2231",
   "compte": "cosmos-explique",
   "type": "carrousel",
