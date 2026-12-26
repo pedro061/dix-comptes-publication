@@ -10846,5 +10846,25 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-ia-decodee-20270131-2238",
+  "compte": "ia-decodee",
+  "type": "carrousel",
+  "heure": "2027-01-31T22:38:00+01:00",
+  "nom": "carrousel ia-decodee 2027-01-31",
+  "legende": "5 mots de l'IA\n5 mots que tout le monde dit sur l'IA. Et presque personne ne les comprend 📖\n\n📚 Sources : Wikipedia « Large language model », « Hallucination (artificial intelligence) », « Deepfake ».\n🤖 Images créées avec l'IA.\n\n#ia #intelligenceartificielle #chatgpt #deepfake\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
