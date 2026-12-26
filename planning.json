@@ -11043,6 +11043,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-empires-20270216-2212",
+  "compte": "empires",
+  "type": "carrousel",
+  "heure": "2027-02-16T22:12:00+01:00",
+  "nom": "carrousel empires 2027-02-16",
+  "legende": "Le 40e essai\nTrente-neuf essais. Trente-neuf ratés. Le quarantième est dans ton garage 🚀\n\n💬 Tu te serais arrêté à combien ?\n📚 Sources : Wikipedia « WD-40 » ; WD-40 Company, « Our History ».\n🤖 Images créées avec l'IA.\n\n#business #wd40 #invention #perseverance\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270216-2228",
   "compte": "cosmos-explique",
   "type": "carrousel",
