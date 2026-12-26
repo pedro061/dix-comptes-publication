@@ -11012,6 +11012,18 @@
   "resultat": {}
  },
  {
+  "tag": "ia-decodee-20270216-1857",
+  "compte": "ia-decodee",
+  "heure": "2027-02-16T18:57:00+01:00",
+  "nom": "ia-decodee 2027-02-16",
+  "legende": "Cette molécule dormait dans un placard. Une IA l'a regardée. Et elle a vu ce qu'on avait raté 💊\nEn février 2020, une équipe du MIT (James Collins, Regina Barzilay, Jonathan Stokes) publie dans « Cell » la découverte de l'halicine : un réseau de neurones entraîné sur environ 2 500 molécules a repéré, parmi environ 6 000 composés, un ancien candidat contre le diabète capable de tuer plusieurs bactéries résistantes, en laboratoire et chez la souris. Il n'est pas autorisé chez l'humain. Rappel : les antibiotiques se prennent seulement sur ordonnance, jusqu'au bout.\n\n💬 Tu le prendrais ?\n📌 Enregistre-la pour ceux qui disent que l'IA ne sert qu'aux images.\n➕ Suis @iadecodee_fr pour voir ce que l'IA sait vraiment faire.\n\n📚 Sources : Stokes et al., « Cell », 2020 ; Wikipedia « Halicin ».\n🤖 Images créées avec l'IA.\n\n#ia #sante #antibiotique #science #mit\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-ia-decodee-20270216-2209",
   "compte": "ia-decodee",
   "type": "carrousel",
