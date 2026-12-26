@@ -4963,8 +4963,30 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18493345546117905"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122107984605586800",
+    "video_id": "1935550387617244"
+   },
+   "story_instagram": {
+    "id": "18141879127562638"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2415433562563496"
+   }
+  },
+  "premier_essai": "2026-12-26T17:03:14+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-26T17:03:14+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "ia-decodee-20261226-1912",
