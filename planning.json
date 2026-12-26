@@ -5065,8 +5065,30 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18355201132250998"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122103711357594194",
+    "video_id": "3735063996653929"
+   },
+   "story_instagram": {
+    "id": "17982722745170889"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2492366251593450"
+   }
+  },
+  "premier_essai": "2026-12-26T19:22:45+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-26T19:22:45+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "carrousel-dossiers-inexpliques-20261226-2201",
