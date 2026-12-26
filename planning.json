@@ -10205,6 +10205,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-dossiers-inexpliques-20270128-2217",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-01-28T22:17:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-01-28",
+  "legende": "La fuite de Lord Lucan\nUn comte anglais disparaît en pleine nuit. Cinquante ans après, on le cherche encore 🎩\n\n💬 Tu crois qu'on l'a aidé ?\n📚 Sources : Wikipedia « Lord Lucan ».\n🤖 Images créées avec l'IA.\n\n#mystere #lordlucan #londres #disparition\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-argent-malin-20270128-2227",
   "compte": "argent-malin",
   "type": "carrousel",
