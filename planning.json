@@ -9778,6 +9778,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-dossiers-inexpliques-20270125-2239",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-01-25T22:39:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-01-25",
+  "legende": "La forêt de Bennington\nElle portait un manteau rouge. En pleine forêt grise. Et personne ne l'a retrouvée 🧥\n\n💬 Tu penses à quoi ?\n📚 Sources : Wikipedia « Disappearance of Paula Jean Welden ».\n🤖 Images créées avec l'IA.\n\n#mystere #disparition #vermont #enigme\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-histoire-folle-20270125-2242",
   "compte": "histoire-folle",
   "type": "carrousel",
