@@ -10050,6 +10050,18 @@
   "resultat": {}
  },
  {
+  "tag": "cosmos-explique-20270127-1726",
+  "compte": "cosmos-explique",
+  "heure": "2027-01-27T17:26:00+01:00",
+  "nom": "cosmos-explique 2027-01-27",
+  "legende": "Une galaxie entière fonce sur nous. 110 kilomètres par seconde 🌌\nLa galaxie d'Andromède, à 2,5 millions d'années-lumière, s'approche de la Voie lactée à environ 110 km/s. On pensait la collision presque certaine d'ici 4,5 milliards d'années. Une étude de 2025, avec 100 000 simulations, ne donne plus qu'environ 50 % de chances dans les 10 prochains milliards d'années. Même en cas de rencontre, les étoiles sont si espacées que presque aucune ne se heurterait. La Terre, elle, sera devenue trop chaude bien avant.\n\n💬 Elle nous touche, ou pas ?\n📌 Enregistre-la et cherche Andromède cet hiver.\n➕ Suis @cosmosexplique_fr pour l'espace expliqué simplement.\n\n📚 Sources : Wikipedia « Andromeda–Milky Way collision » ; Sawala et al., Nature Astronomy, 2025.\n🤖 Images créées avec l'IA.\n\n#espace #andromede #galaxie #univers #astronomie\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-ia-decodee-20270127-2201",
   "compte": "ia-decodee",
   "type": "carrousel",
