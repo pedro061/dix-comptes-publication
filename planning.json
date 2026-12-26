@@ -10804,6 +10804,18 @@
   "resultat": {}
  },
  {
+  "tag": "ia-decodee-20270131-1912",
+  "compte": "ia-decodee",
+  "heure": "2027-01-31T19:12:00+01:00",
+  "nom": "ia-decodee 2027-01-31",
+  "legende": "5 mots que tout le monde dit sur l'IA. Et presque personne ne les comprend 📖\n1. Prompt : la demande que tu écris ; plus elle est précise, meilleure est la réponse. 2. Token : le petit morceau de texte que lit le modèle. 3. Modèle de langage : un programme entraîné à prédire le morceau suivant. 4. Hallucination : une réponse fausse présentée comme vraie ; vérifie les faits importants. 5. Deepfake : une image, une voix ou une vidéo fabriquée. En cas de demande d'argent, rappelle la personne sur son numéro habituel.\n\n📌 Enregistre-la et envoie-la à tes parents.\n➕ Suis @iadecodee_fr pour voir ce que l'IA sait vraiment faire.\n\n📚 Sources : Wikipedia « Large language model », « Hallucination (artificial intelligence) », « Deepfake ».\n🤖 Images créées avec l'IA.\n\n#ia #intelligenceartificielle #chatgpt #deepfake #technologie\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-ton-corps-explique-20270131-2217",
   "compte": "ton-corps-explique",
   "type": "carrousel",
