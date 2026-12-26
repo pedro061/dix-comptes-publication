@@ -10766,5 +10766,25 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-cosmos-explique-20270131-2237",
+  "compte": "cosmos-explique",
+  "type": "carrousel",
+  "heure": "2027-01-31T22:37:00+01:00",
+  "nom": "carrousel cosmos-explique 2027-01-31",
+  "legende": "5 animaux dans l'espace\n5 animaux partis dans l'espace avant toi. La quatrième y a fait un truc incroyable 🐒\n\n📚 Sources : Wikipedia « Animals in space », « Félicette », « Ham (chimpanzee) ».\n🤖 Images créées avec l'IA.\n\n#espace #animaux #chat #nasa\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
