@@ -10360,6 +10360,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-empires-20270129-2202",
+  "compte": "empires",
+  "type": "carrousel",
+  "heure": "2027-01-29T22:02:00+01:00",
+  "nom": "carrousel empires 2027-01-29",
+  "legende": "Payé en sous-marins\nUn jour, Pepsi a reçu dix-sept sous-marins. Pour payer du soda 🥤\n\n💬 Tu accepterais d'être payé en quoi ?\n📚 Sources : Wikipedia « PepsiCo » ; New York Times, 1989.\n🤖 Images créées avec l'IA.\n\n#business #pepsi #urss #histoire\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-dossiers-inexpliques-20270129-2209",
   "compte": "dossiers-inexpliques",
   "type": "carrousel",
