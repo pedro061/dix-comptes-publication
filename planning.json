@@ -11060,5 +11060,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-dossiers-inexpliques-20270216-2231",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-02-16T22:31:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-02-16",
+  "legende": "La dernière promenade\nIl laisse ses cigarettes sur la table. Il sort faire un tour. On ne le reverra plus 🌿\n\n💬 Ta piste ?\n📚 Sources : Wikipedia « Jim Thompson (designer) ».\n🤖 Images créées avec l'IA.\n\n#mystere #disparition #malaisie #thailande\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
