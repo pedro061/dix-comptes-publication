@@ -11010,5 +11010,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-cosmos-explique-20270216-2228",
+  "compte": "cosmos-explique",
+  "type": "carrousel",
+  "heure": "2027-02-16T22:28:00+01:00",
+  "nom": "carrousel cosmos-explique 2027-02-16",
+  "legende": "Un point bleu pâle\nSur cette photo, il y a toi. Et tout le monde. Dans un seul point 📷\n\n💬 Tu lui aurais fait photographier quoi ?\n📚 Sources : Wikipedia « Pale Blue Dot ».\n🤖 Images créées avec l'IA.\n\n#espace #voyager #carlsagan #terre\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
