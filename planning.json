@@ -9425,6 +9425,18 @@
   "resultat": {}
  },
  {
+  "tag": "ia-decodee-20270123-1913",
+  "compte": "ia-decodee",
+  "heure": "2027-01-23T19:13:00+01:00",
+  "nom": "ia-decodee 2027-01-23",
+  "legende": "Une compagnie aérienne a dit au juge : c'est pas nous, c'est le robot ✈️\nEn novembre 2022, après le décès de sa grand-mère, Jake Moffatt interroge le chatbot d'Air Canada, qui lui assure qu'il pourra demander le tarif de deuil après l'achat. C'est faux. En février 2024, un tribunal de Colombie-Britannique rejette l'argument d'une « entité juridique distincte » et condamne la compagnie à payer environ 812 dollars canadiens au total. Le réflexe : vérifier sur la page officielle et garder une capture d'écran.\n\n💬 Tu fais des captures d'écran ?\n📌 Enregistre-la avant ta prochaine réservation.\n➕ Suis @iadecodee_fr pour voir ce que l'IA sait vraiment faire.\n\n📚 Sources : Wikipedia « Moffatt v. Air Canada » ; 2024 BCCRT 149.\n🤖 Images créées avec l'IA.\n\n#ia #chatbot #voyage #droit #technologie\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-empires-20270123-2208",
   "compte": "empires",
   "type": "carrousel",
