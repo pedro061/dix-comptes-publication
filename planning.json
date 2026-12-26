@@ -9268,5 +9268,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-cosmos-explique-20270122-2231",
+  "compte": "cosmos-explique",
+  "type": "carrousel",
+  "heure": "2027-01-22T22:31:00+01:00",
+  "nom": "carrousel cosmos-explique 2027-01-22",
+  "legende": "Lettre aux étoiles\nOn a envoyé une lettre aux extraterrestres. La réponse arrivera au mieux dans 50 000 ans 📡\n\n💬 Tu aurais écrit quoi, toi ?\n📚 Sources : Wikipedia « Arecibo message », « Arecibo Telescope ».\n🤖 Images créées avec l'IA.\n\n#espace #extraterrestre #arecibo #astronomie\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
