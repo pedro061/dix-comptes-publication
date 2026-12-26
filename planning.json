@@ -10069,6 +10069,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-dossiers-inexpliques-20270127-2203",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-01-27T22:03:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-01-27",
+  "legende": "Le radar du lac Supérieur\nSur l'écran, il y a deux points. Ils se rapprochent. Puis il n'y en a plus qu'un ✈️\n\n💬 Il a croisé quoi, là-haut ?\n📚 Sources : Wikipedia « Felix Moncla ».\n🤖 Images créées avec l'IA.\n\n#mystere #aviation #radar #enigme\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270127-2233",
   "compte": "cosmos-explique",
   "type": "carrousel",
