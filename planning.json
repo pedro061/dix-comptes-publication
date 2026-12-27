@@ -5466,8 +5466,20 @@
    "07.jpg"
   ],
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "carrousel_instagram": {
+    "id": "18118944488177755"
+   },
+   "carrousel_facebook": {
+    "id": "1550396354814058_122108414673586800",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "premier_essai": "2026-12-27T21:11:55+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-27T21:11:55+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "carrousel-empires-20261227-2209",
@@ -5486,8 +5498,20 @@
    "07.jpg"
   ],
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "carrousel_instagram": {
+    "id": "17916635652667664"
+   },
+   "carrousel_facebook": {
+    "id": "1585196688000481_122102799747596142",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "premier_essai": "2026-12-27T21:13:00+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-27T21:13:00+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "carrousel-argent-malin-20261227-2214",
