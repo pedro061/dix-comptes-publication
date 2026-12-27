@@ -5288,8 +5288,30 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "17907682641373709"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122110419423581381",
+    "video_id": "1955086125652552"
+   },
+   "story_instagram": {
+    "id": "18154284274605641"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1846008889847409"
+   }
+  },
+  "premier_essai": "2026-12-27T16:29:06+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-27T16:29:06+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "argent-malin-20261227-1723",
@@ -5300,8 +5322,30 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18115588547266814"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122107265067587595",
+    "video_id": "1644365497008966"
+   },
+   "story_instagram": {
+    "id": "18359654986267470"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1188686470292385"
+   }
+  },
+  "premier_essai": "2026-12-27T16:31:00+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-27T16:31:00+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "mental-de-fer-20261227-1759",
