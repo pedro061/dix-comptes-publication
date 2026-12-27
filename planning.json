@@ -11969,6 +11969,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-dossiers-inexpliques-20270206-2221",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-02-06T22:21:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-02-06",
+  "legende": "Le Monstre aux 21 visages\nIl a fait trembler tout le Japon. Il se moquait de la police. Et il s'est arrêté, tout seul 🍬\n\n💬 Tu crois qu'il regarde ?\n📚 Sources : Wikipedia « Glico Morinaga case ».\n🤖 Images créées avec l'IA.\n\n#mystere #japon #enquete #enigme\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "cosmos-explique-20270216-1724",
   "compte": "cosmos-explique",
   "heure": "2027-02-16T17:24:00+01:00",
