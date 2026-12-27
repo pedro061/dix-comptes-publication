@@ -11644,6 +11644,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-mental-de-fer-20270205-2206",
+  "compte": "mental-de-fer",
+  "type": "carrousel",
+  "heure": "2027-02-05T22:06:00+01:00",
+  "nom": "carrousel mental-de-fer 2027-02-05",
+  "legende": "Qui est heureux ?\nL'homme le plus riche du monde pose une question. Il est sûr de la réponse. Il se trompe 👑\n\n💬 Qui est heureux autour de toi ?\n📚 Sources : Hérodote, « Histoires », I, 30-33 et 86.\n🤖 Images créées avec l'IA.\n\n#mentalite #bonheur #solon #argent\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-argent-malin-20270205-2222",
   "compte": "argent-malin",
   "type": "carrousel",
