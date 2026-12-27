@@ -12782,5 +12782,25 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-mental-de-fer-20270221-2232",
+  "compte": "mental-de-fer",
+  "type": "carrousel",
+  "heure": "2027-02-21T22:32:00+01:00",
+  "nom": "carrousel mental-de-fer 2027-02-21",
+  "legende": "5 devises latines\n5 phrases latines que des gens se répètent depuis des siècles. Choisis la tienne 🏛️\n\n📚 Sources : Suétone, « Auguste », 25 ; Horace, « Odes », I, 11 ; Nietzsche, « Le Gai Savoir », § 276.\n🤖 Images créées avec l'IA.\n\n#mentalite #latin #stoicisme #citation\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
