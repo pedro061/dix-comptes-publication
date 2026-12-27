@@ -11942,6 +11942,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-dossiers-inexpliques-20270219-2209",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-02-19T22:09:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-02-19",
+  "legende": "La dernière nuit de Diesel\nL'homme qui a inventé le moteur diesel monte sur un bateau. Il n'en descendra jamais 🚢\n\n💬 Ta piste ?\n📚 Sources : Wikipedia « Rudolf Diesel ».\n🤖 Images créées avec l'IA.\n\n#mystere #disparition #diesel #histoire\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270219-2223",
   "compte": "cosmos-explique",
   "type": "carrousel",
