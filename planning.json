@@ -11644,6 +11644,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-cosmos-explique-20270205-2233",
+  "compte": "cosmos-explique",
+  "type": "carrousel",
+  "heure": "2027-02-05T22:33:00+01:00",
+  "nom": "carrousel cosmos-explique 2027-02-05",
+  "legende": "L'homme à la comète\nIl est né avec une comète. Il a dit qu'il partirait avec elle. Et il l'a fait ☄️\n\n💬 Tu auras quel âge en 2061 ?\n📚 Sources : Wikipedia « Mark Twain », « Halley's Comet ».\n🤖 Images créées avec l'IA.\n\n#espace #comete #halley #marktwain\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "cosmos-explique-20270216-1724",
   "compte": "cosmos-explique",
   "heure": "2027-02-16T17:24:00+01:00",
