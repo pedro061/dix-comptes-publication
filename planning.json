@@ -11167,6 +11167,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-cosmos-explique-20270202-2219",
+  "compte": "cosmos-explique",
+  "type": "carrousel",
+  "heure": "2027-02-02T22:19:00+01:00",
+  "nom": "carrousel cosmos-explique 2027-02-02",
+  "legende": "La planète qui se ride\nIl y a une planète qui rétrécit. Et elle a des rides, comme une vieille pomme 🍎\n\n💬 Ça la rend plus belle ?\n📚 Sources : Wikipedia « Mercury (planet) » ; NASA, Messenger, 2016.\n🤖 Images créées avec l'IA.\n\n#espace #mercure #planete #nasa\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "cosmos-explique-20270216-1724",
   "compte": "cosmos-explique",
   "heure": "2027-02-16T17:24:00+01:00",
