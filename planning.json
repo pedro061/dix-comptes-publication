@@ -11186,6 +11186,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-dossiers-inexpliques-20270202-2227",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-02-02T22:27:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-02-02",
+  "legende": "L'homme sans nom\nOn l'a retrouvé vivant. Mais il ne savait plus qui il était. Et personne ne le cherchait 🧩\n\n💬 Sans papiers, tu prouverais comment qui tu es ?\n📚 Sources : Wikipedia « Benjaman Kyle ».\n🤖 Images créées avec l'IA.\n\n#mystere #identite #adn #enigme\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "cosmos-explique-20270216-1724",
   "compte": "cosmos-explique",
   "heure": "2027-02-16T17:24:00+01:00",
