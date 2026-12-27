@@ -12290,6 +12290,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-vie-de-milliardaire-20270220-2231",
+  "compte": "vie-de-milliardaire",
+  "type": "carrousel",
+  "heure": "2027-02-20T22:31:00+01:00",
+  "nom": "carrousel vie-de-milliardaire 2027-02-20",
+  "legende": "L'héritière invisible\nElle possède un château, un manoir et quarante-deux pièces à New York. Elle vit dans une chambre d'hôpital 🪆\n\n💬 Libre, ou prisonnière ?\n📚 Sources : Wikipedia « Huguette Clark » ; B. Dedman et P. C. Newell Jr., « Empty Mansions », 2013.\n🤖 Images créées avec l'IA.\n\n#richesse #heritiere #mystere #newyork\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-mental-de-fer-20270220-2236",
   "compte": "mental-de-fer",
   "type": "carrousel",
