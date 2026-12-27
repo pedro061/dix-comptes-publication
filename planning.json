@@ -12264,6 +12264,18 @@
   "resultat": {}
  },
  {
+  "tag": "ia-decodee-20270220-1904",
+  "compte": "ia-decodee",
+  "heure": "2027-02-20T19:04:00+01:00",
+  "nom": "ia-decodee 2027-02-20",
+  "legende": "1958. Un journal annonce une machine qui va marcher, parler, et avoir conscience d'elle-même 🧠\nEn juillet 1958, la marine américaine présente le perceptron de Frank Rosenblatt ; le New York Times imagine une machine capable de marcher, parler, voir, écrire, se reproduire et être consciente. Elle apprend en réalité à distinguer des cartes marquées à gauche ou à droite. En 1969, Marvin Minsky et Seymour Papert montrent les limites de la version simple ; les financements chutent. Rosenblatt meurt en 1971. Les réseaux de neurones modernes descendent de cette idée ; John Hopfield et Geoffrey Hinton ont reçu le Nobel de physique 2024.\n\n💬 Quelle idée d'aujourd'hui ?\n📌 Enregistre-la pour ton idée ridicule.\n➕ Suis @iadecodee_fr pour voir ce que l'IA sait vraiment faire.\n\n📚 Sources : Wikipedia « Perceptron », « Frank Rosenblatt » ; NobelPrize.org, physique 2024.\n🤖 Images créées avec l'IA.\n\n#ia #histoire #perceptron #tech #science\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-dossiers-inexpliques-20270220-2202",
   "compte": "dossiers-inexpliques",
   "type": "carrousel",
