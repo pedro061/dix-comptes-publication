@@ -12271,6 +12271,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-ia-decodee-20270220-2219",
+  "compte": "ia-decodee",
+  "type": "carrousel",
+  "heure": "2027-02-20T22:19:00+01:00",
+  "nom": "carrousel ia-decodee 2027-02-20",
+  "legende": "La machine moquée\n1958. Un journal annonce une machine qui va marcher, parler, et avoir conscience d'elle-même 🧠\n\n💬 Quelle idée d'aujourd'hui ?\n📚 Sources : Wikipedia « Perceptron », « Frank Rosenblatt » ; NobelPrize.org, physique 2024.\n🤖 Images créées avec l'IA.\n\n#ia #histoire #perceptron #tech\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270220-2237",
   "compte": "cosmos-explique",
   "type": "carrousel",
