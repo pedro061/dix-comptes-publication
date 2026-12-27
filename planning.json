@@ -5356,8 +5356,30 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18142309204732725"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122108354793586800",
+    "video_id": "1540227001538951"
+   },
+   "story_instagram": {
+    "id": "18123355222800552"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1179264275023121"
+   }
+  },
+  "premier_essai": "2026-12-27T17:02:51+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-27T17:02:51+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "dossiers-inexpliques-20261227-1928",
