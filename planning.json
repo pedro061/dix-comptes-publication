@@ -11694,5 +11694,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-ton-corps-explique-20270218-2244",
+  "compte": "ton-corps-explique",
+  "type": "carrousel",
+  "heure": "2027-02-18T22:44:00+01:00",
+  "nom": "carrousel ton-corps-explique 2027-02-18",
+  "legende": "Pourquoi tu rougis\nTu ne peux pas le faire exprès. Et tu ne peux pas l'arrêter. Tu rougis 😳\n\n💬 La dernière fois, c'était quand ?\n📚 Sources : Wikipedia « Blushing » ; Dijk, de Jong et Peters, « Emotion », 2009.\n🤖 Images créées avec l'IA.\n\n#corpshumain #rougir #timidite #darwin\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
