@@ -5530,8 +5530,20 @@
    "07.jpg"
   ],
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "carrousel_instagram": {
+    "id": "18120285251604278"
+   },
+   "carrousel_facebook": {
+    "id": "1434091179796435_122107322157587595",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "premier_essai": "2026-12-27T21:17:13+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-27T21:17:13+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "carrousel-dossiers-inexpliques-20261227-2214",
@@ -5550,8 +5562,20 @@
    "07.jpg"
   ],
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "carrousel_instagram": {
+    "id": "18349091611262284"
+   },
+   "carrousel_facebook": {
+    "id": "1552786007913825_122107111005591450",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "premier_essai": "2026-12-27T21:18:10+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-27T21:18:10+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "carrousel-cosmos-explique-20261227-2218",
