@@ -11243,6 +11243,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-vie-de-milliardaire-20270202-2227",
+  "compte": "vie-de-milliardaire",
+  "type": "carrousel",
+  "heure": "2027-02-02T22:27:00+01:00",
+  "nom": "carrousel vie-de-milliardaire 2027-02-02",
+  "legende": "La nuit de J. P. Morgan\nIl invite les plus grands banquiers de New York chez lui. Et il ferme la porte à clé 🗝️\n\n💬 Génial, ou dangereux ?\n📚 Sources : Wikipedia « Panic of 1907 » ; Bruner et Carr, « The Panic of 1907 ».\n🤖 Images créées avec l'IA.\n\n#argent #banque #histoire #milliardaire\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "cosmos-explique-20270216-1724",
   "compte": "cosmos-explique",
   "heure": "2027-02-16T17:24:00+01:00",
