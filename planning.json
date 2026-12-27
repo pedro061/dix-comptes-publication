@@ -11322,6 +11322,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-vie-de-milliardaire-20270217-2203",
+  "compte": "vie-de-milliardaire",
+  "type": "carrousel",
+  "heure": "2027-02-17T22:03:00+01:00",
+  "nom": "carrousel vie-de-milliardaire 2027-02-17",
+  "legende": "La fortune mangée\nC'était la famille la plus riche d'Amérique. En moins d'un siècle, il ne reste presque rien 🏚️\n\n💬 Un héritage, ou un métier ?\n📚 Sources : livre d'Arthur T. Vanderbilt II sur sa famille (1989) ; Wikipedia « Vanderbilt family ».\n🤖 Images créées avec l'IA.\n\n#richesse #heritage #vanderbilt #famille\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-mental-de-fer-20270217-2208",
   "compte": "mental-de-fer",
   "type": "carrousel",
