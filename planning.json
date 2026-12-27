@@ -11167,6 +11167,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-histoire-folle-20270202-2206",
+  "compte": "histoire-folle",
+  "type": "carrousel",
+  "heure": "2027-02-02T22:06:00+01:00",
+  "nom": "carrousel histoire-folle 2027-02-02",
+  "legende": "La bataille des lapins\nIl a battu les plus grandes armées d'Europe. Et il a fui devant des lapins 🐇\n\n💬 Tu l'avais, celle-là, à l'école ?\n📚 Sources : Général Thiébault, « Mémoires ».\n🤖 Images créées avec l'IA.\n\n#histoire #napoleon #lapin #anecdote\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270202-2219",
   "compte": "cosmos-explique",
   "type": "carrousel",
