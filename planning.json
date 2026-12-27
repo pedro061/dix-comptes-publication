@@ -11978,5 +11978,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-psycho-facts-20270219-2227",
+  "compte": "psycho-facts",
+  "type": "carrousel",
+  "heure": "2027-02-19T22:27:00+01:00",
+  "nom": "carrousel psycho-facts 2027-02-19",
+  "legende": "L'expérience de la porte\nTu parles à quelqu'un. On le remplace. Et tu continues la conversation 🚪\n\n💬 Tu l'aurais vu ?\n📚 Sources : Simons et Levin, « Psychonomic Bulletin & Review », 1998 ; Wikipedia « Change blindness ».\n🤖 Images créées avec l'IA.\n\n#psychologie #cerveau #attention #experience\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
