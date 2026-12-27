@@ -12290,6 +12290,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-mental-de-fer-20270220-2236",
+  "compte": "mental-de-fer",
+  "type": "carrousel",
+  "heure": "2027-02-20T22:36:00+01:00",
+  "nom": "carrousel mental-de-fer 2027-02-20",
+  "legende": "L'homme qui rend les clés\nOn lui donne tous les pouvoirs. Pour six mois. Il les rend au bout de seize jours 🌾\n\n💬 Tu sais le poser ?\n📚 Sources : Tite-Live, « Histoire romaine », III, 26-29 ; Wikipedia « Cincinnatus ».\n🤖 Images créées avec l'IA.\n\n#mentalite #pouvoir #rome #humilite\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270220-2237",
   "compte": "cosmos-explique",
   "type": "carrousel",
