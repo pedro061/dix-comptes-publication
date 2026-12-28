@@ -12284,6 +12284,18 @@
   "resultat": {}
  },
  {
+  "tag": "ia-decodee-20270208-1906",
+  "compte": "ia-decodee",
+  "heure": "2027-02-08T19:06:00+01:00",
+  "nom": "ia-decodee 2027-02-08",
+  "legende": "L'ordinateur joue un coup qui n'a aucun sens. Et le champion du monde panique ♟️\nEn mai 1997, Deep Blue (IBM) bat Garry Kasparov 3,5 à 2,5. Dans la première partie, gagnée par Kasparov, la machine joue un 44e coup étrange. Murray Campbell, un de ses concepteurs, a expliqué au statisticien Nate Silver qu'il venait d'un bug : incapable de choisir, le programme avait pris un coup de secours. Selon ce récit, Kasparov y a vu une intelligence supérieure. Dans la deuxième partie, il abandonne dans une position qui pouvait sans doute être annulée. Kasparov avait gagné le premier match, en février 1996.\n\n💬 Tu as déjà cru une IA trop maligne ?\n📌 Enregistre-la pour un joueur d'échecs.\n➕ Suis @iadecodee_fr pour voir ce que l'IA sait vraiment faire.\n\n📚 Sources : Wikipedia « Deep Blue versus Garry Kasparov » ; Nate Silver, « The Signal and the Noise », 2012.\n🤖 Images créées avec l'IA.\n\n#ia #echecs #kasparov #deepblue #intelligenceartificielle\n",
+  "video": "reel.mp4",
+  "couverture": "miniature.jpg",
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270208-2202",
   "compte": "cosmos-explique",
   "type": "carrousel",
