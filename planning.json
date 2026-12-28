@@ -12112,6 +12112,26 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-psycho-facts-20270207-2202",
+  "compte": "psycho-facts",
+  "type": "carrousel",
+  "heure": "2027-02-07T22:02:00+01:00",
+  "nom": "carrousel psycho-facts 2027-02-07",
+  "legende": "5 lois du quotidien\n5 lois que personne n'a votées. Et tu leur obéis tous les jours 📏\n\n📚 Sources : Wikipedia « Parkinson's law », « Murphy's law », « Streisand effect », « Frequency illusion », « Goodhart's law ».\n🤖 Images créées avec l'IA.\n\n#psychologie #murphy #productivite #cerveau\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270207-2241",
   "compte": "cosmos-explique",
   "type": "carrousel",
