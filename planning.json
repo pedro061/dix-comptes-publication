@@ -13047,6 +13047,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-histoire-folle-20270222-2203",
+  "compte": "histoire-folle",
+  "type": "carrousel",
+  "heure": "2027-02-22T22:03:00+01:00",
+  "nom": "carrousel histoire-folle 2027-02-22",
+  "legende": "Le roi de verre\nNe le touchez pas. Le roi de France pense qu'il est en verre 🥂\n\n💬 On se croirait en quoi ?\n📚 Sources : Wikipedia « Charles VI of France », « Glass delusion ».\n🤖 Images créées avec l'IA.\n\n#histoirevraie #roidefrance #moyenage #insolite\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270222-2222",
   "compte": "cosmos-explique",
   "type": "carrousel",
