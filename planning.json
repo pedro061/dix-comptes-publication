@@ -12422,6 +12422,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-ton-corps-explique-20270209-2227",
+  "compte": "ton-corps-explique",
+  "type": "carrousel",
+  "heure": "2027-02-09T22:27:00+01:00",
+  "nom": "carrousel ton-corps-explique 2027-02-09",
+  "legende": "Pourquoi ça gargouille\nRéunion. Silence total. Et là, ton ventre parle. Pourquoi maintenant ? 🫧\n\n💬 Ta pire honte, c'était quand ?\n📚 Sources : Wikipedia « Stomach rumble », « Migrating motor complex ».\n🤖 Images créées avec l'IA.\n\n#corpshumain #ventre #digestion #science\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "cosmos-explique-20270216-1724",
   "compte": "cosmos-explique",
   "heure": "2027-02-16T17:24:00+01:00",
