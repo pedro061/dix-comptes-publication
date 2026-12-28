@@ -13348,5 +13348,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-cosmos-explique-20270223-2226",
+  "compte": "cosmos-explique",
+  "type": "carrousel",
+  "heure": "2027-02-23T22:26:00+01:00",
+  "nom": "carrousel cosmos-explique 2027-02-23",
+  "legende": "L'étoile de trop\nIl voit un point de trop sur sa photo. Alors il sort. Et il lève la tête 💥\n\n💬 Tu as regardé le ciel ce soir ?\n📚 Sources : Wikipedia « SN 1987A ».\n🤖 Images créées avec l'IA.\n\n#espace #supernova #etoile #astronomie\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
