@@ -13648,6 +13648,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-ton-corps-explique-20270224-2208",
+  "compte": "ton-corps-explique",
+  "type": "carrousel",
+  "heure": "2027-02-24T22:08:00+01:00",
+  "nom": "carrousel ton-corps-explique 2027-02-24",
+  "legende": "Ton point aveugle\nIl y a un trou dans ta vue. Là, maintenant. Et je vais te le montrer 👁️\n\n💬 Il a disparu ?\n📚 Sources : Wikipedia « Blind spot (vision) ».\n🤖 Images créées avec l'IA.\n\n#corpshumain #vision #oeil #cerveau\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-ia-decodee-20270224-2213",
   "compte": "ia-decodee",
   "type": "carrousel",
