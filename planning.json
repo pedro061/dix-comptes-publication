@@ -13369,6 +13369,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-psycho-facts-20270223-2212",
+  "compte": "psycho-facts",
+  "type": "carrousel",
+  "heure": "2027-02-23T22:12:00+01:00",
+  "nom": "carrousel psycho-facts 2027-02-23",
+  "legende": "Les avions troués\nLes avions reviennent pleins de trous. Où tu mets le blindage ? 🛩️\n\n💬 Tu l'as vu où ?\n📚 Sources : Wikipedia « Survivorship bias », « Abraham Wald ».\n🤖 Images créées avec l'IA.\n\n#psychologie #biais #logique #maths\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-mental-de-fer-20270223-2217",
   "compte": "mental-de-fer",
   "type": "carrousel",
