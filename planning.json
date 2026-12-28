@@ -12871,6 +12871,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-dossiers-inexpliques-20270211-2231",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-02-11T22:31:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-02-11",
+  "legende": "L'écrivain disparu\nIl écrit : demain, je pars pour une destination inconnue. Et on ne le revoit jamais ✉️\n\n💬 Tu crois quoi ?\n📚 Sources : Wikipedia « Ambrose Bierce ».\n🤖 Images créées avec l'IA.\n\n#mystere #disparition #mexique #ecrivain\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "cosmos-explique-20270216-1724",
   "compte": "cosmos-explique",
   "heure": "2027-02-16T17:24:00+01:00",
