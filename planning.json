@@ -13045,5 +13045,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-cosmos-explique-20270222-2222",
+  "compte": "cosmos-explique",
+  "type": "carrousel",
+  "heure": "2027-02-22T22:22:00+01:00",
+  "nom": "carrousel cosmos-explique 2027-02-22",
+  "legende": "La lune à deux visages\nCette lune a deux visages. Un côté blanc comme la neige. L'autre, noir comme du charbon ☯️\n\n💬 Tu la connaissais ?\n📚 Sources : Wikipedia « Iapetus (moon) ».\n🤖 Images créées avec l'IA.\n\n#espace #saturne #japet #lune\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
