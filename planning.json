@@ -12580,6 +12580,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-histoire-folle-20270210-2204",
+  "compte": "histoire-folle",
+  "type": "carrousel",
+  "heure": "2027-02-10T22:04:00+01:00",
+  "nom": "carrousel histoire-folle 2027-02-10",
+  "legende": "Mike, le poulet star\nCe poulet a vécu un an et demi sans tête. Et il est devenu riche 🐔\n\n💬 Tu aurais payé pour voir ça ?\n📚 Sources : Wikipedia « Mike the Headless Chicken ».\n🤖 Images créées avec l'IA.\n\n#histoirevraie #insolite #poulet #histoire\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-empires-20270210-2236",
   "compte": "empires",
   "type": "carrousel",
