@@ -13953,6 +13953,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-argent-malin-20270225-2227",
+  "compte": "argent-malin",
+  "type": "carrousel",
+  "heure": "2027-02-25T22:27:00+01:00",
+  "nom": "carrousel argent-malin 2027-02-25",
+  "legende": "Le pain à 200 milliards\nUn pain : deux cents milliards. Ce n'est pas une blague. C'est Berlin, novembre 1923 🍞\n\n💬 Tu aurais acheté quoi ?\n📚 Sources : Encyclopædia Britannica ; Deutsches Historisches Museum (LeMO), « Inflation 1923 ».\n🤖 Images créées avec l'IA.\n\n#argent #inflation #histoire #allemagne\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-dossiers-inexpliques-20270225-2244",
   "compte": "dossiers-inexpliques",
   "type": "carrousel",
