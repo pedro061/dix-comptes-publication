@@ -14315,5 +14315,24 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-histoire-folle-20270226-2213",
+  "compte": "histoire-folle",
+  "type": "carrousel",
+  "heure": "2027-02-26T22:13:00+01:00",
+  "nom": "carrousel histoire-folle 2027-02-26",
+  "legende": "Le faux capitaine\nUn cordonnier met un vieil uniforme. Et il arrête le maire 🎖️\n\n💬 Tu aurais obéi ?\n📚 Sources : Wikipedia « Wilhelm Voigt ».\n🤖 Images créées avec l'IA.\n\n#histoirevraie #berlin #arnaque #insolite\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
