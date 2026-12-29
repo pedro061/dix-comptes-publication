@@ -13298,6 +13298,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-empires-20270213-2231",
+  "compte": "empires",
+  "type": "carrousel",
+  "heure": "2027-02-13T22:31:00+01:00",
+  "nom": "carrousel empires 2027-02-13",
+  "legende": "Né d'une pénurie\nIl n'a plus de chocolat. Alors il invente la pâte à tartiner la plus connue du monde 🌰\n\n💬 Il te manque quoi ?\n📚 Sources : Wikipedia « Nutella », « Ferrero SpA », « Michele Ferrero ».\n🤖 Images créées avec l'IA.\n\n#business #nutella #ferrero #marques\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270213-2233",
   "compte": "cosmos-explique",
   "type": "carrousel",
