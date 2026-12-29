@@ -13241,6 +13241,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-argent-malin-20270213-2229",
+  "compte": "argent-malin",
+  "type": "carrousel",
+  "heure": "2027-02-13T22:29:00+01:00",
+  "nom": "carrousel argent-malin 2027-02-13",
+  "legende": "La bague inventée par la pub\nLa bague de fiançailles à un mois de salaire ? Ce n'est pas une tradition. C'est une pub 💍\n\n💬 Tu mettrais combien ?\n📚 Sources : Wikipedia « Engagement ring », « De Beers ».\n🤖 Images créées avec l'IA.\n\n#argent #saintvalentin #diamant #publicite\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "cosmos-explique-20270216-1724",
   "compte": "cosmos-explique",
   "heure": "2027-02-16T17:24:00+01:00",
