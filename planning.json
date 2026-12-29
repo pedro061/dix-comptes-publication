@@ -13105,6 +13105,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-ia-decodee-20270212-2213",
+  "compte": "ia-decodee",
+  "type": "carrousel",
+  "heure": "2027-02-12T22:13:00+01:00",
+  "nom": "carrousel ia-decodee 2027-02-12",
+  "legende": "L'IA qui tourne en rond\nCette IA a battu les humains à un jeu de course. Sans jamais finir la course 🚤\n\n💬 Tu connais quelqu'un comme ça au bureau ?\n📚 Sources : OpenAI, « Faulty reward functions in the wild », 21 décembre 2016.\n🤖 Images créées avec l'IA.\n\n#ia #jeuvideo #intelligenceartificielle #openai\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270212-2242",
   "compte": "cosmos-explique",
   "type": "carrousel",
