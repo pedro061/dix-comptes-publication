@@ -6215,8 +6215,20 @@
    "06.jpg"
   ],
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "carrousel_instagram": {
+    "id": "17883096135574081"
+   },
+   "carrousel_facebook": {
+    "id": "1543316498860954_122106867543594194",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "premier_essai": "2026-12-29T21:11:41+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-29T21:11:41+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "carrousel-psycho-facts-20261229-2217",
