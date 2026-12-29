@@ -13124,6 +13124,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-ton-corps-explique-20270212-2213",
+  "compte": "ton-corps-explique",
+  "type": "carrousel",
+  "heure": "2027-02-12T22:13:00+01:00",
+  "nom": "carrousel ton-corps-explique 2027-02-12",
+  "legende": "Le cœur brisé existe\nUn cœur brisé, ça existe. Pour de vrai. On le voit à l'hôpital 💔\n\n💬 À qui tu vas le dire ?\n📚 Sources : Wikipedia « Takotsubo cardiomyopathy ».\n🤖 Images créées avec l'IA.\n\n#corpshumain #coeur #sante #emotion\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "carrousel-cosmos-explique-20270212-2242",
   "compte": "cosmos-explique",
   "type": "carrousel",
