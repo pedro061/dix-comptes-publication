@@ -15164,5 +15164,25 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-ia-decodee-20270228-2227",
+  "compte": "ia-decodee",
+  "type": "carrousel",
+  "heure": "2027-02-28T22:27:00+01:00",
+  "nom": "carrousel ia-decodee 2027-02-28",
+  "legende": "5 IA de films\n5 IA de films. Et ce qui est devenu vrai 🎬\n\n📚 Sources : Wikipedia « Metropolis (1927 film) », « HAL 9000 », « WarGames » ; F. Kaplan, « Dark Territory », 2016.\n🤖 Images créées avec l'IA.\n\n#ia #cinema #film #tech\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
