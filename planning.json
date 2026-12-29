@@ -6184,8 +6184,20 @@
    "06.jpg"
   ],
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "carrousel_instagram": {
+    "id": "18106260065451482"
+   },
+   "carrousel_facebook": {
+    "id": "1550396354814058_122109057351586800",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "premier_essai": "2026-12-29T21:06:33+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-29T21:06:33+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "carrousel-ton-corps-explique-20261229-2207",
