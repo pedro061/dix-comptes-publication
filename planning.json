@@ -13143,6 +13143,25 @@
   "resultat": {}
  },
  {
+  "tag": "carrousel-dossiers-inexpliques-20270212-2243",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-02-12T22:43:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-02-12",
+  "legende": "Les sphères du Costa Rica\nDes boules de pierre géantes. Presque parfaites. Et personne ne sait à quoi elles servaient 🪨\n\n💬 Ta théorie ?\n📚 Sources : Wikipedia « Stone spheres of Costa Rica » ; Unesco.\n🤖 Images créées avec l'IA.\n\n#mystere #archeologie #costarica #enigme\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
+ },
+ {
   "tag": "cosmos-explique-20270216-1724",
   "compte": "cosmos-explique",
   "heure": "2027-02-16T17:24:00+01:00",
