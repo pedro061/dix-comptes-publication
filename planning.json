@@ -15124,5 +15124,25 @@
   "test": false,
   "statut": "EN ATTENTE",
   "resultat": {}
+ },
+ {
+  "tag": "carrousel-dossiers-inexpliques-20270228-2223",
+  "compte": "dossiers-inexpliques",
+  "type": "carrousel",
+  "heure": "2027-02-28T22:23:00+01:00",
+  "nom": "carrousel dossiers-inexpliques 2027-02-28",
+  "legende": "5 lieux interdits\n5 lieux où tu n'as pas le droit d'aller. Le dernier est peut-être rempli de mercure 🚫\n\n📚 Sources : Wikipedia « North Sentinel Island », « Ilha da Queimada Grande », « Surtsey », « Poveglia », « Mausoleum of the First Qin Emperor ».\n🤖 Images créées avec l'IA.\n\n#mystere #interdit #ile #voyage\n",
+  "images": [
+   "01.jpg",
+   "02.jpg",
+   "03.jpg",
+   "04.jpg",
+   "05.jpg",
+   "06.jpg",
+   "07.jpg"
+  ],
+  "test": false,
+  "statut": "EN ATTENTE",
+  "resultat": {}
  }
 ]
