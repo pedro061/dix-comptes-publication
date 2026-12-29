@@ -6308,8 +6308,20 @@
    "06.jpg"
   ],
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "carrousel_instagram": {
+    "id": "18125413796089924"
+   },
+   "carrousel_facebook": {
+    "id": "1515363204990024_122111198541581381",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "premier_essai": "2026-12-29T21:46:33+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-29T21:46:33+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "carrousel-vie-de-milliardaire-20261223-2227",
