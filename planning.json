@@ -6609,8 +6609,20 @@
    "06.jpg"
   ],
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "carrousel_instagram": {
+    "id": "17928108216528962"
+   },
+   "carrousel_facebook": {
+    "id": "1515363204990024_122111522085581381",
+    "post_supports_client_mutation_id": true
+   }
+  },
+  "premier_essai": "2026-12-30T21:16:58+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-30T21:16:58+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "carrousel-dossiers-inexpliques-20261230-2229",
