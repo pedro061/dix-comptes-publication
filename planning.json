@@ -6371,16 +6371,12 @@
    "07.jpg"
   ],
   "test": false,
-  "statut": "EN ATTENTE",
+  "statut": "PUBLIÉ",
   "resultat": {
-   "carrousel_facebook": {
-    "id": "1501184726410414_122110822215575474",
-    "post_supports_client_mutation_id": true
+   "carrousel_instagram": {
+    "id": "18114859673633836"
    }
   },
-  "seulement": [
-   "carrousel_instagram"
-  ],
   "heure_origine": "2026-12-22T22:28:00+01:00",
   "resultat_avant": {
    "carrousel_instagram": {
@@ -6390,7 +6386,11 @@
     "id": "1501184726410414_122110822215575474",
     "post_supports_client_mutation_id": true
    }
-  }
+  },
+  "premier_essai": "2026-12-30T16:16:48+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-30T16:16:48+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "cosmos-explique-20261230-1716",
