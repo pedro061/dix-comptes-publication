@@ -6503,8 +6503,30 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "18105597938396286"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122108516415591450",
+    "video_id": "1206363251939301"
+   },
+   "story_instagram": {
+    "id": "17922731571264101"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "3013399439026428"
+   }
+  },
+  "premier_essai": "2026-12-30T18:27:53+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-30T18:27:53+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "empires-20261230-2043",
