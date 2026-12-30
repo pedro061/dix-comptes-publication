@@ -6537,8 +6537,30 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "17896592706690201"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122106077991596142",
+    "video_id": "1168977472688434"
+   },
+   "story_instagram": {
+    "id": "17944205808124758"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "30012828054978529"
+   }
+  },
+  "premier_essai": "2026-12-30T19:47:50+00:00",
+  "essais": 1,
+  "publie_le": "2026-12-30T19:47:50+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "carrousel-ia-decodee-20261230-2209",
