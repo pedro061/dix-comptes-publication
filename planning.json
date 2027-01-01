@@ -7088,8 +7088,30 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "17951914176389687"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122112141501581381",
+    "video_id": "1229735392950660"
+   },
+   "story_instagram": {
+    "id": "17881691175587374"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2611952575961983"
+   }
+  },
+  "premier_essai": "2027-01-01T16:37:43+00:00",
+  "essais": 1,
+  "publie_le": "2027-01-01T16:37:43+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "mental-de-fer-20270101-1738",
