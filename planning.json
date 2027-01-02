@@ -7559,8 +7559,30 @@
   "video": "reel.mp4",
   "couverture": "miniature.jpg",
   "test": false,
-  "statut": "EN ATTENTE",
-  "resultat": {}
+  "statut": "PUBLIÉ",
+  "resultat": {
+   "reel_instagram": {
+    "id": "17888197350627704"
+   },
+   "reel_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "122107482969596142",
+    "video_id": "2294760878587275"
+   },
+   "story_instagram": {
+    "id": "17893813788622746"
+   },
+   "story_facebook": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1551405346868739"
+   }
+  },
+  "premier_essai": "2027-01-02T19:58:17+00:00",
+  "essais": 1,
+  "publie_le": "2027-01-02T19:58:17+00:00",
+  "videos_supprimees": true
  },
  {
   "tag": "carrousel-mental-de-fer-20270102-2222",
